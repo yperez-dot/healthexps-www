@@ -5,6 +5,7 @@ title: "Planes D-SNP para personas con Medicare y Medicaid en Florida: lo básic
 description: "¿Tiene Medicare y Medicaid en Florida? Conozca cómo funcionan los planes D-SNP, sus oportunidades mensuales para inscribirse y lo que cambia CMS a partir de 2027."
 keywords: "D-SNP Florida 2027, plan para Medicare y Medicaid Miami, doble elegibilidad Medicare Medicaid, D-SNP integrado, período de inscripción especial mensual, plan Medicare Medicaid Broward, agente de Medicare en español"
 date: 2026-10-28T12:00:00.000Z
+dateModified: 2026-12-07
 lang: es
 permalink: /es/blog/dsnp-doble-elegibilidad-florida-2027/
 hreflang_en: florida-dual-eligible-dsnp-basics-2027
@@ -17,6 +18,15 @@ hreflang_en: florida-dual-eligible-dsnp-basics-2027
 Tener dos programas puede ser confuso: tarjetas distintas, reglas distintas, teléfonos distintos. Los planes D-SNP están diseñados para ayudar a coordinar tus beneficios de Medicare y Medicaid. Aquí te explicamos cómo funcionan, en palabras sencillas, y qué cambia en 2027.
 
 <div class="alert-box"><strong>Es posible que tengas más oportunidades para inscribirse que la mayoría</strong><span>Medicare les da a las personas con Medicaid o Ayuda Adicional (Extra Help) oportunidades especiales para inscribirse durante el año, no solo en la Inscripción Abierta (del 15 de octubre al 7 de diciembre de 2026).</span></div>
+
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Qué hacer después del 7 de diciembre</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Después de que cierre la Inscripción Anual el 7 de diciembre de 2026, todavía puedes tener opciones. Si tienes Medicaid o Ayuda Adicional (Extra Help), puedes hacer ciertos cambios de cobertura una vez por mes calendario — por ejemplo, cambiarte de plan de medicamentos, o dejar un plan Medicare Advantage con medicamentos y volver a Medicare Original con un plan de medicamentos independiente. Si tienes Medicaid completo, también puedes inscribirte o cambiarte a un D-SNP integrado una vez al mes, si hay uno en tu área. Los cambios empiezan el primer día del mes siguiente. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Períodos de Inscripción Especial</a>; <a href="https://www.cms.gov/files/document/duals-lissepsjobaid01012025.pdf" style="color:#452068;font-weight:600;text-decoration:underline;">CMS: guía de los PIE Dual/LIS</a>)</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si estás en un plan Medicare Advantage (incluido un D-SNP), el Período de Inscripción Abierta de Medicare Advantage (del 1 de enero al 31 de marzo de 2027) también te permite hacer un cambio: cambiarte a otro plan Medicare Advantage, o volver a Medicare Original y unirte a un plan de medicamentos por separado. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</p>
+<ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
+<li style="margin:0 0 6px;">También puede aplicar un Período de Inscripción Especial si te mudas (por lo general, 2 meses completos después de la mudanza).</li>
+<li style="margin:0 0 6px;">Si hay un plan Medicare de 5 estrellas en tu área, puedes usar el Período de Inscripción Especial de 5 estrellas una sola vez entre el 8 de diciembre de 2026 y el 30 de noviembre de 2027.</li>
+<li style="margin:0 0 6px;">Los derechos de emisión garantizada de Medigap aplican en situaciones limitadas, por ejemplo cuando tu plan Medicare Advantage deja Medicare o ya no cubre donde vives y te pasas a Medicare Original. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+</ul>
+<a href="#dsnp-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'dsnp_check'})">Ver mis opciones D-SNP →</a></div>
 
 ## ¿Qué es un plan D-SNP?
 
@@ -112,6 +122,9 @@ Según CMS, a partir de 2027, los D-SNP cuya compañía también tiene un plan d
 - [CMS: Preguntas frecuentes sobre límites de inscripción D-SNP desde 2027 (PDF, en inglés)](https://www.cms.gov/files/document/cy2025madsnpsfaqs.pdf)
 - [Comparador de planes de Medicare](https://www.medicare.gov/plan-compare/)
 - [Florida SHINE: orientación gratuita sobre Medicare](https://www.floridashine.org/)
+- [Medicare.gov: ¿Cuándo puedo comprar una póliza Medigap?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when)
+- [CMS: guía de los Períodos de Inscripción Especial Dual/LIS y de cuidado integrado (PDF)](https://www.cms.gov/files/document/duals-lissepsjobaid01012025.pdf)
+- [Medicare.gov: unirte a un plan (incluido el Período de Inscripción Abierta de Medicare Advantage)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 
 <div class="bottom-cta"><h3>El 7 de diciembre llegará rápido.</h3><p>¿Tienes Medicare y Medicaid? Llama ahora para una revisión gratis de planes D-SNP con un agente bilingüe licenciado en Florida.</p><a href="tel:18003806821" class="bottom-cta-btn">Llama al 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=Tengo%20Medicare%20y%20Medicaid%20y%20quiero%20una%20revisi%C3%B3n%20de%20planes%20D-SNP" class="cta-text-link">O escríbenos por WhatsApp →</a></div>
 

@@ -5,6 +5,7 @@ title: "¿Solis Health Plans deja a UHealth en 2027? Lo que debe saber en Miami"
 description: "Solis Health Plans sacará a UHealth (University of Miami Health System) de su red el 31 de dic. de 2026. Conozca la continuidad de cuidado y sus opciones."
 keywords: "Solis Health Plans UHealth, Solis Health Plans Universidad de Miami, Solis UHealth 2027, Solis Medicare Advantage Miami, UHealth Medicare Advantage 2027, Bascom Palmer Medicare Advantage, Sylvester Medicare Advantage, inscripción Medicare 2027, AEP Miami"
 date: 2026-10-11T12:00:00.000Z
+dateModified: 2026-12-07
 lang: es
 permalink: /es/blog/solis-uhealth-cambio-red-universidad-de-miami-2027/
 hreflang_en: solis-uhealth-university-of-miami-network-change-2027
@@ -21,6 +22,16 @@ UHealth incluye a los especialistas de **Bascom Palmer Eye Institute** y del **S
 <div class="alert-box"><strong>Aviso de Solis Health Plans</strong><span>Solis Health Plans, Inc. decidió dar por terminada su relación con el University of Miami Health System. La fecha de terminación efectiva es el 31 de diciembre de 2026. Los miembros que estén en tratamiento activo podrían calificar para seguir recibiendo servicios cubiertos hasta por 60 días calendario bajo la política de Continuidad de Cuidado de Solis.</span></div>
 
 <div class="timeline-note"><strong>¿También tienes UnitedHealthcare?</strong> UHealth también sale de Medicare Advantage de UnitedHealthcare. Lee <a href="/es/blog/cambio-red-uhealth-unitedhealthcare-medicare-advantage/">¿UHealth sale de Medicare de UnitedHealthcare? Sus opciones en Miami para 2027</a>.</div>
+
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Qué hacer después del 7 de diciembre</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Después de que cierre la Inscripción Anual el 7 de diciembre de 2026, todavía puedes tener opciones:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
+<li style="margin:0 0 6px;">Si estás en un plan Medicare Advantage, el Período de Inscripción Abierta de Medicare Advantage (del 1 de enero al 31 de marzo de 2027) te permite hacer un cambio: cambiarte a otro plan Medicare Advantage, o volver a Medicare Original y unirte a un plan de medicamentos por separado. La cobertura empieza el primero del mes después de que el plan reciba tu solicitud. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">Puede aplicar un Período de Inscripción Especial si te mudas (por lo general, 2 meses completos después de la mudanza). Medicare también puede otorgar uno si te notifican un cambio significativo en la red de proveedores de tu plan, pero esos casos se revisan uno por uno. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Períodos de Inscripción Especial</a>)</li>
+<li style="margin:0 0 6px;">Si hay un plan Medicare de 5 estrellas en tu área, puedes usar el Período de Inscripción Especial de 5 estrellas una sola vez entre el 8 de diciembre de 2026 y el 30 de noviembre de 2027.</li>
+<li style="margin:0 0 6px;">Si tienes Medicaid o Ayuda Adicional (Extra Help), puedes hacer ciertos cambios de cobertura una vez por mes calendario — por ejemplo, cambiarte de plan de medicamentos, o dejar un plan Medicare Advantage con medicamentos y volver a Medicare Original con un plan de medicamentos independiente. Si tienes Medicaid completo, también puedes inscribirte o cambiarte a un D-SNP integrado una vez al mes, si hay uno en tu área.</li>
+<li style="margin:0 0 6px;">Los derechos de emisión garantizada de Medigap aplican en situaciones limitadas, por ejemplo cuando tu plan Medicare Advantage deja Medicare o ya no cubre donde vives y te pasas a Medicare Original — no automáticamente porque un médico salga de la red. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+</ul>
+<a href="#network-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'network_check'})">Revisar mi red 2027 gratis →</a></div>
 
 **¿Vas a revisar tu plan para 2027?** Mira nuestra [guía de Inscripción Anual de Medicare 2027](/es/inscripcion-anual-medicare-2027/) para ver las fechas de este año y cómo comparar planes.
 
@@ -97,6 +108,9 @@ No. Esta noticia no significa que todos deban cambiar. Si tus médicos de UHealt
 - [Solis Health Plans: Directorio de Proveedores](https://solishealthplans.com)
 - [Comparador de planes de Medicare](https://www.medicare.gov/plan-compare/)
 - [Comuníquese con The Health Experts Insurance](https://healthexps.com/contact)
+- [Medicare.gov: unirte a un plan (incluido el Período de Inscripción Abierta de Medicare Advantage)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
+- [Medicare.gov: Períodos de Inscripción Especial](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
+- [Medicare.gov: ¿Cuándo puedo comprar una póliza Medigap?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when)
 
 <div class="bottom-cta"><h3>El 7 de diciembre llegará rápido.</h3><p>Llama ahora para una revisión gratis de tu red y cobertura 2027 con un agente bilingüe licenciado en Florida.</p><a href="tel:18003806821" class="bottom-cta-btn">Llama al 1-800-380-6821</a><br><a href="https://healthexps.com/contact" class="cta-text-link">O envíanos un mensaje →</a></div>
 

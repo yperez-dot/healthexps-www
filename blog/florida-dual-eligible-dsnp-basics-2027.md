@@ -5,6 +5,7 @@ title: "Florida Dual-Eligible D-SNP Basics for 2027"
 description: "Have Medicare and Medicaid in Florida? Learn how Dual Eligible Special Needs Plans (D-SNPs) work, your monthly enrollment chances, and what CMS changes starting in 2027."
 keywords: "D-SNP Florida 2027, dual eligible special needs plan Miami, Medicare and Medicaid Florida, integrated D-SNP, dual eligible SEP monthly, Medicare Medicaid plan Broward, D-SNP Miami-Dade"
 date: 2026-10-28T12:00:00.000Z
+dateModified: 2026-12-07
 lang: en
 hreflang_es: /es/blog/dsnp-doble-elegibilidad-florida-2027/
 permalink: /blog/florida-dual-eligible-dsnp-basics-2027/
@@ -17,6 +18,15 @@ permalink: /blog/florida-dual-eligible-dsnp-basics-2027/
 Having two programs can be confusing: different cards, different rules, different phone numbers. D-SNPs are designed to help coordinate your Medicare and Medicaid benefits. Here's how they work in plain language, and what's changing for 2027.
 
 <div class="alert-box"><strong>You may have more chances to enroll than most people</strong><span>Medicare gives people with Medicaid or Extra Help special enrollment opportunities during the year, not only during Open Enrollment (October 15 – December 7, 2026).</span></div>
+
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">After Annual Enrollment closes on December 7, 2026, you may still have options. If you have Medicaid or Extra Help, you can make certain coverage changes once a calendar month — for example, switch drug plans, or leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a stand-alone drug plan. If you have full Medicaid, you may also join or switch to an integrated D-SNP once a month, if one is available in your area. Changes start the first day of the next month. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Special Enrollment Periods</a>; <a href="https://www.cms.gov/files/document/duals-lissepsjobaid01012025.pdf" style="color:#452068;font-weight:600;text-decoration:underline;">CMS: Dual/LIS SEP job aid</a>)</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If you're in a Medicare Advantage plan (including a D-SNP), the Medicare Advantage Open Enrollment Period (January 1–March 31, 2027) also lets you make one change: switch to another Medicare Advantage plan, or return to Original Medicare and join a separate drug plan. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</p>
+<ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
+<li style="margin:0 0 6px;">A Special Enrollment Period may also apply if you move (generally 2 full months after you move).</li>
+<li style="margin:0 0 6px;">If a 5-star Medicare plan is available in your area, you can use the 5-star Special Enrollment Period once between December 8, 2026, and November 30, 2027.</li>
+<li style="margin:0 0 6px;">Medigap guaranteed-issue rights apply in limited situations, such as when your Medicare Advantage plan leaves Medicare or no longer covers where you live and you switch to Original Medicare. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+</ul>
+<a href="#dsnp-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'dsnp_check'})">Check my D-SNP options →</a></div>
 
 ## What is a D-SNP?
 
@@ -112,6 +122,9 @@ According to CMS, starting in 2027, D-SNPs whose company also runs a Medicaid ma
 - [CMS: FAQs on D-SNP enrollment limits beginning 2027 (PDF)](https://www.cms.gov/files/document/cy2025madsnpsfaqs.pdf)
 - [Medicare Plan Compare](https://www.medicare.gov/plan-compare/)
 - [Florida SHINE: free Medicare counseling](https://www.floridashine.org/)
+- [Medicare.gov: When can I buy a Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when)
+- [CMS: Dual/LIS and integrated-care Special Enrollment Periods job aid (PDF)](https://www.cms.gov/files/document/duals-lissepsjobaid01012025.pdf)
+- [Medicare.gov: joining a plan (including the Medicare Advantage Open Enrollment Period)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 
 <div class="bottom-cta"><h3>December 7 will arrive fast.</h3><p>Have Medicare and Medicaid? Call now for a free D-SNP review with a licensed bilingual Florida agent.</p><a href="tel:18003806821" class="bottom-cta-btn">Call 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=I%20have%20Medicare%20and%20Medicaid%20and%20want%20a%20D-SNP%20review" class="cta-text-link">Or message us on WhatsApp →</a></div>
 
