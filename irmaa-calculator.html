@@ -64,6 +64,30 @@
     "@type": "Answer",
     "text": "IRMAA isn’t a permanent penalty. Social Security decides it one year at a time, using your tax return from 2 years earlier. For 2027, that’s generally your 2025 return. For 2026, it’s generally your 2024 return. If a later return shows income at or below that year’s limit (for 2027: $112,000 individual or $224,000 married filing jointly; for 2026: $109,000 or $218,000), you don’t pay IRMAA that year. Had a life-changing event? If your income went down because of marriage, divorce, the death of a spouse, stopping or cutting back work, losing a pension or income-producing property, or an employer settlement, you can ask Social Security for a new decision with Form SSA-44. You’ll need proof of the event and of the lower income. You don’t have to file an appeal for this."
    }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I calculate MAGI for IRMAA?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For most people, IRMAA MAGI is adjusted gross income plus tax-exempt interest. On the 2025 Form 1040, AGI is on line 11a (and also on line 11b), and tax-exempt interest is on line 2a. Social Security describes this as Form 1040 line 11 plus line 2a. If it applies to you, SSA regulations also add certain other excluded income: U.S. savings-bond interest used for higher education, foreign earned income, and income from Puerto Rico, Guam, American Samoa, or the Northern Mariana Islands."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What tax year does Social Security use for 2027 IRMAA?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Social Security generally uses the tax return from two years earlier. For 2027 IRMAA, that is generally your 2025 return. Sometimes the IRS can only provide a return from up to three years earlier."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What life-changing events qualify for Form SSA-44?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If a life-changing event lowered your income, you can ask Social Security to use a more recent tax year with Form SSA-44. You’ll need proof of the event and of the lower income. Qualifying events are: death of a spouse; marriage; divorce or annulment; stopping work or reducing work hours; loss of income-producing property (not a sale you chose, and not ordinary investment risk); loss or reduction of pension income; and an employer settlement payment."
+   }
   }
  ]
 }
@@ -717,7 +741,51 @@ img { max-width: 100%; height: auto; }
       })();
       </script>
 
-      <!-- FAQ: how long IRMAA lasts (static; EN/ES) -->
+      <!-- How to calculate MAGI for IRMAA (static; EN/ES). One button jumps to the existing lead form. -->
+      <div id="how-to-calculate-magi-irmaa" style="margin-top:40px">
+        <div class="irmaa-en">
+          <h2 style="font-family:Poppins,sans-serif;font-size:24px;font-weight:700;color:#241a30;margin:0 0 14px">How to calculate your MAGI for IRMAA</h2>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">Social Security sets IRMAA from your modified adjusted gross income (MAGI), not from your AGI alone. For most people:</p>
+          <p style="font-size:18px;font-weight:700;color:#241a30;line-height:1.5;margin:0 0 14px;background:#f7f2fb;border:1.5px solid #ece5f0;border-radius:12px;padding:14px 16px">IRMAA MAGI = AGI + tax-exempt interest</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">On the 2025 Form 1040, AGI is on <strong style="color:#241a30">line 11a</strong> (it is also shown on line 11b). Tax-exempt interest is on <strong style="color:#241a30">line 2a</strong>. Social Security describes this as Form 1040 line 11 plus line 2a. 2027 IRMAA generally uses your 2025 tax return &#8212; the usual two-year lookback.</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px;background:#fff7ec;border:1px solid #f3d9a8;border-radius:12px;padding:14px 16px"><strong style="color:#241a30">Example only, not a real return.</strong> If line 11a is $140,000 and line 2a is $5,000, your IRMAA MAGI is $145,000. Social Security would use $145,000, not the $140,000 AGI, to set 2027 IRMAA.</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">If it applies to you, SSA regulations also add certain other excluded income: U.S. savings-bond interest used for higher education, foreign earned income, and income from Puerto Rico, Guam, American Samoa, or the Northern Mariana Islands.</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 8px">If a life-changing event lowered your income, you can ask Social Security to use a more recent tax year with <a href="https://www.ssa.gov/medicare/lower-irmaa" target="_blank" rel="noopener" style="color:#452068;font-weight:700;text-decoration:underline">Form SSA-44</a>. You&#8217;ll need proof of the event and of the lower income. Qualifying events are:</p>
+          <ul style="font-size:16.5px;color:#3a2f47;line-height:1.6;margin:0 0 16px;padding-left:22px">
+            <li>Death of a spouse</li>
+            <li>Marriage</li>
+            <li>Divorce or annulment</li>
+            <li>Stopping work or reducing work hours</li>
+            <li>Loss of income-producing property (not a sale you chose, and not ordinary investment risk)</li>
+            <li>Loss or reduction of pension income</li>
+            <li>An employer settlement payment</li>
+          </ul>
+          <p style="margin:0 0 14px"><a href="#irmaa-lead-cta" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'magi_guide',target:'irmaa_lead_form'})">Request your free plan review &rarr;</a></p>
+          <p style="font-size:14.5px;color:#5a5068;line-height:1.55;margin:0">Source: Social Security, HI 01101.010 and 20 CFR 418.1010 (MAGI); 20 CFR 418.1205 (life-changing events); IRS 2025 Form 1040, lines 2a and 11a/11b.</p>
+        </div>
+        <div class="irmaa-es" style="display:none">
+          <h2 style="font-family:Poppins,sans-serif;font-size:24px;font-weight:700;color:#241a30;margin:0 0 14px">C&#243;mo calcular tu MAGI para el IRMAA</h2>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">El Seguro Social fija el IRMAA con tu ingreso bruto ajustado modificado (MAGI), no solo con tu AGI. Para la mayor&#237;a de las personas:</p>
+          <p style="font-size:18px;font-weight:700;color:#241a30;line-height:1.5;margin:0 0 14px;background:#f7f2fb;border:1.5px solid #ece5f0;border-radius:12px;padding:14px 16px">MAGI para IRMAA = AGI + intereses exentos de impuestos</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">En el Formulario 1040 de 2025, el AGI est&#225; en la <strong style="color:#241a30">l&#237;nea 11a</strong> (tambi&#233;n aparece en la l&#237;nea 11b). Los intereses exentos de impuestos est&#225;n en la <strong style="color:#241a30">l&#237;nea 2a</strong>. El Seguro Social describe esto como la l&#237;nea 11 m&#225;s la l&#237;nea 2a del Formulario 1040. El IRMAA de 2027 generalmente usa tu declaraci&#243;n de 2025 &#8212; la revisi&#243;n habitual de dos a&#241;os.</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px;background:#fff7ec;border:1px solid #f3d9a8;border-radius:12px;padding:14px 16px"><strong style="color:#241a30">Solo un ejemplo, no es una declaraci&#243;n real.</strong> Si la l&#237;nea 11a es $140,000 y la l&#237;nea 2a es $5,000, tu MAGI para IRMAA es $145,000. El Seguro Social usar&#237;a $145,000, no el AGI de $140,000, para fijar el IRMAA de 2027.</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">Si te aplica, las regulaciones del Seguro Social tambi&#233;n suman ciertos otros ingresos excluidos: intereses de bonos de ahorro de EE.&nbsp;UU. usados para educaci&#243;n superior, ingresos ganados en el extranjero, e ingresos de Puerto Rico, Guam, Samoa Americana o las Islas Marianas del Norte.</p>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 8px">Si un cambio importante en tu vida baj&#243; tus ingresos, puedes pedirle al Seguro Social que use un a&#241;o fiscal m&#225;s reciente con el <a href="https://www.ssa.gov/es/medicare/lower-irmaa" target="_blank" rel="noopener" style="color:#452068;font-weight:700;text-decoration:underline">Formulario SSA-44</a>. Necesitar&#225;s pruebas del evento y de los ingresos m&#225;s bajos. Los eventos que califican son:</p>
+          <ul style="font-size:16.5px;color:#3a2f47;line-height:1.6;margin:0 0 16px;padding-left:22px">
+            <li>Fallecimiento del c&#243;nyuge</li>
+            <li>Matrimonio</li>
+            <li>Divorcio o anulaci&#243;n</li>
+            <li>Dejar de trabajar o reducir tus horas de trabajo</li>
+            <li>P&#233;rdida de una propiedad que te daba ingresos (no una venta que t&#250; decidiste, ni el riesgo normal de una inversi&#243;n)</li>
+            <li>P&#233;rdida o reducci&#243;n de ingresos de pensi&#243;n</li>
+            <li>Un pago de acuerdo de un empleador</li>
+          </ul>
+          <p style="margin:0 0 14px"><a href="#irmaa-lead-cta" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'magi_guide',target:'irmaa_lead_form'})">Pide tu revisi&#243;n gratis del plan &rarr;</a></p>
+          <p style="font-size:14.5px;color:#5a5068;line-height:1.55;margin:0">Fuente: Seguro Social, HI 01101.010 y 20 CFR 418.1010 (MAGI); 20 CFR 418.1205 (eventos que cambian la vida); Formulario 1040 de 2025 del IRS, l&#237;neas 2a y 11a/11b.</p>
+        </div>
+      </div>
+
+      <!-- FAQ: how long IRMAA lasts + MAGI questions (static; EN/ES) -->
       <div id="irmaa-faq" style="margin-top:40px">
         <div class="irmaa-en">
           <h2 style="font-family:Poppins,sans-serif;font-size:24px;font-weight:700;color:#241a30;margin:0 0 14px">How long does IRMAA last?</h2>
@@ -725,6 +793,12 @@ img { max-width: 100%; height: auto; }
           <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">Had a life-changing event? If your income went down because of marriage, divorce, the death of a spouse, stopping or cutting back work, losing a pension or income-producing property, or an employer settlement, you can ask Social Security for a new decision with Form SSA-44. You&#8217;ll need proof of the event and of the lower income. You don&#8217;t have to file an appeal for this.</p>
           <p style="font-size:16px;margin:0 0 10px"><a href="https://www.ssa.gov/medicare/lower-irmaa" target="_blank" rel="noopener" style="color:#452068;font-weight:700;text-decoration:underline">Request a lower IRMAA (Social Security)</a> &middot; <a href="/medicare-irmaa-penalties#how-to-appeal" style="color:#452068;font-weight:700;text-decoration:underline">Our IRMAA guide &#8594;</a></p>
           <p style="font-size:14.5px;color:#5a5068;line-height:1.55;margin:0">Source: Social Security, &#8220;Premiums: Rules for Higher-Income Beneficiaries&#8221; and Form SSA-44.</p>
+          <h3 style="font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:#241a30;margin:28px 0 10px">How do I calculate MAGI for IRMAA?</h3>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">For most people, IRMAA MAGI is adjusted gross income plus tax-exempt interest. On the 2025 Form 1040, AGI is on line 11a (and also on line 11b), and tax-exempt interest is on line 2a. Social Security describes this as Form 1040 line 11 plus line 2a. If it applies to you, SSA regulations also add certain other excluded income: U.S. savings-bond interest used for higher education, foreign earned income, and income from Puerto Rico, Guam, American Samoa, or the Northern Mariana Islands.</p>
+          <h3 style="font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:#241a30;margin:28px 0 10px">What tax year does Social Security use for 2027 IRMAA?</h3>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">Social Security generally uses the tax return from two years earlier. For 2027 IRMAA, that is generally your 2025 return. Sometimes the IRS can only provide a return from up to three years earlier.</p>
+          <h3 style="font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:#241a30;margin:28px 0 10px">What life-changing events qualify for Form SSA-44?</h3>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0">If a life-changing event lowered your income, you can ask Social Security to use a more recent tax year with Form SSA-44. You&#8217;ll need proof of the event and of the lower income. Qualifying events are: death of a spouse; marriage; divorce or annulment; stopping work or reducing work hours; loss of income-producing property (not a sale you chose, and not ordinary investment risk); loss or reduction of pension income; and an employer settlement payment.</p>
         </div>
         <div class="irmaa-es" style="display:none">
           <h2 style="font-family:Poppins,sans-serif;font-size:24px;font-weight:700;color:#241a30;margin:0 0 14px">¿Cuánto dura el IRMAA?</h2>
@@ -732,6 +806,12 @@ img { max-width: 100%; height: auto; }
           <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">¿Tuviste un cambio importante en tu vida? Si tus ingresos bajaron por matrimonio, divorcio, fallecimiento del cónyuge, dejar de trabajar o trabajar menos, pérdida de una pensión o de una propiedad que te daba ingresos, o un pago de acuerdo de un empleador, puedes pedirle al Seguro Social una nueva decisión con el Formulario SSA-44 (en inglés; para ayuda en español llama al 1-800-772-1213 y oprime 7). Necesitarás pruebas del evento y de los ingresos más bajos. Para esto no tienes que presentar una apelación.</p>
           <p style="font-size:16px;margin:0 0 10px"><a href="https://www.ssa.gov/es/medicare/lower-irmaa" target="_blank" rel="noopener" style="color:#452068;font-weight:700;text-decoration:underline">Solicita reducir tu IRMAA (Seguro Social)</a> &middot; <a href="/es/irmaa-penalidades-medicare/#how-to-appeal" style="color:#452068;font-weight:700;text-decoration:underline">Nuestra guía de IRMAA &#8594;</a></p>
           <p style="font-size:14.5px;color:#5a5068;line-height:1.55;margin:0">Fuente: Seguro Social, &#8220;Primas de Medicare: reglas para beneficiarios con ingresos altos&#8221; y Formulario SSA-44.</p>
+          <h3 style="font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:#241a30;margin:28px 0 10px">&#191;C&#243;mo calculo el MAGI para el IRMAA?</h3>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">Para la mayor&#237;a de las personas, el MAGI para IRMAA es el ingreso bruto ajustado m&#225;s los intereses exentos de impuestos. En el Formulario 1040 de 2025, el AGI est&#225; en la l&#237;nea 11a (y tambi&#233;n en la 11b), y los intereses exentos de impuestos est&#225;n en la l&#237;nea 2a. El Seguro Social describe esto como la l&#237;nea 11 m&#225;s la l&#237;nea 2a del Formulario 1040. Si te aplica, las regulaciones del Seguro Social tambi&#233;n suman ciertos otros ingresos excluidos: intereses de bonos de ahorro de EE.&nbsp;UU. usados para educaci&#243;n superior, ingresos ganados en el extranjero, e ingresos de Puerto Rico, Guam, Samoa Americana o las Islas Marianas del Norte.</p>
+          <h3 style="font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:#241a30;margin:28px 0 10px">&#191;Qu&#233; a&#241;o fiscal usa el Seguro Social para el IRMAA de 2027?</h3>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0 0 12px">El Seguro Social generalmente usa la declaraci&#243;n de impuestos de dos a&#241;os antes. Para el IRMAA de 2027, normalmente es tu declaraci&#243;n de 2025. A veces el IRS solo puede entregar una declaraci&#243;n de hasta tres a&#241;os antes.</p>
+          <h3 style="font-family:Poppins,sans-serif;font-size:20px;font-weight:700;color:#241a30;margin:28px 0 10px">&#191;Qu&#233; eventos califican para el Formulario SSA-44?</h3>
+          <p style="font-size:16.5px;color:#3a2f47;line-height:1.7;margin:0">Si un cambio importante en tu vida baj&#243; tus ingresos, puedes pedirle al Seguro Social que use un a&#241;o fiscal m&#225;s reciente con el Formulario SSA-44. Necesitar&#225;s pruebas del evento y de los ingresos m&#225;s bajos. Los eventos que califican son: fallecimiento del c&#243;nyuge; matrimonio; divorcio o anulaci&#243;n; dejar de trabajar o reducir tus horas de trabajo; p&#233;rdida de una propiedad que te daba ingresos (no una venta que t&#250; decidiste, ni el riesgo normal de una inversi&#243;n); p&#233;rdida o reducci&#243;n de ingresos de pensi&#243;n; y un pago de acuerdo de un empleador.</p>
         </div>
       </div>
 
