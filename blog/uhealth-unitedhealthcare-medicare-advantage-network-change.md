@@ -5,6 +5,7 @@ title: "UHealth Leaving UnitedHealthcare Medicare? Your 2027 Miami Options"
 description: "UHealth stays in-network for UnitedHealthcare Preferred Care Network through Dec. 31, 2026, then goes out of network Jan. 1, 2027. Get a free 2027 network check before December 7."
 keywords: "UHealth UnitedHealthcare 2027, UHealth Preferred Care Network, University of Miami Health Medicare Advantage, Bascom Palmer Medicare Advantage, Sylvester Medicare Advantage, Medicare Advantage Miami-Dade, Medicare Advantage Broward, Medicare open enrollment 2027, AEP Miami"
 date: 2026-10-07T12:00:00.000Z
+dateModified: 2026-12-07
 lang: en
 hreflang_es: /es/blog/cambio-red-uhealth-unitedhealthcare-medicare-advantage/
 permalink: /blog/uhealth-unitedhealthcare-medicare-advantage-network-change/
@@ -23,6 +24,16 @@ If you have a **UnitedHealthcare Medicare Advantage plan** and see doctors throu
 <div class="timeline-note"><strong>On Preferred Care Network with a Baptist Health primary care doctor?</strong> Baptist Health's primary care list says Preferred Care Network will exclude Baptist Health Medical Group Physicians, LLC as of January 1, 2027. Read <a href="/blog/baptist-health-primary-care-leaving-pcn-2027/">Baptist Primary Care Doctors Leave UHC PCN Medicare 2027</a>.</div>
 
 <div class="quick-answer" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Check your doctors</p><p style="margin:0 0 12px;font-size:16px;line-height:1.5;color:#3a2468;">A licensed bilingual Florida agent can check whether your doctors will be in network on your 2027 plan, at no cost.</p><a href="#network-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'doctor_network_check',target:'network_check'})">Check if your doctor is in network →</a></div>
+
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">After Annual Enrollment closes on December 7, 2026, you may still have options:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
+<li style="margin:0 0 6px;">If you're in a Medicare Advantage plan, the Medicare Advantage Open Enrollment Period (January 1–March 31, 2027) lets you make one change: switch to another Medicare Advantage plan, or return to Original Medicare and join a separate drug plan. Coverage starts the first of the month after the plan gets your request. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">A Special Enrollment Period may apply if you move (generally 2 full months after you move). Medicare may also grant one if you're notified of a significant change in your plan's provider network, but those are reviewed case by case. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Special Enrollment Periods</a>)</li>
+<li style="margin:0 0 6px;">If a 5-star Medicare plan is available in your area, you can use the 5-star Special Enrollment Period once between December 8, 2026, and November 30, 2027.</li>
+<li style="margin:0 0 6px;">If you have Medicaid or Extra Help, you can make certain coverage changes once a calendar month — for example, switch drug plans, or leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a stand-alone drug plan. If you have full Medicaid, you may also join or switch to an integrated D-SNP once a month, if one is available in your area.</li>
+<li style="margin:0 0 6px;">Medigap guaranteed-issue rights apply in limited situations, such as when your Medicare Advantage plan leaves Medicare or no longer covers where you live and you switch to Original Medicare — not automatically because a doctor leaves the network. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+</ul>
+<a href="#network-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'network_check'})">Check if your doctor is in network →</a></div>
 
 ## Who is affected?
 
@@ -112,6 +123,9 @@ No. This information does not mean everyone should change. Review your exact net
 - [UnitedHealthcare: network update with UHealth](https://www.uhc.com/uhealth)
 - [UHealth: Preferred Care Network update](https://umiamihealth.org/en/uhc/preferred-care-network)
 - [Medicare Plan Compare](https://www.medicare.gov/plan-compare/)
+- [Medicare.gov: joining a plan (including the Medicare Advantage Open Enrollment Period)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
+- [Medicare.gov: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
+- [Medicare.gov: When can I buy a Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when)
 
 <div class="bottom-cta"><h3>December 7 will arrive fast.</h3><p>Call now for a free 2027 provider-network and plan review with a licensed bilingual Florida agent.</p><a href="tel:18003806821" class="bottom-cta-btn">Call 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=I%20need%20a%202027%20Medicare%20network%20check%20for%20UHealth" class="cta-text-link">Or message us on WhatsApp →</a></div>
 

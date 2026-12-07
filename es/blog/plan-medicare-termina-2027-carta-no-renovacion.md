@@ -5,6 +5,7 @@ title: "Su plan de Medicare termina en 2027: qué significa la carta de no renov
 description: "¿Recibió un Aviso de No Renovación? Su plan de Medicare se va el próximo año. Conozca sus fechas límite, su Período de Inscripción Especial y sus derechos de emisión garantizada de Medigap."
 keywords: "no renovación plan Medicare 2027, plan Medicare Advantage termina 2027, aviso de no renovación, período de inscripción especial Medicare, Medigap emisión garantizada Florida, agente de Medicare en español Miami"
 date: 2026-10-21T12:00:00.000Z
+dateModified: 2026-12-07
 lang: es
 permalink: /es/blog/plan-medicare-termina-2027-carta-no-renovacion/
 hreflang_en: medicare-plan-ending-2027-non-renewal-letter
@@ -17,6 +18,17 @@ hreflang_en: medicare-plan-ending-2027-non-renewal-letter
 Recibir esta carta preocupa, pero tienes opciones y tiempo para actuar. No pierdes Medicare, y tienes más de una oportunidad para inscribirte. Aquí te explicamos qué significa la carta y qué hacer.
 
 <div class="alert-box"><strong>Guarda tu carta de no renovación</strong><span>Es tu prueba de que tu plan termina. Puedes necesitar una copia para usar tu Período de Inscripción Especial o tus derechos de emisión garantizada de Medigap.</span></div>
+
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Qué hacer después del 7 de diciembre</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si el contrato de tu plan con Medicare no se renueva, tienes un Período de Inscripción Especial del 8 de diciembre de 2026 hasta el último día de febrero de 2027 para cambiarte a otro plan. Si no te inscribes en otro plan Medicare Advantage antes de que termine tu plan actual, Medicare indica que quedarás inscrito en Medicare Original. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Períodos de Inscripción Especial</a>)</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si te pasas a Medicare Original, es posible que tengas derecho de emisión garantizada para comprar ciertas pólizas Medigap. Puedes solicitar desde 60 días antes de que termine tu cobertura de Medicare Advantage y no más de 63 días después de que termine. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Otras opciones también pueden aplicar:</p>
+<ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
+<li style="margin:0 0 6px;">El Período de Inscripción Abierta de Medicare Advantage, del 1 de enero al 31 de marzo de 2027, si estás en un plan Medicare Advantage (un cambio a otro plan Medicare Advantage, o volver a Medicare Original con un plan de medicamentos por separado). (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">Un Período de Inscripción Especial si te mudas (por lo general, 2 meses completos después de la mudanza).</li>
+<li style="margin:0 0 6px;">El Período de Inscripción Especial de 5 estrellas una sola vez entre el 8 de diciembre de 2026 y el 30 de noviembre de 2027, si hay un plan de 5 estrellas en tu área.</li>
+<li style="margin:0 0 6px;">Si tienes Medicaid o Ayuda Adicional (Extra Help), ciertos cambios de cobertura una vez por mes calendario (por ejemplo, cambiarte de plan de medicamentos, o dejar un plan Medicare Advantage con medicamentos y volver a Medicare Original con un plan de medicamentos independiente).</li>
+</ul>
+<a href="#plan-ending-help" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'plan_ending_help'})">Ayúdame a reemplazar mi plan →</a></div>
 
 ## Tus fechas si tu plan no se renueva para 2027
 
