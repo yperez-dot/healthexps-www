@@ -110,7 +110,7 @@ Durante tus 6 meses de Inscripción Abierta de Medigap, que empiezan el mes en q
 }
 </script>
 
-*The Health Experts Insurance es una agencia de seguros independiente y licenciada en Doral, FL. [Añadir aviso TPMO estándar — versión actualizada 2027.]*
+*The Health Experts Insurance es una agencia de seguros independiente y licenciada en Doral, FL.*
 
 <div class="under65-block" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:28px 0;color:#3a2468;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;">
 <div style="flex:1 1 300px;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">¿Familia menor de 65?</p>
