@@ -16,7 +16,7 @@ permalink: /es/blog/cobra-vs-mercado-de-salud/
 
 **¿Perdiste tu trabajo, o te redujeron las horas, en Miami-Dade o Broward? Tienes tres caminos para seguir con seguro médico: el COBRA, un plan del Mercado o un plan privado. Cada uno tiene su propio plazo y sus propias reglas. Aquí te explicamos cómo compararlos antes de pagar nada.**
 
-<p class="source-note">Actualizado el 2 de noviembre de 2026 para la Inscripción Abierta 2027. Los datos vienen del Departamento de Trabajo de EE. UU., CuidadoDeSalud.gov y Medicare.gov, con enlaces abajo.</p>
+<p class="source-note">Actualizado el 9 de diciembre de 2026 para la Inscripción Abierta 2027. Los datos vienen del Departamento de Trabajo de EE. UU., CuidadoDeSalud.gov y Medicare.gov, con enlaces abajo.</p>
 
 <div class="quick-answer"><span class="qa-label">Respuesta rápida</span>
 <ul><li><strong>El COBRA</strong> te deja quedarte con el mismo plan del trabajo, normalmente hasta <strong>18 meses</strong>. Pagas la prima completa, incluida la parte que pagaba tu empleador, <strong>más un 2%</strong>. Tienes <strong>60 días</strong> para elegirlo (<a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers">Departamento de Trabajo</a>, en inglés).</li>
@@ -73,6 +73,33 @@ Más información en nuestra página de [seguro médico privado en Miami](/es/se
 - **Si cancelas el COBRA por tu cuenta** fuera de la Inscripción Abierta, en general tienes que esperar a la próxima Inscripción Abierta, a menos que tengas otro evento de vida ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)).
 - **Los planes privados** pueden aceptar solicitudes cualquier mes, pero la aprobación depende de tus respuestas de salud. Confirma la fecha de inicio del plan nuevo antes de cancelar el COBRA.
 
+## ¿Se acaba tu COBRA o sube de precio el 1 de enero?
+
+**¿Tu COBRA se termina, o sube de precio el 1 de enero?** Todavía tienes poco tiempo para organizar tu próxima cobertura. Esta sección es para ti si tu COBRA termina el 31 de diciembre o cerca de esa fecha, si el precio de tu COBRA sube el 1 de enero, o si estás en el COBRA de otra persona, por ejemplo tu cónyuge o tus padres, y esa cobertura se termina.
+
+### Las fechas que importan
+
+| Fecha | Qué pasa |
+|---|---|
+| 1 de noviembre | Empezó la Inscripción Abierta del Mercado. |
+| **15 de diciembre** | Último día para inscribirte o cambiar de plan y tener cobertura desde el 1 de enero. |
+| 1 de enero | La cobertura empieza si te inscribiste antes del 15 de diciembre y pagaste tu primera prima. |
+| 15 de enero | Termina la Inscripción Abierta. Después necesitas un Período Especial de Inscripción. |
+| 1 de febrero | La cobertura empieza si te inscribiste del 16 de diciembre al 15 de enero y pagaste tu primera prima. |
+| 60 días | Tiempo que tienes para elegir el COBRA, contado desde que termina tu cobertura o recibes el aviso del COBRA, lo que pase después. |
+
+Fuentes: [CuidadoDeSalud.gov, fechas y plazos](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/) y [preguntas sobre COBRA del Departamento de Trabajo](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers) (en inglés).
+
+### Un orden sencillo para seguir
+
+1. **Busca la fecha en que termina tu COBRA y tu aviso de elección.** Pídele a tu administrador el precio exacto.
+2. **Decide antes del 15 de diciembre** si quieres un plan del Mercado que empiece el 1 de enero.
+3. **Pide las cotizaciones lado a lado:** tu precio del COBRA, un plan del Mercado y un plan privado.
+4. **Confirma la fecha de inicio del plan nuevo antes de terminar el COBRA.** CuidadoDeSalud.gov dice que siempre revises la fecha de inicio antes de terminar el COBRA, porque si lo terminas antes por tu cuenta, podrías tener que esperar a la próxima Inscripción Abierta.
+5. **Guarda tus documentos.** Puede que tengas que enviar comprobante de cuándo terminó tu cobertura.
+
+Ninguna de las tres opciones es la correcta para todos. El COBRA conserva lo que ya conoces. El Mercado puede traer ahorros y cubre condiciones preexistentes. Un plan privado puede encajar con algunas personas sanas que no califican para ahorros.
+
 ## ¿Tienes 65 años o más? Lee esto primero
 
 Para Medicare, el COBRA no cuenta como seguro del trabajo. Tu Período Especial de Inscripción para la Parte B termina **8 meses después de que termine tu empleo o tu seguro del trabajo**, lo que pase primero, y tener COBRA no cambia esa fecha ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start), en inglés). Si te pasas, podrías pagar una multa por inscripción tardía de la Parte B mientras tengas la Parte B. Si ya tienes edad para Medicare y acabas de dejar un trabajo, [habla con un agente de Medicare](/es/agente-de-medicare-miami/) ahora.
@@ -109,6 +136,18 @@ Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera 
 
 No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start), en inglés).
 
+### Mi COBRA termina el 31 de diciembre. ¿Qué opciones tengo?
+
+Puedes inscribirte en un plan del Mercado durante la Inscripción Abierta, que va hasta el 15 de enero. Inscríbete antes del 15 de diciembre si quieres cobertura desde el 1 de enero. También puedes calificar para un Período Especial de Inscripción si pierdes la cobertura en los próximos 60 días o la perdiste en los últimos 60 días. Si calificas para Medicaid o CHIP, puedes inscribirte en cualquier momento. Un plan privado es otra opción para cotizar. Pídenos que revisemos las fechas de tu caso para que no te quedes sin cobertura.
+
+### Mi COBRA sube de precio el 1 de enero. ¿Puedo cambiarme?
+
+Sí. Durante la Inscripción Abierta (del 1 de noviembre al 15 de enero) puedes inscribirte en un plan del Mercado sin importar por qué terminas el COBRA. Para tener cobertura desde el 1 de enero, inscríbete antes del 15 de diciembre. Confirma la fecha de inicio de tu plan nuevo antes de terminar el COBRA ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)).
+
+### ¿Qué pasa si me paso del 15 de diciembre?
+
+Si te inscribes del 16 de diciembre al 15 de enero, la cobertura empieza el 1 de febrero. Después del 15 de enero necesitas un Período Especial de Inscripción, por ejemplo por perder cobertura ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)). Si todavía puedes elegir el COBRA, pregúntanos antes de dejarlo vencer para revisar tus opciones.
+
 ## Confirma con las fuentes oficiales
 
 - [Departamento de Trabajo de EE. UU.: preguntas sobre COBRA](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers) (en inglés)
@@ -134,7 +173,10 @@ Prefer English? Read [COBRA vs. the Marketplace](/blog/cobra-vs-marketplace-losi
     {"@type": "Question", "name": "¿El Mercado es más barato que el COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "Puede serlo, sobre todo si el ingreso de tu hogar te da derecho a un subsidio. Para 2027, el subsidio está disponible en general entre el 100% y el 400% del nivel federal de pobreza. Por encima de eso, compara los planes del Mercado a precio completo, el COBRA y una cotización de plan privado."}},
     {"@type": "Question", "name": "¿Los planes privados cubren condiciones preexistentes?", "acceptedAnswer": {"@type": "Answer", "text": "Los planes privados que ofrecemos no las cubren. Son planes a corto plazo que hacen preguntas de salud. Si tienes una condición de salud, un plan del Mercado tiene que cubrirla, y el COBRA mantiene el plan que ya tienes."}},
     {"@type": "Question", "name": "¿Puedo dejar el COBRA después y pasarme a un plan del Mercado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera de la Inscripción Abierta, cancelar el COBRA por tu cuenta no te da un Período Especial de Inscripción. Que se acabe el COBRA sí (CuidadoDeSalud.gov)."}},
-    {"@type": "Question", "name": "¿El COBRA me protege de la multa de la Parte B de Medicare?", "acceptedAnswer": {"@type": "Answer", "text": "No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA (Medicare.gov)."}}
+    {"@type": "Question", "name": "¿El COBRA me protege de la multa de la Parte B de Medicare?", "acceptedAnswer": {"@type": "Answer", "text": "No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA (Medicare.gov)."}},
+    {"@type": "Question", "name": "Mi COBRA termina el 31 de diciembre. ¿Qué opciones tengo?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes inscribirte en un plan del Mercado durante la Inscripción Abierta, que va hasta el 15 de enero. Inscríbete antes del 15 de diciembre si quieres cobertura desde el 1 de enero. También puedes calificar para un Período Especial de Inscripción si pierdes la cobertura en los próximos 60 días o la perdiste en los últimos 60 días. Si calificas para Medicaid o CHIP, puedes inscribirte en cualquier momento. Un plan privado es otra opción para cotizar. Pídenos que revisemos las fechas de tu caso para que no te quedes sin cobertura."}},
+    {"@type": "Question", "name": "Mi COBRA sube de precio el 1 de enero. ¿Puedo cambiarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Durante la Inscripción Abierta (del 1 de noviembre al 15 de enero) puedes inscribirte en un plan del Mercado sin importar por qué terminas el COBRA. Para tener cobertura desde el 1 de enero, inscríbete antes del 15 de diciembre. Confirma la fecha de inicio de tu plan nuevo antes de terminar el COBRA (CuidadoDeSalud.gov)."}},
+    {"@type": "Question", "name": "¿Qué pasa si me paso del 15 de diciembre?", "acceptedAnswer": {"@type": "Answer", "text": "Si te inscribes del 16 de diciembre al 15 de enero, la cobertura empieza el 1 de febrero. Después del 15 de enero necesitas un Período Especial de Inscripción, por ejemplo por perder cobertura (CuidadoDeSalud.gov). Si todavía puedes elegir el COBRA, pregúntanos antes de dejarlo vencer para revisar tus opciones."}}
   ]
 }
 </script>

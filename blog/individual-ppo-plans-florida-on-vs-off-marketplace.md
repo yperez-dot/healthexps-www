@@ -68,7 +68,7 @@ What an independent broker can do is compare the plans we are appointed with, ch
 
 ## If your COBRA ended
 
-If your COBRA coverage ended or is about to end, you may have **60 days** to enroll in a Marketplace plan with a Special Enrollment Period. This applies when COBRA runs out or is no longer available, not when you cancel it on your own ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)). For January 1 coverage in the Marketplace, enroll by December 15. See our guide [COBRA Ending? What to Do Before January 1](/blog/cobra-ending-what-to-do-before-january-1/).
+If your COBRA coverage ended or is about to end, you may have **60 days** to enroll in a Marketplace plan with a Special Enrollment Period. This applies when COBRA runs out or is no longer available, not when you cancel it on your own ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)). For January 1 coverage in the Marketplace, enroll by December 15. See our guide [COBRA vs. the Marketplace: What to Do When You Lose Job Coverage](/blog/cobra-vs-marketplace-losing-job-coverage/).
 
 <div class="inline-cta private-route-cta"><div class="inline-cta-text"><strong>Want an individual PPO quote?</strong><span>Tell us your ZIP code, doctors and budget. We'll show you the options we can offer, on and off the Marketplace, at no cost to you.</span></div><a href="/private-health-insurance-miami/#priv-quote-form" class="inline-cta-btn" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'individual_ppo_guide',target:'private_page_form'})">Ask for a quote&nbsp;→</a></div>
 
