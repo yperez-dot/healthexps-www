@@ -111,3 +111,8 @@ Durante tus 6 meses de Inscripción Abierta de Medigap, que empiezan el mes en q
 </script>
 
 *The Health Experts Insurance es una agencia de seguros independiente y licenciada en Doral, FL. [Añadir aviso TPMO estándar — versión actualizada 2027.]*
+
+<div class="under65-block" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:28px 0;color:#3a2468;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;">
+<div style="flex:1 1 300px;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">¿Familia menor de 65?</p>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#3a2468;">¿Tienes familiares menores de 65 que están perdiendo el COBRA o el seguro del trabajo? También los ayudamos con planes privados y del Mercado.</p></div>
+<a href="/es/seguro-medico-privado-miami/" style="display:inline-block;background:#452068;color:#ffffff;padding:10px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'under65_block',target:'private_page'})">Ver opciones privadas →</a></div>
