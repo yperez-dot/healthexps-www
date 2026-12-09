@@ -88,7 +88,7 @@ Puedes enfrentar una multa permanente por inscripción tardía en la Parte B, ad
 }
 </script>
 
-*The Health Experts Insurance es una agencia de seguros independiente y licenciada en Doral, FL. [Añadir aviso TPMO estándar donde se mencionen productos de Medicare — versión 2027.]*
+*The Health Experts Insurance es una agencia de seguros independiente y licenciada en Doral, FL.*
 
 
 <div class="under65-block" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:28px 0;color:#3a2468;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;">
