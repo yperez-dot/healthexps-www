@@ -53,6 +53,29 @@ Para 2026, el primer nivel de IRMAA comienza en $109,000 para una persona que de
 
 El IRMAA de la Parte D añade un monto adicional según los ingresos, de $14.50 a $91.00 al mes, que se paga directamente a Medicare — aunque la prima de tu plan de medicamentos sea $0.
 
+<h2 id="what-counts-as-income">Qué ingreso cuenta el IRMAA</h2>
+
+El IRMAA usa tu **ingreso bruto ajustado modificado (MAGI)**: el **ingreso bruto ajustado (AGI)** de tu declaración federal, más los **intereses exentos de impuestos**. El Seguro Social generalmente usa la declaración de **hace 2 años**. Para el IRMAA de 2026, es tu declaración de 2024. Para 2027, es la de 2025.
+
+**Suele contar**
+
+- Salarios
+- Pensiones y distribuciones de IRA/401(k), incluidas las conversiones Roth
+- El Seguro Social gravable
+- Intereses y dividendos
+- Ganancias de capital, incluso al vender una vivienda por encima de la exclusión o al vender inversiones
+- Ingresos de alquiler y de un negocio
+- Intereses de bonos municipales exentos de impuestos
+
+**Suele no contar**
+
+- Retiros calificados de un Roth IRA
+- El Seguro Social no gravado
+- Retiros calificados de una HSA
+- La porción excluida de la ganancia por la venta de vivienda
+
+<p style="font-size:13.5px;color:#7a6a4f;margin:0 0 20px;">Fuente: <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" target="_blank" rel="noopener" style="color:#452068;font-weight:600;">SSA POMS HI 01101.010</a> (MAGI = AGI + intereses exentos de impuestos; las primas de 2027 generalmente usan la declaración de 2025); Medicare.gov (MAGI de la declaración del IRS de hace 2 años). Lo que entra — o no entra — en el AGI sigue las reglas del Formulario 1040 del IRS.</p>
+
 ## Lo más importante: IRMAA es un precipicio, no una cuesta
 
 Si te pasas del límite por **un solo dólar**, pagas el recargo completo de ese nivel durante todo el año. Un ingreso de $109,001 y uno de $109,000 pueden significar una diferencia de más de mil dólares al año en primas de Medicare. Por eso, planificar IRMAA es en realidad planificar *el momento de tus ingresos*.
@@ -92,7 +115,7 @@ IRMAA no es un castigo por hacer algo mal — es una prima según los ingresos, 
 ## Preguntas frecuentes
 
 **¿En qué ingresos se basa IRMAA?**
-En tu ingreso bruto ajustado modificado (MAGI) — el ingreso bruto ajustado más los intereses exentos de impuestos — de tu declaración federal de hace dos años. Tu IRMAA de 2026 se basa en tu declaración de 2024.
+En tu ingreso bruto ajustado modificado (MAGI) — el ingreso bruto ajustado más los intereses exentos de impuestos — de tu declaración federal de hace dos años. Tu IRMAA de 2026 se basa en tu declaración de 2024. Suelen contar salarios, pensiones, distribuciones de IRA/401(k) (incluidas las conversiones Roth), el Seguro Social gravable, intereses, dividendos, ganancias de capital, ingresos de alquiler y de un negocio, y los intereses de bonos municipales exentos de impuestos. Suelen no contar los retiros calificados de un Roth IRA, el Seguro Social no gravado, los retiros calificados de una HSA y la porción excluida de la ganancia por la venta de vivienda.
 
 **¿Cuál es el límite de ingresos de IRMAA para 2026?**
 El recargo comienza por encima de $109,000 de MAGI de 2024 para declarantes individuales y $218,000 para matrimonios que declaran juntos. Hay niveles más altos según el ingreso, hasta un nivel máximo en $500,000/$750,000.
@@ -112,7 +135,7 @@ No. Se recalcula cada año según la declaración de impuestos de hace dos años
   "@type": "FAQPage",
   "inLanguage": "es",
   "mainEntity": [
-    {"@type": "Question", "name": "¿En qué ingresos se basa IRMAA?", "acceptedAnswer": {"@type": "Answer", "text": "En tu ingreso bruto ajustado modificado (MAGI), es decir el ingreso bruto ajustado más los intereses exentos de impuestos, de tu declaración federal de hace dos años. Tu IRMAA de 2026 se basa en tu declaración de 2024."}},
+    {"@type": "Question", "name": "¿En qué ingresos se basa IRMAA?", "acceptedAnswer": {"@type": "Answer", "text": "En tu ingreso bruto ajustado modificado (MAGI), es decir el ingreso bruto ajustado más los intereses exentos de impuestos, de tu declaración federal de hace dos años. Tu IRMAA de 2026 se basa en tu declaración de 2024. Suelen contar salarios, pensiones, distribuciones de IRA/401(k) (incluidas las conversiones Roth), el Seguro Social gravable, intereses, dividendos, ganancias de capital, ingresos de alquiler y de un negocio, y los intereses de bonos municipales exentos de impuestos. Suelen no contar los retiros calificados de un Roth IRA, el Seguro Social no gravado, los retiros calificados de una HSA y la porción excluida de la ganancia por la venta de vivienda."}},
     {"@type": "Question", "name": "¿Cuál es el límite de ingresos de IRMAA para 2026?", "acceptedAnswer": {"@type": "Answer", "text": "El recargo comienza por encima de $109,000 de MAGI de 2024 para declarantes individuales y $218,000 para matrimonios que declaran juntos. Hay niveles más altos según el ingreso, hasta un nivel máximo en $500,000 para individuales y $750,000 para conjuntas."}},
     {"@type": "Question", "name": "¿Puedo apelar IRMAA?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Si tus ingresos bajaron por un evento que cambió tu vida, como la jubilación, el matrimonio, el divorcio o el fallecimiento del cónyuge, presenta el Formulario SSA-44 y el Seguro Social puede recalcular tu recargo con tu ingreso actual."}},
     {"@type": "Question", "name": "¿IRMAA aplica a los planes Medicare Advantage?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. IRMAA se cobra sobre tu prima de la Parte B y como un monto separado de la Parte D, sin importar si eliges Medicare Original, un Suplemento o un plan Medicare Advantage."}},

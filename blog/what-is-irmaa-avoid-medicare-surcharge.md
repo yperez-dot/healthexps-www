@@ -53,6 +53,29 @@ For 2026, the first IRMAA threshold is $109,000 for a single filer and $218,000 
 
 Part D IRMAA adds a further income-based amount, $14.50 to $91.00 per month, paid to Medicare directly — even if your drug plan's premium is $0.
 
+<h2 id="what-counts-as-income">What income IRMAA counts</h2>
+
+IRMAA uses your **modified adjusted gross income (MAGI)**: your **adjusted gross income (AGI)** from your federal tax return, plus **tax-exempt interest**. Social Security generally uses the return from **2 years earlier**. For 2026 IRMAA, that is your 2024 return. For 2027, it is your 2025 return.
+
+**Usually counts**
+
+- Wages
+- Pensions and IRA/401(k) distributions, including Roth conversions
+- Taxable Social Security
+- Interest and dividends
+- Capital gains, including from selling a home above the exclusion or from investments
+- Rental and business income
+- Tax-exempt municipal bond interest
+
+**Usually does not count**
+
+- Qualified Roth IRA withdrawals
+- Untaxed Social Security
+- Qualified HSA withdrawals
+- The excluded portion of a home-sale gain
+
+<p style="font-size:13.5px;color:#7a6a4f;margin:0 0 20px;">Source: <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" target="_blank" rel="noopener" style="color:#452068;font-weight:600;">SSA POMS HI 01101.010</a> (MAGI = AGI + tax-exempt interest; 2027 premiums generally use the 2025 return); Medicare.gov (MAGI from the IRS return from 2 years ago). What is in — or left out of — AGI follows IRS Form 1040 rules.</p>
+
 ## The most important thing to know: IRMAA is a cliff, not a slope
 
 Cross a threshold by **one dollar** and you pay the entire tier's surcharge for the whole year. A $109,001 income and a $109,000 income can differ by well over a thousand dollars in annual Medicare premiums. This is why IRMAA planning is really *income-timing* planning.
@@ -92,7 +115,7 @@ IRMAA isn't a penalty for doing something wrong — it's a means-tested premium 
 ## Frequently Asked Questions
 
 **What income is IRMAA based on?**
-Your modified adjusted gross income (MAGI) — adjusted gross income plus tax-exempt interest — from your federal tax return two years prior. Your 2026 IRMAA is based on your 2024 return.
+Your modified adjusted gross income (MAGI) — adjusted gross income plus tax-exempt interest — from your federal tax return two years prior. Your 2026 IRMAA is based on your 2024 return. Common items that count include wages, pensions, IRA/401(k) distributions (including Roth conversions), taxable Social Security, interest, dividends, capital gains, rental and business income, and tax-exempt municipal bond interest. Qualified Roth IRA withdrawals, untaxed Social Security, qualified HSA withdrawals, and the excluded portion of a home-sale gain usually do not count.
 
 **What is the IRMAA income limit for 2026?**
 The surcharge begins above $109,000 in 2024 MAGI for single filers and $218,000 for married couples filing jointly. Higher tiers apply at higher incomes, up to a top tier at $500,000/$750,000.
@@ -111,7 +134,7 @@ No. It's recalculated every year based on the tax return from two years prior. I
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "What income is IRMAA based on?", "acceptedAnswer": {"@type": "Answer", "text": "Your modified adjusted gross income (MAGI) — adjusted gross income plus tax-exempt interest — from your federal tax return two years prior. Your 2026 IRMAA is based on your 2024 return."}},
+    {"@type": "Question", "name": "What income is IRMAA based on?", "acceptedAnswer": {"@type": "Answer", "text": "Your modified adjusted gross income (MAGI) — adjusted gross income plus tax-exempt interest — from your federal tax return two years prior. Your 2026 IRMAA is based on your 2024 return. Common items that count include wages, pensions, IRA/401(k) distributions (including Roth conversions), taxable Social Security, interest, dividends, capital gains, rental and business income, and tax-exempt municipal bond interest. Qualified Roth IRA withdrawals, untaxed Social Security, qualified HSA withdrawals, and the excluded portion of a home-sale gain usually do not count."}},
     {"@type": "Question", "name": "What is the IRMAA income limit for 2026?", "acceptedAnswer": {"@type": "Answer", "text": "The surcharge begins above $109,000 in 2024 MAGI for single filers and $218,000 for married couples filing jointly. Higher tiers apply at higher incomes, up to a top tier at $500,000 for single filers and $750,000 for joint filers."}},
     {"@type": "Question", "name": "Can I appeal IRMAA?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If your income dropped due to a life-changing event such as retirement, marriage, divorce, or the death of a spouse, file Form SSA-44 and Social Security can recalculate your surcharge using your current income."}},
     {"@type": "Question", "name": "Does IRMAA apply to Medicare Advantage plans?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. IRMAA is charged on your Part B premium and as a separate Part D amount regardless of whether you choose Original Medicare, a Medicare Supplement, or a Medicare Advantage plan."}},
