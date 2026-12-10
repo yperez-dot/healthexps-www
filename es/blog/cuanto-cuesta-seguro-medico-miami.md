@@ -18,13 +18,13 @@ hreflang_en: how-much-does-health-insurance-cost-miami
 <p>Para 2027, la Oficina de Regulación de Seguros de Florida (OIR) calcula que el <strong>plan Plata promedio para una persona de 28 años cuesta $776 al mes en Miami-Dade y $723 en Broward</strong> antes de cualquier subsidio. Con el subsidio federal promedio para alguien que gana $36,000, baja a unos <strong>$381 en Miami-Dade y $312 en Broward</strong>.</p>
 <p>Tu precio será distinto: la edad, el código postal, el uso de tabaco, la categoría del plan y el tamaño del hogar lo cambian. La Inscripción Abierta para 2027 va del <strong>1 de noviembre de 2026 al 15 de enero de 2027</strong>, y conviene inscribirse antes del <strong>15 de diciembre</strong> para tener cobertura el 1 de enero.</p></div>
 
-*Fuentes: ejemplos por condado de la OIR de Florida para 2027, para [una persona](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-single-36k.pdf) y para [una familia de cuatro](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-family-4-87k.pdf), publicados el 16 de octubre de 2026 (en inglés). La OIR indica que son promedios ilustrativos, sujetos a la revisión federal final, y que la prima y el subsidio reales aparecen en HealthCare.gov.*
+*La OIR publicó estos ejemplos por condado para 2027, para una persona y para una familia de cuatro, el 16 de octubre de 2026. La OIR indica que son promedios ilustrativos, sujetos a la revisión federal final, y que la prima y el subsidio reales aparecen en HealthCare.gov.*
 
 <div class="inline-cta"><div class="inline-cta-text"><strong>La Inscripción Abierta empieza el 1 de noviembre</strong><span>Recibe tus precios reales de 2027 para tu código postal, en español o inglés, sin costo.</span></div><a href="#cost-quote" class="inline-cta-btn">Comparar mis precios →</a></div>
 
 ## Lo que muestran los ejemplos de Florida para Miami-Dade y Broward
 
-Estos son los ejemplos del propio estado para un plan Plata promedio. Plata es la categoría más común: según la OIR, reúne cerca del 47% de las inscripciones del Mercado en Florida.
+Estos son los ejemplos del propio estado para un plan Plata promedio. Plata es la categoría más común: reúne cerca del 47% de las inscripciones del Mercado en Florida.
 
 | Ejemplo (mensual) | Condado | Prima Plata promedio | Subsidio federal promedio | Costo con subsidio |
 |---|---|---|---|---|
@@ -33,29 +33,29 @@ Estos son los ejemplos del propio estado para un plan Plata promedio. Plata es l
 | Familia de 4 (dos adultos de 40 años y dos niños de 10) que gana $87,000 | Miami-Dade | $2,917 | $1,698 | $1,219 |
 | Familia de 4 (dos adultos de 40 años y dos niños de 10) que gana $87,000 | Broward | $2,717 | $1,758 | $959 |
 
-En todo el estado, la OIR informa que la prima promedio del mercado individual en 2027 es de **$898 por persona al mes antes de subsidios**, un **10.4%** más que los $811 de 2026, ponderado por inscripción ([resumen de tarifas de la OIR](https://floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/aca-2027-web-tables_deliverable-part-1.pdf), en inglés). Es un promedio de todos los planes y edades, no una cotización.
+En todo el estado, la OIR informa que la prima promedio del mercado individual en 2027 es de **$898 por persona al mes antes de subsidios**, un **10.4%** más que los $811 de 2026, ponderado por inscripción. Es un promedio de todos los planes y edades, no una cotización.
 
 **Lo más barato no siempre sale más económico.** Los planes Bronce suelen tener una prima mensual más baja, pero deducibles más altos. Los planes Oro cuestan más al mes, pero menos cuando usas servicios médicos. Compara el costo total del año, no solo la prima.
 
 ## Qué cambia tu precio
 
-Según la ley ACA, las aseguradoras solo pueden usar cinco factores para fijar la prima de un plan del Mercado ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/how-plans-set-your-premiums/)):
+Según la ley ACA, las aseguradoras solo pueden usar cinco factores para fijar la prima de un plan del Mercado:
 
 1. **Edad.** La prima puede ser hasta 3 veces más alta para las personas mayores que para las jóvenes.
 2. **Lugar donde vives.** El código postal y el condado influyen. Por eso los precios de Miami-Dade y Broward no son iguales.
 3. **Uso de tabaco.** Las aseguradoras pueden cobrar hasta un 50% más a quienes usan tabaco.
 4. **A quién cubre.** Agregar a tu cónyuge o a tus hijos sube la prima.
-5. **Categoría del plan.** Bronce, Plata, Oro y Platino reparten los costos de forma distinta. En promedio, el plan paga cerca del 60% de los costos cubiertos en Bronce, 70% en Plata, 80% en Oro y 90% en Platino ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plans-categories/)).
+5. **Categoría del plan.** Bronce, Plata, Oro y Platino reparten los costos de forma distinta. En promedio, el plan paga cerca del 60% de los costos cubiertos en Bronce, 70% en Plata, 80% en Oro y 90% en Platino.
 
 Tu salud, tu historial médico y tu sexo **no** se pueden usar para fijar una prima ACA, y todos los planes del Mercado cubren condiciones preexistentes desde el primer día.
 
 ### El tipo de red también importa
 
-La red define qué médicos y hospitales puedes usar. Los planes **HMO** y **EPO** generalmente cubren solo la atención dentro de la red, salvo emergencias. Los planes **PPO** permiten ir fuera de la red con un costo mayor ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/)). En el resumen de tarifas 2027 del mercado individual de Florida, todas las aseguradoras aparecen con red HMO o EPO ([OIR](https://floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/aca-2027-web-tables_deliverable-part-1.pdf)), así que confirmar que tus médicos estén en la red es uno de los pasos más importantes.
+La red define qué médicos y hospitales puedes usar. Los planes **HMO** y **EPO** generalmente cubren solo la atención dentro de la red, salvo emergencias. Los planes **PPO** permiten ir fuera de la red con un costo mayor. En el resumen de tarifas 2027 del mercado individual de Florida, todas las aseguradoras aparecen con red HMO o EPO, así que confirmar que tus médicos estén en la red es uno de los pasos más importantes.
 
 ## Quién recibe ayuda para pagar en 2027
 
-El crédito tributario para la prima baja lo que pagas cada mes cuando compras en el Mercado. Para la cobertura de 2027, en general calificas si el ingreso de tu hogar está **entre el 100% y el 400% del nivel federal de pobreza (FPL)** ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)). Los ahorros del Mercado para 2027 usan las pautas de pobreza 2026 de [HHS](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines):
+El crédito tributario para la prima baja lo que pagas cada mes cuando compras en el Mercado. Para la cobertura de 2027, en general calificas si el ingreso de tu hogar está **entre el 100% y el 400% del nivel federal de pobreza (FPL)**. Los ahorros del Mercado para 2027 usan las pautas federales de pobreza 2026:
 
 | Personas en el hogar | 100% FPL | 400% FPL |
 |---|---|---|
@@ -66,26 +66,26 @@ El crédito tributario para la prima baja lo que pagas cada mes cuando compras e
 
 *Las cifras del 400% son 4 veces la pauta de HHS para los 48 estados contiguos. CuidadoDeSalud.gov publicará sus tablas de ingresos 2027 el 1 de noviembre.*
 
-**Cuánto pagas tú:** para 2027, el IRS fija la parte de tu ingreso que se espera que pagues por el plan Plata de referencia entre el **2.15% y el 10.22%**, según tus ingresos ([IRS Rev. Proc. 2026-26](https://www.irs.gov/pub/irs-drop/rp-26-26.pdf), en inglés). El subsidio cubre el resto del precio de referencia, y lo puedes usar en cualquier categoría.
+**Cuánto pagas tú:** para 2027, el IRS fija la parte de tu ingreso que se espera que pagues por el plan Plata de referencia entre el **2.15% y el 10.22%**, según tus ingresos. El subsidio cubre el resto del precio de referencia, y lo puedes usar en cualquier categoría.
 
-**Ahorros adicionales en Plata:** si tu ingreso es lo bastante bajo, las reducciones de costos compartidos bajan tu deducible y copagos, pero solo en planes Plata ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plans-categories/)).
+**Ahorros adicionales en Plata:** si tu ingreso es lo bastante bajo, las reducciones de costos compartidos bajan tu deducible y copagos, pero solo en planes Plata.
 
 También aplican otras reglas:
 
-- **Menos del 100% FPL:** probablemente no califique para ahorros del Mercado, pero podría calificar para Medicaid ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)).
+- **Menos del 100% FPL:** probablemente no califique para ahorros del Mercado, pero podría calificar para Medicaid.
 - **Seguro del trabajo:** si tu trabajo te ofrece un plan asequible, o el plan familiar de tu cónyuge te incluye, normalmente no recibes subsidio.
-- **Estatus migratorio:** el Tesoro y el IRS propusieron reglas que, a partir de 2027, limitan el crédito a ciudadanos estadounidenses, nacionales de EE. UU. y ciertos inmigrantes con presencia legal ([IRS](https://www.irs.gov/newsroom/treasury-and-irs-move-to-protect-health-care-benefits-for-eligible-americans), en inglés). Si no eres ciudadano, pídenos que revisemos tu caso antes de solicitar.
+- **Estatus migratorio:** el Tesoro y el IRS propusieron reglas que, a partir de 2027, limitan el crédito a ciudadanos estadounidenses, nacionales de EE. UU. y ciertos inmigrantes con presencia legal. Si no eres ciudadano, pídenos que revisemos tu caso antes de solicitar.
 
 ## ¿Ganas demasiado para el subsidio? Tus opciones
 
 Por encima del 400% FPL no recibes el crédito tributario en 2027, así que pagas el precio completo. Aun así, tienes opciones:
 
 - **Compara el costo total del año, no solo la prima.** Un plan Bronce tiene una prima más baja, pero un plan Oro puede salir más económico si vas al médico con frecuencia.
-- **Considera los planes compatibles con HSA.** Todos los planes Bronce y Catastróficos funcionan con una cuenta de ahorros para la salud (HSA), que te permite apartar dinero antes de impuestos para gastos médicos ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plans-categories/)).
-- **¿Tienes menos de 30 años?** Podrías comprar un plan Catastrófico con una prima más baja ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/catastrophic-health-plans/)).
-- **Revisa tu ingreso estimado.** Los ahorros se basan en tu ingreso bruto ajustado modificado esperado para 2027. Algunos ajustes, como los aportes a una IRA convencional, bajan el ingreso bruto ajustado ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)). Consulta con tu asesor de impuestos qué aplica en tu caso.
-- **Compre directamente con la aseguradora.** Los planes ACA también se venden fuera del Mercado, con las mismas protecciones pero sin subsidio. El resumen 2027 de la OIR muestra aseguradoras que venden solo fuera del Mercado ([OIR](https://floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/aca-2027-web-tables_deliverable-part-1.pdf)).
-- **Conoce las diferencias de los planes que no son ACA.** Los planes de corto plazo no están sujetos a las reglas federales que prohíben excluir condiciones preexistentes ni a las que exigen cobertura completa ([CMS](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms), en inglés). Te explicamos las diferencias antes de que compres.
+- **Considera los planes compatibles con HSA.** Todos los planes Bronce y Catastróficos funcionan con una cuenta de ahorros para la salud (HSA), que te permite apartar dinero antes de impuestos para gastos médicos.
+- **¿Tienes menos de 30 años?** Podrías comprar un plan Catastrófico con una prima más baja.
+- **Revisa tu ingreso estimado.** Los ahorros se basan en tu ingreso bruto ajustado modificado esperado para 2027. Algunos ajustes, como los aportes a una IRA convencional, bajan el ingreso bruto ajustado. Consulta con tu asesor de impuestos qué aplica en tu caso.
+- **Compre directamente con la aseguradora.** Los planes ACA también se venden fuera del Mercado, con las mismas protecciones pero sin subsidio. El resumen 2027 de la OIR muestra aseguradoras que venden solo fuera del Mercado.
+- **Conoce las diferencias de los planes que no son ACA.** Los planes de corto plazo no están sujetos a las reglas federales que prohíben excluir condiciones preexistentes ni a las que exigen cobertura completa. Te explicamos las diferencias antes de que compres.
 
 ¿Estás sano y ganas más del límite? Compara también un [seguro médico privado en Miami](/es/seguro-medico-privado-miami/): algunos planes aceptan solicitudes cualquier mes.
 
@@ -95,15 +95,15 @@ Por encima del 400% FPL no recibes el crédito tributario en 2027, así que paga
 
 ## Fechas clave de la Inscripción Abierta 2027
 
-Según [CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/):
+Fechas para el año del plan 2027:
 
 - **1 de noviembre de 2026:** empieza la Inscripción Abierta.
 - **15 de diciembre de 2026:** último día para inscribirse con cobertura desde el 1 de enero de 2027.
 - **15 de enero de 2027:** termina la Inscripción Abierta. Los planes elegidos del 16 de diciembre al 15 de enero empiezan el 1 de febrero.
 
-Después del 15 de enero, solo puedes inscribirte con un Período de Inscripción Especial, por ejemplo si pierdes el seguro del trabajo, te mudas o tienes un bebé ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)). ¿Vas a perder el plan del trabajo? Compara primero las [alternativas al COBRA en Miami](/es/alternativas-cobra-miami/).
+Después del 15 de enero, solo puedes inscribirte con un Período de Inscripción Especial, por ejemplo si pierdes el seguro del trabajo, te mudas o tienes un bebé. ¿Vas a perder el plan del trabajo? Compara primero las [alternativas al COBRA en Miami](/es/alternativas-cobra-miami/).
 
-¿Ya tienes un plan del Mercado? Si no haces nada antes del 15 de diciembre, podrían renovarlo automáticamente. Actualiza tu ingreso y compare planes para recibir el subsidio correcto ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/keep-or-change-plan/)).
+¿Ya tienes un plan del Mercado? Si no haces nada antes del 15 de diciembre, podrían renovarlo automáticamente. Actualiza tu ingreso y compare planes para recibir el subsidio correcto.
 
 ## Cómo ver tu precio real para 2027
 
@@ -149,7 +149,7 @@ En los ejemplos del estado para 2027, sí. El plan Plata promedio para una perso
 
 ### ¿Quién recibe ayuda para pagar la prima en 2027?
 
-En general, los hogares con ingresos entre el 100% y el 400% del nivel federal de pobreza que compran en el Mercado. Para la cobertura de 2027 eso es de unos $15,960 a $63,840 para una persona, o de $33,000 a $132,000 para una familia de cuatro, según las [pautas de pobreza 2026 de HHS](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines). Hay otras reglas, como no tener un plan de trabajo asequible.
+En general, los hogares con ingresos entre el 100% y el 400% del nivel federal de pobreza que compran en el Mercado. Para la cobertura de 2027 eso es de unos $15,960 a $63,840 para una persona, o de $33,000 a $132,000 para una familia de cuatro, según las pautas federales de pobreza 2026. Hay otras reglas, como no tener un plan de trabajo asequible.
 
 ### ¿Qué hago si gano demasiado para el subsidio?
 
@@ -157,13 +157,13 @@ Puedes comprar cualquier plan del Mercado a precio completo, o un plan ACA direc
 
 ### ¿Cuándo me puedo inscribir para 2027?
 
-La Inscripción Abierta va del 1 de noviembre de 2026 al 15 de enero de 2027. Inscríbete antes del 15 de diciembre para tener cobertura desde el 1 de enero. Los planes elegidos del 16 de diciembre al 15 de enero empiezan el 1 de febrero ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)).
+La Inscripción Abierta va del 1 de noviembre de 2026 al 15 de enero de 2027. Inscríbete antes del 15 de diciembre para tener cobertura desde el 1 de enero. Los planes elegidos del 16 de diciembre al 15 de enero empiezan el 1 de febrero.
 
 ### ¿Mi salud cambia lo que pago?
 
-No en los planes ACA. Las aseguradoras no pueden usar tu salud, tu historial médico ni tu sexo para fijar la prima del Mercado ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/how-plans-set-your-premiums/)). Los planes que no son ACA, como los de corto plazo, siguen otras reglas.
+No en los planes ACA. Las aseguradoras no pueden usar tu salud, tu historial médico ni tu sexo para fijar la prima del Mercado. Los planes que no son ACA, como los de corto plazo, siguen otras reglas.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [OIR de Florida: prima Plata promedio 2027, una persona que gana $36,000 (PDF, en inglés)](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-single-36k.pdf)
 - [OIR de Florida: prima Plata promedio 2027, familia de cuatro que gana $87,000 (PDF, en inglés)](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-family-4-87k.pdf)
@@ -173,6 +173,13 @@ No en los planes ACA. Las aseguradoras no pueden usar tu salud, tu historial mé
 - [HHS: pautas de pobreza 2026 (en inglés)](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines)
 - [IRS Rev. Proc. 2026-26: porcentajes aplicables 2027 (PDF, en inglés)](https://www.irs.gov/pub/irs-drop/rp-26-26.pdf)
 - [CuidadoDeSalud.gov: fechas de la Inscripción Abierta](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)
+- [CMS: hoja informativa sobre planes a corto plazo y beneficios exceptuados no coordinados (en inglés)](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms)
+- [CuidadoDeSalud.gov: Categorías de planes (Bronce, Plata, Oro, Platino)](https://www.cuidadodesalud.gov/es/choose-a-plan/plans-categories/)
+- [CuidadoDeSalud.gov: Mantén o cambia tu plan](https://www.cuidadodesalud.gov/es/keep-or-change-plan/)
+- [CuidadoDeSalud.gov: Período de Inscripción Especial](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)
+- [CuidadoDeSalud.gov: Planes de salud catastróficos](https://www.cuidadodesalud.gov/es/choose-a-plan/catastrophic-health-plans/)
+- [CuidadoDeSalud.gov: Tipos de planes de salud (HMO, PPO, EPO)](https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/)
+- [IRS: Tesoro y el IRS actúan para proteger los beneficios de salud (en inglés)](https://www.irs.gov/newsroom/treasury-and-irs-move-to-protect-health-care-benefits-for-eligible-americans)
 
 <div class="bottom-cta"><h3>La Inscripción Abierta empieza el 1 de noviembre.</h3><p>Llama para una comparación gratis de precios 2027 con un agente bilingüe licenciado en Florida.</p><a href="tel:18003806821" class="bottom-cta-btn">Llama al 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=Quiero%20comparar%20precios%20de%20seguro%20m%C3%A9dico%202027" class="cta-text-link">O escríbenos por WhatsApp →</a></div>
 

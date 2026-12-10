@@ -19,11 +19,11 @@ Recibir esta carta preocupa, pero tienes opciones y tiempo para actuar. No pierd
 
 <div class="alert-box"><strong>Guarda tu carta de no renovación</strong><span>Es tu prueba de que tu plan termina. Puedes necesitar una copia para usar tu Período de Inscripción Especial o tus derechos de emisión garantizada de Medigap.</span></div>
 
-<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Qué hacer después del 7 de diciembre</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si el contrato de tu plan con Medicare no se renueva, tienes un Período de Inscripción Especial del 8 de diciembre de 2026 hasta el último día de febrero de 2027 para cambiarte a otro plan. Si no te inscribes en otro plan Medicare Advantage antes de que termine tu plan actual, Medicare indica que quedarás inscrito en Medicare Original. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Períodos de Inscripción Especial</a>)</p>
-<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si te pasas a Medicare Original, es posible que tengas derecho de emisión garantizada para comprar ciertas pólizas Medigap. Puedes solicitar desde 60 días antes de que termine tu cobertura de Medicare Advantage y no más de 63 días después de que termine. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</p>
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Qué hacer después del 7 de diciembre</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si el contrato de tu plan con Medicare no se renueva, tienes un Período de Inscripción Especial del 8 de diciembre de 2026 hasta el último día de febrero de 2027 para cambiarte a otro plan. Si no te inscribes en otro plan Medicare Advantage antes de que termine tu plan actual, Medicare indica que quedarás inscrito en Medicare Original.</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Si te pasas a Medicare Original, es posible que tengas derecho de emisión garantizada para comprar ciertas pólizas Medigap. Puedes solicitar desde 60 días antes de que termine tu cobertura de Medicare Advantage y no más de 63 días después de que termine.</p>
 <p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Otras opciones también pueden aplicar:</p>
 <ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
-<li style="margin:0 0 6px;">El Período de Inscripción Abierta de Medicare Advantage, del 1 de enero al 31 de marzo de 2027, si estás en un plan Medicare Advantage (un cambio a otro plan Medicare Advantage, o volver a Medicare Original con un plan de medicamentos por separado). (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">El Período de Inscripción Abierta de Medicare Advantage, del 1 de enero al 31 de marzo de 2027, si estás en un plan Medicare Advantage (un cambio a otro plan Medicare Advantage, o volver a Medicare Original con un plan de medicamentos por separado).</li>
 <li style="margin:0 0 6px;">Un Período de Inscripción Especial si te mudas (por lo general, 2 meses completos después de la mudanza).</li>
 <li style="margin:0 0 6px;">El Período de Inscripción Especial de 5 estrellas una sola vez entre el 8 de diciembre de 2026 y el 30 de noviembre de 2027, si hay un plan de 5 estrellas en tu área.</li>
 <li style="margin:0 0 6px;">Si tienes Medicaid o Ayuda Adicional (Extra Help), ciertos cambios de cobertura una vez por mes calendario (por ejemplo, cambiarte de plan de medicamentos, o dejar un plan Medicare Advantage con medicamentos y volver a Medicare Original con un plan de medicamentos independiente).</li>
@@ -104,7 +104,7 @@ Si tu plan Medicare Advantage deja Medicare, tienes derechos de emisión garanti
 
 Guárdala. Es tu prueba de que tu cobertura termina y puedes necesitarla para tu solicitud de Medigap.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [Medicare: Aviso de No Renovación del plan (en inglés)](https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/change-in-plan-availability)
 - [CMS: Guía de correspondencia para beneficiarios (en inglés)](https://www.cms.gov/Medicare/Prescription-Drug-Coverage/LimitedIncomeandResources/Downloads/Consumer-Mailings.pdf)
@@ -113,6 +113,7 @@ Guárdala. Es tu prueba de que tu cobertura termina y puedes necesitarla para tu
 - [Medicare: ¿Puedo cambiar mi póliza Medigap? (en inglés)](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)
 - [Medicare: Cómo inscribirse y períodos de inscripción (en inglés)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Florida SHINE: orientación gratuita sobre Medicare](https://www.floridashine.org/)
+
 
 <div class="bottom-cta"><h3>El 7 de diciembre llegará rápido.</h3><p>¿Recibiste una carta de no renovación? Llama ahora y un agente bilingüe licenciado en Florida te ayudará a elegir tu nueva cobertura 2027.</p><a href="tel:18003806821" class="bottom-cta-btn">Llama al 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=Mi%20plan%20de%20Medicare%20termina%20en%202027%20y%20necesito%20ayuda" class="cta-text-link">O escríbenos por WhatsApp →</a></div>
 
