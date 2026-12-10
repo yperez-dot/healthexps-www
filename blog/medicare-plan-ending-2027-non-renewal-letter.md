@@ -19,11 +19,11 @@ Getting this letter can be stressful, but you have options and time to act. You 
 
 <div class="alert-box"><strong>Keep your non-renewal letter</strong><span>It's your proof that your plan is ending. You may need a copy to use your Special Enrollment Period or your Medigap guaranteed-issue rights.</span></div>
 
-<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If your plan's Medicare contract isn't being renewed, you have a Special Enrollment Period from December 8, 2026, through the last day of February 2027 to switch to another plan. If you don't join another Medicare Advantage plan before your current plan ends, Medicare says you'll be enrolled in Original Medicare. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Special Enrollment Periods</a>)</p>
-<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If you switch to Original Medicare, you may have a guaranteed-issue right to buy certain Medigap policies. You can apply as early as 60 days before your Medicare Advantage coverage ends and no later than 63 days after it ends. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</p>
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If your plan's Medicare contract isn't being renewed, you have a Special Enrollment Period from December 8, 2026, through the last day of February 2027 to switch to another plan. If you don't join another Medicare Advantage plan before your current plan ends, Medicare says you'll be enrolled in Original Medicare.</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If you switch to Original Medicare, you may have a guaranteed-issue right to buy certain Medigap policies. You can apply as early as 60 days before your Medicare Advantage coverage ends and no later than 63 days after it ends.</p>
 <p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Other options may also apply:</p>
 <ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
-<li style="margin:0 0 6px;">The Medicare Advantage Open Enrollment Period, January 1–March 31, 2027, if you're in a Medicare Advantage plan (one change to another Medicare Advantage plan, or back to Original Medicare with a separate drug plan). (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">The Medicare Advantage Open Enrollment Period, January 1–March 31, 2027, if you're in a Medicare Advantage plan (one change to another Medicare Advantage plan, or back to Original Medicare with a separate drug plan).</li>
 <li style="margin:0 0 6px;">A Special Enrollment Period if you move (generally 2 full months after you move).</li>
 <li style="margin:0 0 6px;">The 5-star Special Enrollment Period once between December 8, 2026, and November 30, 2027, if a 5-star plan is available in your area.</li>
 <li style="margin:0 0 6px;">If you have Medicaid or Extra Help, certain coverage changes once a calendar month (for example, switch drug plans, or leave a Medicare Advantage plan with drug coverage for Original Medicare with a stand-alone drug plan).</li>
@@ -104,7 +104,7 @@ If your Medicare Advantage Plan is leaving Medicare, you have guaranteed-issue r
 
 Keep it. It's your proof that your coverage is ending, and you may need it for your Medigap application.
 
-## Confirm with the official sources
+## Sources
 
 - [Medicare: Plan Non-Renewal Notice](https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/change-in-plan-availability)
 - [CMS: Guide to consumer mailings (non-renewal notices by October 2)](https://www.cms.gov/Medicare/Prescription-Drug-Coverage/LimitedIncomeandResources/Downloads/Consumer-Mailings.pdf)
@@ -113,6 +113,7 @@ Keep it. It's your proof that your coverage is ending, and you may need it for y
 - [Medicare: Can I change my Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies)
 - [Medicare: Joining a plan and enrollment periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Florida SHINE: free Medicare counseling](https://www.floridashine.org/)
+
 
 <div class="bottom-cta"><h3>December 7 will arrive fast.</h3><p>Got a non-renewal letter? Call now and a licensed bilingual Florida agent will help you choose new 2027 coverage.</p><a href="tel:18003806821" class="bottom-cta-btn">Call 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=My%20Medicare%20plan%20is%20ending%20in%202027%20and%20I%20need%20help" class="cta-text-link">Or message us on WhatsApp →</a></div>
 

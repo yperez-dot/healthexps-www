@@ -17,11 +17,11 @@ hreflang_en: lee-health-nch-medicare-network-changes-2027
 
 <div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Qué hacer después del 7 de diciembre</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">Después de que cierre la Inscripción Anual el 7 de diciembre de 2026, todavía puedes tener opciones:</p>
 <ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
-<li style="margin:0 0 6px;">Si estás en un plan Medicare Advantage, el Período de Inscripción Abierta de Medicare Advantage (del 1 de enero al 31 de marzo de 2027) te permite hacer un cambio: cambiarte a otro plan Medicare Advantage, o volver a Medicare Original y unirte a un plan de medicamentos por separado. La cobertura empieza el primero del mes después de que el plan reciba tu solicitud. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
-<li style="margin:0 0 6px;">Puede aplicar un Período de Inscripción Especial si te mudas (por lo general, 2 meses completos después de la mudanza). Medicare también puede otorgar uno si te notifican un cambio significativo en la red de proveedores de tu plan, pero esos casos se revisan uno por uno. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Períodos de Inscripción Especial</a>)</li>
+<li style="margin:0 0 6px;">Si estás en un plan Medicare Advantage, el Período de Inscripción Abierta de Medicare Advantage (del 1 de enero al 31 de marzo de 2027) te permite hacer un cambio: cambiarte a otro plan Medicare Advantage, o volver a Medicare Original y unirte a un plan de medicamentos por separado. La cobertura empieza el primero del mes después de que el plan reciba tu solicitud.</li>
+<li style="margin:0 0 6px;">Puede aplicar un Período de Inscripción Especial si te mudas (por lo general, 2 meses completos después de la mudanza). Medicare también puede otorgar uno si te notifican un cambio significativo en la red de proveedores de tu plan, pero esos casos se revisan uno por uno.</li>
 <li style="margin:0 0 6px;">Si hay un plan Medicare de 5 estrellas en tu área, puedes usar el Período de Inscripción Especial de 5 estrellas una sola vez entre el 8 de diciembre de 2026 y el 30 de noviembre de 2027.</li>
 <li style="margin:0 0 6px;">Si tienes Medicaid o Ayuda Adicional (Extra Help), puedes hacer ciertos cambios de cobertura una vez por mes calendario — por ejemplo, cambiarte de plan de medicamentos, o dejar un plan Medicare Advantage con medicamentos y volver a Medicare Original con un plan de medicamentos independiente. Si tienes Medicaid completo, también puedes inscribirte o cambiarte a un D-SNP integrado una vez al mes, si hay uno en tu área.</li>
-<li style="margin:0 0 6px;">Los derechos de emisión garantizada de Medigap aplican en situaciones limitadas, por ejemplo cuando tu plan Medicare Advantage deja Medicare o ya no cubre donde vives y te pasas a Medicare Original — no automáticamente porque un médico salga de la red. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">Los derechos de emisión garantizada de Medigap aplican en situaciones limitadas, por ejemplo cuando tu plan Medicare Advantage deja Medicare o ya no cubre donde vives y te pasas a Medicare Original — no automáticamente porque un médico salga de la red.</li>
 </ul>
 <a href="#network-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'network_check'})">Pide tu revisión gratis →</a></div>
 
@@ -55,7 +55,7 @@ Lee Health informa que sus contratos hospitalarios y médicos con UnitedHealthca
 
 ## Lee Health vs. NCH en 2027: Medicare Advantage de un vistazo
 
-Esta tabla muestra solo lo que dice la página oficial de seguros de cada sistema de salud, al 19 de octubre de 2026. Fuentes: [Lee Health: Health Insurance Coverage](https://www.leehealth.org/billing/insurance-help/health-insurance-coverage) y [NCH: Contracted Insurance Plans](https://nchmd.org/patients-and-visitors/contracted-insurance-plans/).
+Esta tabla muestra solo lo que dice la página oficial de seguros de cada sistema de salud, al 19 de octubre de 2026.
 
 | Aseguradora Medicare Advantage | Lee Health (hospitales) | NCH (listas de Medical Group y del hospital) |
 |---|---|---|
@@ -92,7 +92,7 @@ Según la lista de aseguradoras contratadas de NCH Medical Group en la [página 
 
 - **Humana Medicare Advantage:** aparece como "PPO ONLY" (solo PPO). Humana HMO no aparece para NCH Medical Group. La lista del hospital muestra Humana Medicare Advantage HMO y PPO.
 - **Florida Blue Medicare Advantage:** aparece como "Out of Network for Primary Care 1/1/25" (fuera de la red para atención primaria desde el 1 de enero de 2025).
-- **Cigna – Connect:** aparece como "Out of Network 12/31/26". Cigna Connect es la red de los planes individuales y familiares de Cigna, no un plan de Medicare, y Cigna informa que no ofrecerá planes médicos individuales y familiares para 2027 ([Cigna](https://www.cigna.com/individuals-families/shop-plans/health-insurance-plans)).
+- **Cigna – Connect:** aparece como "Out of Network 12/31/26". Cigna Connect es la red de los planes individuales y familiares de Cigna, no un plan de Medicare, y Cigna informa que no ofrecerá planes médicos individuales y familiares para 2027.
 
 Para todos los detalles del cambio de NCH con Cigna y Wellcare, lee [NCH deja Cigna y Wellcare Medicare Advantage en 2027](/es/blog/nch-deja-cigna-wellcare-medicare-advantage-2027/).
 
@@ -174,7 +174,7 @@ Los materiales de los planes 2027 de Wellcare indican sus directorios de proveed
 
 Durante el Período de Inscripción Anual de Medicare, del 15 de octubre al 7 de diciembre de 2026. Los cambios hechos durante el AEP comienzan el 1 de enero de 2027.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [Aviso de Lee Health sobre UnitedHealthcare](https://www.leehealth.org/unitedhealthcare)
 - [Actualización de NCH para Medicare Advantage 2027](https://nchmd.org/maupdate/)
@@ -186,6 +186,7 @@ Durante el Período de Inscripción Anual de Medicare, del 15 de octubre al 7 de
 - [Medicare.gov: unirte a un plan (incluido el Período de Inscripción Abierta de Medicare Advantage)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Medicare.gov: Períodos de Inscripción Especial](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
 - [Medicare.gov: ¿Cuándo puedo comprar una póliza Medigap?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when)
+- [Cigna: planes de salud individuales y familiares (en inglés)](https://www.cigna.com/individuals-families/shop-plans/health-insurance-plans)
 
 <div class="bottom-cta"><h3>El 7 de diciembre llegará rápido.</h3><p>Recibe una revisión gratis de tu red y tu plan 2027 con un agente bilingüe licenciado en Florida. Sin costo ni compromiso.</p><a href="#network-check" class="bottom-cta-btn" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'bottom',target:'network_check'})">Pide tu revisión gratis →</a></div>
 

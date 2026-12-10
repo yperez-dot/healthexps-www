@@ -17,7 +17,7 @@ permalink: /blog/nch-drops-cigna-wellcare-medicare-advantage-2027/
 
 *Updated November 16, 2026: we added a link at the top to our full Lee Health and NCH 2027 guide. (October 19, 2026: we added which plans NCH Medical Group still lists, what you can do during AEP and a free network check.)*
 
-Naples Comprehensive Health (NCH) says that **beginning January 1, 2027, it will no longer accept Cigna/HealthSpring Medicare Advantage plans and Wellcare Medicare Advantage plans** ([NCH 2027 Medicare Advantage update](https://nchmd.org/maupdate/)).
+Naples Comprehensive Health (NCH) says that **beginning January 1, 2027, it will no longer accept Cigna/HealthSpring Medicare Advantage plans and Wellcare Medicare Advantage plans**.
 
 NCH says people who use NCH can keep in-network access by switching to a Medicare Advantage plan that's in-network with NCH, or to Original Medicare with a Medicare Supplement (Medigap) policy. Which of those fits you is a personal decision. A licensed agent can walk through it with you, but we don't pick the plan for you.
 
@@ -53,7 +53,7 @@ These Medicare-related entries appear on the **NCH Medical Group** (NCH's physic
 
 ## Lee Health vs NCH in 2027: Medicare Advantage at a glance
 
-This table shows only what each health system's official insurance page says, as of October 19, 2026. Sources: [Lee Health Health Insurance Coverage](https://www.leehealth.org/billing/insurance-help/health-insurance-coverage) and [NCH Contracted Insurance Plans](https://nchmd.org/patients-and-visitors/contracted-insurance-plans/).
+This table shows only what each health system's official insurance page says, as of October 19, 2026.
 
 | Medicare Advantage carrier | Lee Health (hospitals) | NCH (Medical Group and hospital lists) |
 |---|---|---|
@@ -69,13 +69,13 @@ This table shows only what each health system's official insurance page says, as
 
 ## What you can do during AEP (October 15–December 7, 2026)
 
-According to [Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan), during Open Enrollment you can:
+During Open Enrollment you can:
 
 1. **Switch to another Medicare Advantage Plan**, with or without drug coverage. For example, you could choose a 2027 plan that's in-network with NCH.
 2. **Switch from Medicare Advantage to Original Medicare**, and join a separate Medicare drug plan if you want drug coverage.
 3. **Make sure the plan gets your request by December 7.** Your new coverage starts **January 1, 2027**.
 
-**If you're thinking about Original Medicare plus Medigap:** Medicare.gov says that outside your one-time Medigap Open Enrollment Period, an insurance company can deny you a Medigap policy based on medical underwriting, or you may pay more ([Medicare.gov](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)). Some people have "guaranteed issue rights," for example if they [drop a Medicare Advantage plan within their trial period](https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works). Check before you leave your Medicare Advantage plan. Medicare.gov also suggests checking with your State Insurance Department, because state law may give you extra rights.
+**If you're thinking about Original Medicare plus Medigap:** Medicare.gov says that outside your one-time Medigap Open Enrollment Period, an insurance company can deny you a Medigap policy based on medical underwriting, or you may pay more. Some people have "guaranteed issue rights," for example if they [drop a Medicare Advantage plan within their trial period](https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works). Check before you leave your Medicare Advantage plan. Medicare.gov also suggests checking with your State Insurance Department, because state law may give you extra rights.
 
 Want help comparing? [Compare your 2027 Medicare plans](/medicare-annual-enrollment-2027/) with our 2027 Annual Enrollment guide, or read [Medicare Advantage vs. Original Medicare](/blog/medicare-advantage-vs-original-medicare/).
 
@@ -154,7 +154,7 @@ If you're in a Medicare Advantage Plan, Medicare says you can switch to another 
 
 Wellcare's 2027 plan materials list its provider and pharmacy directories at [go.wellcare.com/2027providerdirectories](https://go.wellcare.com/2027providerdirectories). Choose your state, plan name, county and plan year.
 
-## Confirm with the official sources
+## Sources
 
 - [NCH 2027 Medicare Advantage update](https://nchmd.org/maupdate/) (questions: MAQuestions@nchmd.org)
 - [NCH Contracted Insurance Plans](https://nchmd.org/patients-and-visitors/contracted-insurance-plans/)
@@ -162,6 +162,7 @@ Wellcare's 2027 plan materials list its provider and pharmacy directories at [go
 - [Medicare.gov: Joining a plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Wellcare 2027 provider directories](https://go.wellcare.com/2027providerdirectories)
 - [Medicare Plan Compare](https://www.medicare.gov/plan-compare/)
+- [Medicare.gov: Medigap, ready to buy](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)
 
 <div class="bottom-cta">
   <h3>Have a Medicare network question?</h3>

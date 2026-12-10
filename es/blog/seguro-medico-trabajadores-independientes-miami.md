@@ -15,16 +15,16 @@ hreflang_en: self-employed-health-insurance-miami
 **Si eres freelance, conductor, consultor, limpias casas o tienes un negocio propio sin empleados en Miami-Dade o Broward, te toca buscar tu seguro médico por tu cuenta. Así funciona el Mercado para ti, cómo calcular tu ingreso y qué te permite deducir el IRS.**
 
 <div class="quick-answer"><span class="qa-label">Respuesta rápida</span>
-<ul><li><strong>¿Sin empleados?</strong> Compra cobertura en el Mercado de Seguros Médicos individual, o directamente con una aseguradora (<a href="https://www.cuidadodesalud.gov/es/self-employed/">CuidadoDeSalud.gov</a>).</li>
+<ul><li><strong>¿Sin empleados?</strong> Compra cobertura en el Mercado de Seguros Médicos individual, o directamente con una aseguradora.</li>
 <li><strong>Los subsidios</strong> de 2027 se basan en tu ingreso <strong>neto</strong> estimado como independiente para 2027, no en el del año pasado.</li>
-<li><strong>Impuestos:</strong> podrías deducir tus primas con la deducción del IRS por seguro médico para trabajadores independientes (<a href="https://www.irs.gov/es/forms-pubs/about-form-7206">Formulario 7206 del IRS</a>).</li>
+<li><strong>Impuestos:</strong> podrías deducir tus primas con la deducción del IRS por seguro médico para trabajadores independientes.</li>
 <li><strong>Fechas:</strong> la Inscripción Abierta va del <strong>1 de noviembre de 2026 al 15 de enero de 2027</strong>. Inscríbete antes del <strong>15 de diciembre</strong> para tener cobertura el 1 de enero.</li></ul></div>
 
 <div class="inline-cta"><div class="inline-cta-text"><strong>La Inscripción Abierta empieza el 1 de noviembre</strong><span>Un agente bilingüe puede comparar tus opciones 2027 y ayudarte a calcular tu ingreso, sin costo.</span></div><a href="#self-quote" class="inline-cta-btn">Quiero mi cotización →</a></div>
 
 ## ¿Es trabajador independiente o pequeño empleador?
 
-Según CuidadoDeSalud.gov, **trabajas por cuenta propia** si tienes un negocio que genera ingresos pero no tiene empleados. Eso incluye a freelancers, consultores, contratistas independientes y personas que trabajan con aplicaciones ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/)).
+**Trabajas por cuenta propia** si tienes un negocio que genera ingresos pero no tiene empleados. Eso incluye a freelancers, consultores, contratistas independientes y personas que trabajan con aplicaciones.
 
 - **Sin empleados:** usa el Mercado individual.
 - **Con al menos un empleado** que no seas tú, tu cónyuge, un familiar o un dueño: podrías usar el **Mercado SHOP** para pequeñas empresas y cubrirte junto con tus empleados.
@@ -38,28 +38,28 @@ Según CuidadoDeSalud.gov, **trabajas por cuenta propia** si tienes un negocio q
 | Cubre condiciones preexistentes | Sí | Sí | Las reglas federales no lo exigen |
 | Cuándo te puedes inscribir | Inscripción Abierta o Período de Inscripción Especial | En general, los mismos períodos que los planes del Mercado | Depende del plan |
 
-**En el Mercado** recibes el crédito tributario para la prima y, en los planes Plata, ahorros adicionales en deducibles y copagos si tu ingreso califica ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plans-categories/)).
+**En el Mercado** recibes el crédito tributario para la prima y, en los planes Plata, ahorros adicionales en deducibles y copagos si tu ingreso califica.
 
 **Los planes ACA privados, fuera del Mercado,** los venden directamente las aseguradoras. Siguen las mismas reglas ACA, pero sin subsidio. Pueden convenirte si tu ingreso supera el límite del subsidio, o si el plan que incluye a tus médicos solo se vende fuera del Mercado.
 
-**Los planes que no son ACA**, como los de corto plazo, no están sujetos a las reglas federales que prohíben excluir condiciones preexistentes ni a las que exigen cobertura completa ([CMS](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms), en inglés). Te explicamos las diferencias antes de que compres. Mira más en nuestra página de [seguro médico privado en Miami](/es/seguro-medico-privado-miami/).
+**Los planes que no son ACA**, como los de corto plazo, no están sujetos a las reglas federales que prohíben excluir condiciones preexistentes ni a las que exigen cobertura completa. Te explicamos las diferencias antes de que compres. Mira más en nuestra página de [seguro médico privado en Miami](/es/seguro-medico-privado-miami/).
 
 **Los planes privados que ofrecemos** son planes a corto plazo de Golden Rule (redes Choice o Choice Plus de UnitedHealthcare) y de Allstate Health Solutions (redes Aetna Open Choice PPO o Cigna PPO). Hacen preguntas de salud y no cubren condiciones preexistentes, así que con un tratamiento continuo lo mejor es empezar por el Mercado. El precio depende de la edad y la salud, y con una [cotización privada](/es/seguro-medico-privado-miami/#lead-form) se puede comparar con las opciones del Mercado.
 
 ## Cómo calcular tu ingreso para el subsidio
 
-El Mercado te pide tu **ingreso neto de trabajo independiente**, también llamado ganancia: lo que entra menos los gastos del negocio. Es la cifra que reportas en el Anexo C (Schedule C), y si los gastos son mayores, reportas una pérdida ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/income/)).
+El Mercado te pide tu **ingreso neto de trabajo independiente**, también llamado ganancia: lo que entra menos los gastos del negocio. Es la cifra que reportas en el Anexo C (Schedule C), y si los gastos son mayores, reportas una pérdida.
 
 1. **Empieza con la ganancia neta del año pasado** según tu declaración de impuestos.
 2. **Ajústala** a lo que realmente esperas para 2027: clientes nuevos, contratos perdidos o cambios de tarifa.
 3. **Suma los demás ingresos del hogar**, incluido el salario de tu cónyuge. Cuenta a todas las personas que declararás en tus impuestos.
 4. **Actualiza tu solicitud durante el año** si tu ingreso cambia.
 
-**Por qué importa calcularlo bien:** si ganas más de lo que reportaste, al declarar impuestos podrías tener que devolver parte o todo el crédito. Si ganas menos, podrías recibir más ahorros ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/income/)). También podrían pedirte un registro de ingresos y gastos de tu negocio para confirmar tu ingreso.
+**Por qué importa calcularlo bien:** si ganas más de lo que reportaste, al declarar impuestos podrías tener que devolver parte o todo el crédito. Si ganas menos, podrías recibir más ahorros. También podrían pedirte un registro de ingresos y gastos de tu negocio para confirmar tu ingreso.
 
 ### Rango de ingresos para el subsidio en 2027
 
-Para la cobertura de 2027, el crédito tributario está disponible en general con un ingreso del hogar **entre el 100% y el 400% del nivel federal de pobreza** ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)), según las [pautas de pobreza 2026 de HHS](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines):
+Para la cobertura de 2027, el crédito tributario está disponible en general con un ingreso del hogar **entre el 100% y el 400% del nivel federal de pobreza**, según las pautas federales de pobreza 2026:
 
 | Personas en el hogar | 100% FPL | 400% FPL |
 |---|---|---|
@@ -70,13 +70,13 @@ Para la cobertura de 2027, el crédito tributario está disponible en general co
 
 Por encima del 400%, no hay crédito tributario en 2027. Para ver cuánto cuestan los planes en Miami-Dade y Broward con y sin subsidio, lee [cuánto cuesta un seguro médico en Miami](/es/blog/cuanto-cuesta-seguro-medico-miami/).
 
-**¿Estás casado?** En la mayoría de los casos debes declarar impuestos en conjunto para recibir el crédito. Y si el trabajo de tu cónyuge ofrece un plan que cubre a cónyuges y dependientes, normalmente no calificarás para ahorros ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/)).
+**¿Estás casado?** En la mayoría de los casos debes declarar impuestos en conjunto para recibir el crédito. Y si el trabajo de tu cónyuge ofrece un plan que cubre a cónyuges y dependientes, normalmente no calificarás para ahorros.
 
 <div class="inline-cta"><div class="inline-cta-text"><strong>¿Tu ingreso cambia de un mes a otro?</strong><span>Te ayudamos a hacer un cálculo realista para 2027 antes de solicitar.</span></div><a href="#self-quote" class="inline-cta-btn">Hablar con un agente →</a></div>
 
 ## La deducción por seguro médico para trabajadores independientes
 
-El IRS permite a muchos trabajadores independientes deducir lo que pagan de seguro médico. Según las [instrucciones del Formulario 7206](https://www.irs.gov/instructions/i7206) (año tributario 2025, en inglés):
+El IRS permite a muchos trabajadores independientes deducir lo que pagan de seguro médico. Para el año tributario 2025:
 
 - **Quién puede usarla:** en general, si trabajaste por cuenta propia con **ganancia neta** en el Anexo C o F, si eres socio con ingresos de trabajo independiente, o si eres accionista de más del 2% de una corporación S y recibes salario de ella.
 - **Qué cubre:** seguro médico, dental y de la vista, y seguro calificado de cuidado a largo plazo, para ti, tu cónyuge y tus dependientes. También puede cubrir a un hijo menor de 27 años, aunque no sea tu dependiente.
@@ -89,23 +89,23 @@ Somos agentes de seguros, no asesores de impuestos. Confirma la deducción con t
 
 ## Inscripción Abierta o Inscripción Especial
 
-**Inscripción Abierta para 2027** ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)):
+**Inscripción Abierta para 2027**:
 
 - **1 de noviembre de 2026:** abre la inscripción.
 - **15 de diciembre de 2026:** inscríbete antes de esta fecha para tener cobertura desde el 1 de enero de 2027.
 - **15 de enero de 2027:** último día. Los planes elegidos del 16 de diciembre al 15 de enero empiezan el 1 de febrero.
 
-**Fuera de la Inscripción Abierta**, necesitas un Período de Inscripción Especial, por lo general dentro de los 60 días de un cambio de vida ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)):
+**Fuera de la Inscripción Abierta**, necesitas un Período de Inscripción Especial, por lo general dentro de los 60 días de un cambio de vida:
 
 - **¿Dejas tu trabajo para trabajar por tu cuenta?** Perder el seguro del trabajo, incluido el COBRA cuando se acaba, te da derecho. Cancelar el COBRA por decisión propia, no. Compara [COBRA vs. el Mercado de Salud](/es/blog/cobra-vs-mercado-de-salud/) y nuestras [alternativas al COBRA en Miami](/es/alternativas-cobra-miami/).
 - **Mudarse** a otro código postal o condado, **casarse**, o **tener o adoptar un bebé**.
 - **Perder Medicaid o CHIP.**
 
-Si más adelante consigues un trabajo que ofrece seguro médico, puedes cancelar tu plan del Mercado. En la mayoría de los casos, una oferta de seguro del trabajo te quita el derecho al crédito tributario ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/)).
+Si más adelante consigues un trabajo que ofrece seguro médico, puedes cancelar tu plan del Mercado. En la mayoría de los casos, una oferta de seguro del trabajo te quita el derecho al crédito tributario.
 
 ## Qué tener a mano para tu cotización
 
-Para comparar planes y solicitar, tenga esto listo. La lista sigue la [lista de verificación de la solicitud del Mercado](https://marketplace.cms.gov/outreach-and-education/marketplace-application-checklist.pdf) (en inglés):
+Para comparar planes y solicitar, tenga esto listo. La lista sigue la lista de verificación de la solicitud del Mercado:
 
 - **Todas las personas que necesitan cobertura:** nombres, fechas de nacimiento y números de Seguro Social, y la información de documentos de inmigrantes con presencia legal y ciudadanos naturalizados.
 - **Tu código postal** y dirección.
@@ -145,15 +145,15 @@ Nuestra página de [planes ACA en Miami](/es/planes-aca-miami/) explica cómo fu
 
 ### ¿Puedo tener seguro médico si trabajo por cuenta propia y no tengo empleados?
 
-Sí. Si tu negocio no tiene empleados, se te considera trabajador independiente y compras cobertura en el Mercado de Seguros Médicos individual, como cualquier persona ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/)). También puedes comprar un plan ACA directamente con una aseguradora, sin subsidio.
+Sí. Si tu negocio no tiene empleados, se te considera trabajador independiente y compras cobertura en el Mercado de Seguros Médicos individual, como cualquier persona. También puedes comprar un plan ACA directamente con una aseguradora, sin subsidio.
 
 ### ¿Qué ingreso pongo en mi solicitud del Mercado?
 
-Tu mejor cálculo del ingreso **neto** de tu trabajo independiente para 2027, es decir, la ganancia después de los gastos del negocio, más cualquier otro ingreso del hogar. El ingreso neto es lo que reportas en el Anexo C (Schedule C) ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/income/)).
+Tu mejor cálculo del ingreso **neto** de tu trabajo independiente para 2027, es decir, la ganancia después de los gastos del negocio, más cualquier otro ingreso del hogar. El ingreso neto es lo que reportas en el Anexo C (Schedule C).
 
 ### ¿Qué pasa si termino ganando más de lo que calculé?
 
-Al declarar impuestos podrías tener que devolver parte o todo el crédito tributario que recibiste. Si ganas menos, podrías calificar para más ahorros. Actualiza tu solicitud en cuanto cambie tu ingreso esperado ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/income/)).
+Al declarar impuestos podrías tener que devolver parte o todo el crédito tributario que recibiste. Si ganas menos, podrías calificar para más ahorros. Actualiza tu solicitud en cuanto cambie tu ingreso esperado.
 
 ### ¿Puedo deducir lo que pago de seguro médico?
 
@@ -161,13 +161,13 @@ Muchas veces sí. La deducción del IRS por seguro médico para trabajadores ind
 
 ### ¿Me puedo inscribir fuera de la Inscripción Abierta?
 
-Solo con un Período de Inscripción Especial, por ejemplo si pierdes el seguro del trabajo, te mudas a otro código postal o condado, te casas o tienes un bebé ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)). La Inscripción Abierta para 2027 va del 1 de noviembre de 2026 al 15 de enero de 2027.
+Solo con un Período de Inscripción Especial, por ejemplo si pierdes el seguro del trabajo, te mudas a otro código postal o condado, te casas o tienes un bebé. La Inscripción Abierta para 2027 va del 1 de noviembre de 2026 al 15 de enero de 2027.
 
 ### Tengo un empleado. ¿Igual uso el Mercado individual?
 
-Si tu negocio tiene al menos un empleado que no seas tú, tu cónyuge, un familiar o un dueño, podrías usar el Mercado SHOP para pequeñas empresas ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/self-employed/)). Contratar solo a contratistas independientes no te convierte en empleador.
+Si tu negocio tiene al menos un empleado que no seas tú, tu cónyuge, un familiar o un dueño, podrías usar el Mercado SHOP para pequeñas empresas. Contratar solo a contratistas independientes no te convierte en empleador.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [CuidadoDeSalud.gov: cobertura si trabaja por cuenta propia](https://www.cuidadodesalud.gov/es/self-employed/)
 - [CuidadoDeSalud.gov: cómo reportar ingresos de trabajo independiente](https://www.cuidadodesalud.gov/es/self-employed/income/)
@@ -176,6 +176,10 @@ Si tu negocio tiene al menos un empleado que no seas tú, tu cónyuge, un famili
 - [IRS: Publicación 974, crédito tributario de prima (en inglés)](https://www.irs.gov/publications/p974)
 - [CuidadoDeSalud.gov: Períodos de Inscripción Especial](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)
 - [CuidadoDeSalud.gov: fechas de la Inscripción Abierta](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)
+- [CMS: hoja informativa sobre planes a corto plazo y beneficios exceptuados no coordinados (en inglés)](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms)
+- [CuidadoDeSalud.gov: Categorías de planes (Bronce, Plata, Oro, Platino)](https://www.cuidadodesalud.gov/es/choose-a-plan/plans-categories/)
+- [CuidadoDeSalud.gov: Nivel federal de pobreza (FPL)](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)
+- [HHS ASPE: guías federales de pobreza 2026 (en inglés)](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines)
 
 <div class="bottom-cta"><h3>La Inscripción Abierta empieza el 1 de noviembre.</h3><p>Llama para una comparación gratis de planes 2027 con un agente bilingüe licenciado en Florida.</p><a href="tel:18003806821" class="bottom-cta-btn">Llama al 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=Trabajo%20por%20cuenta%20propia%20y%20necesito%20seguro%20m%C3%A9dico" class="cta-text-link">O escríbenos por WhatsApp →</a></div>
 
