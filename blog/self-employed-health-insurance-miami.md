@@ -15,9 +15,9 @@ permalink: /blog/self-employed-health-insurance-miami/
 **If you freelance, drive, consult, clean houses or run a one-person business in Miami-Dade or Broward, you shop for health insurance on your own. Here's how the Marketplace works for you, how to estimate your income, and what the IRS lets you deduct.**
 
 <div class="quick-answer"><span class="qa-label">Quick answer</span>
-<ul><li><strong>No employees?</strong> You buy coverage in the individual Health Insurance Marketplace, or directly from an insurer (<a href="https://www.healthcare.gov/self-employed/">HealthCare.gov</a>).</li>
+<ul><li><strong>No employees?</strong> You buy coverage in the individual Health Insurance Marketplace, or directly from an insurer.</li>
 <li><strong>Subsidies</strong> for 2027 are based on your estimated <strong>net</strong> self-employment income for 2027, not last year's.</li>
-<li><strong>Taxes:</strong> you may be able to deduct your premiums with the IRS self-employed health insurance deduction (<a href="https://www.irs.gov/forms-pubs/about-form-7206">IRS Form 7206</a>).</li>
+<li><strong>Taxes:</strong> you may be able to deduct your premiums with the IRS self-employed health insurance deduction.</li>
 <li><strong>Dates:</strong> Open Enrollment runs <strong>November 1, 2026, to January 15, 2027</strong>. Enroll by <strong>December 15</strong> for coverage on January 1.</li></ul></div>
 
 *Updated October 26, 2026, for 2027 Open Enrollment.*
@@ -26,7 +26,7 @@ permalink: /blog/self-employed-health-insurance-miami/
 
 ## Are you self-employed or a small employer?
 
-HealthCare.gov says you're **self-employed** if you have a business that takes in income but has no employees. That includes freelancers, consultants, independent contractors and gig workers ([HealthCare.gov](https://www.healthcare.gov/self-employed/)).
+You're **self-employed** if you have a business that takes in income but has no employees. That includes freelancers, consultants, independent contractors and gig workers.
 
 - **No employees:** use the individual Marketplace.
 - **At least one employee** other than yourself, a spouse, a family member or an owner: you may be able to use the **SHOP Marketplace** for small businesses to cover yourself and your employees.
@@ -40,28 +40,28 @@ HealthCare.gov says you're **self-employed** if you have a business that takes i
 | Covers pre-existing conditions | Yes | Yes | Not required by federal rules |
 | When you can enroll | Open Enrollment or a Special Enrollment Period | Generally the same enrollment periods as Marketplace plans | Varies by plan |
 
-**The Marketplace** is where you get the premium tax credit and, on Silver plans, extra savings on deductibles and copays if your income qualifies ([HealthCare.gov](https://www.healthcare.gov/choose-a-plan/plans-categories/)).
+**The Marketplace** is where you get the premium tax credit and, on Silver plans, extra savings on deductibles and copays if your income qualifies.
 
 **Private, off-exchange ACA plans** are sold directly by insurers. They follow the same ACA rules but come with no subsidy. They can make sense if your income is above the subsidy limit, or if a plan with your doctors is sold only off-exchange.
 
-**Non-ACA plans**, such as short-term coverage, aren't subject to federal rules that ban pre-existing condition exclusions or require comprehensive coverage ([CMS](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms)). We explain the trade-offs before you buy anything. See our page on [private health insurance in Miami](/private-health-insurance-miami/) for more.
+**Non-ACA plans**, such as short-term coverage, aren't subject to federal rules that ban pre-existing condition exclusions or require comprehensive coverage. We explain the trade-offs before you buy anything. See our page on [private health insurance in Miami](/private-health-insurance-miami/) for more.
 
 **The private plans we offer** are short-term plans from Golden Rule (UnitedHealthcare Choice or Choice Plus networks) and Allstate Health Solutions (Aetna Open Choice PPO or Cigna PPO networks). They ask health questions and don't cover pre-existing conditions, so if you have ongoing care, start with the Marketplace. Prices depend on your age and health, so [ask for a private quote](/private-health-insurance-miami/#priv-quote-form) and we'll compare it with your Marketplace options.
 
 ## How to estimate your income for a subsidy
 
-The Marketplace asks for your **net self-employment income**, sometimes called profit: income minus business expenses. It's the amount you report on Schedule C, and you report a loss if expenses are higher ([HealthCare.gov](https://www.healthcare.gov/self-employed/income/)).
+The Marketplace asks for your **net self-employment income**, sometimes called profit: income minus business expenses. It's the amount you report on Schedule C, and you report a loss if expenses are higher.
 
 1. **Start with last year's net profit** from your tax return.
 2. **Adjust it** for what you realistically expect in 2027, such as new clients, lost contracts or rate changes.
 3. **Add other household income**, including a spouse's wages. Count everyone you'll claim on your taxes.
 4. **Update your application during the year** if your income changes.
 
-**Why accuracy matters:** if you earn more than you reported, you could have to pay back some or all of the premium tax credit at tax time. If you earn less, you could qualify for more savings ([HealthCare.gov](https://www.healthcare.gov/self-employed/income/)). You may also be asked to upload a self-employment ledger, a simple record of income and expenses, to confirm your income.
+**Why accuracy matters:** if you earn more than you reported, you could have to pay back some or all of the premium tax credit at tax time. If you earn less, you could qualify for more savings. You may also be asked to upload a self-employment ledger, a simple record of income and expenses, to confirm your income.
 
 ### 2027 subsidy income range
 
-For 2027 coverage, the premium tax credit is generally available with household income between **100% and 400% of the federal poverty level** ([HealthCare.gov](https://www.healthcare.gov/glossary/federal-poverty-level-fpl/)), using the 2026 [HHS poverty guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines):
+For 2027 coverage, the premium tax credit is generally available with household income between **100% and 400% of the federal poverty level**, using the 2026 federal poverty guidelines:
 
 | Household size | 100% FPL | 400% FPL |
 |---|---|---|
@@ -72,13 +72,13 @@ For 2027 coverage, the premium tax credit is generally available with household 
 
 Above 400%, there's no premium tax credit for 2027. To see what plans actually cost in Miami-Dade and Broward with and without a subsidy, read [how much health insurance costs in Miami](/blog/how-much-does-health-insurance-cost-miami/).
 
-**Married?** In most cases you must file a joint return to get the premium tax credit. And if your spouse's job offers a plan that covers spouses and dependents, you usually won't qualify for savings ([HealthCare.gov](https://www.healthcare.gov/self-employed/)).
+**Married?** In most cases you must file a joint return to get the premium tax credit. And if your spouse's job offers a plan that covers spouses and dependents, you usually won't qualify for savings.
 
 <div class="inline-cta"><div class="inline-cta-text"><strong>Income changes month to month?</strong><span>We'll help you build a realistic 2027 estimate before you apply.</span></div><a href="#self-quote" class="inline-cta-btn">Talk to a broker →</a></div>
 
 ## The self-employed health insurance deduction
 
-The IRS lets many self-employed people deduct what they pay for health insurance. From the [Instructions for Form 7206](https://www.irs.gov/instructions/i7206) (2025 tax year):
+The IRS lets many self-employed people deduct what they pay for health insurance. For the 2025 tax year:
 
 - **Who can claim it:** generally, you were self-employed with a **net profit** on Schedule C or F, a partner with self-employment earnings, or a more-than-2% S corporation shareholder with wages from the company.
 - **What it covers:** medical, dental and vision insurance, and qualified long-term care insurance, for you, your spouse and your dependents. It can also cover a child under 27, even if not your dependent.
@@ -91,23 +91,23 @@ We're insurance brokers, not tax advisors. Confirm the deduction with your tax p
 
 ## Open Enrollment vs. Special Enrollment
 
-**Open Enrollment for 2027** ([HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/)):
+**Open Enrollment for 2027**:
 
 - **November 1, 2026:** enrollment opens.
 - **December 15, 2026:** enroll by this date for coverage starting January 1, 2027.
 - **January 15, 2027:** last day. Plans picked December 16 to January 15 start February 1.
 
-**Outside Open Enrollment**, you need a Special Enrollment Period, usually within 60 days of a life event ([HealthCare.gov](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)):
+**Outside Open Enrollment**, you need a Special Enrollment Period, usually within 60 days of a life event:
 
 - **Leaving a job to work for yourself?** Losing job-based coverage, including COBRA when it runs out, qualifies you. Voluntarily dropping COBRA does not. Compare [COBRA vs. the Marketplace](/blog/cobra-vs-marketplace-losing-job-coverage/) and our [COBRA alternatives in Miami](/cobra-alternatives-miami/).
 - **Moving** to a new ZIP code or county, **getting married**, or **having or adopting a baby**.
 - **Losing Medicaid or CHIP.**
 
-If you later take a job that offers health coverage, you can cancel your Marketplace plan. In most cases, an offer of job-based coverage ends your eligibility for the premium tax credit ([HealthCare.gov](https://www.healthcare.gov/self-employed/)).
+If you later take a job that offers health coverage, you can cancel your Marketplace plan. In most cases, an offer of job-based coverage ends your eligibility for the premium tax credit.
 
 ## What to bring for a quote
 
-To compare plans and apply, have this ready. The list follows the [Marketplace application checklist](https://marketplace.cms.gov/outreach-and-education/marketplace-application-checklist.pdf):
+To compare plans and apply, have this ready. The list follows the Marketplace application checklist:
 
 - **Everyone who needs coverage:** names, birth dates and Social Security numbers, plus document information for legal immigrants and naturalized citizens.
 - **Your ZIP code** and home address.
@@ -147,15 +147,15 @@ Our [ACA Marketplace plans in Miami](/aca-plans-miami/) page explains how subsid
 
 ### Can I get health insurance if I'm self-employed with no employees?
 
-Yes. If your business has no employees, you're considered self-employed and you buy coverage in the individual Health Insurance Marketplace, the same as any individual ([HealthCare.gov](https://www.healthcare.gov/self-employed/)). You can also buy an ACA plan directly from an insurer, without a subsidy.
+Yes. If your business has no employees, you're considered self-employed and you buy coverage in the individual Health Insurance Marketplace, the same as any individual. You can also buy an ACA plan directly from an insurer, without a subsidy.
 
 ### What income do I put on my Marketplace application?
 
-Your best estimate of your **net** self-employment income for 2027, meaning profit after business expenses, plus any other household income. Net self-employment income is what you report on Schedule C ([HealthCare.gov](https://www.healthcare.gov/self-employed/income/)).
+Your best estimate of your **net** self-employment income for 2027, meaning profit after business expenses, plus any other household income. Net self-employment income is what you report on Schedule C.
 
 ### What happens if my income ends up higher than I estimated?
 
-You could have to pay back some or all of the premium tax credit you received when you file your taxes. If it ends up lower, you could qualify for more. Update your application as soon as your expected income changes ([HealthCare.gov](https://www.healthcare.gov/self-employed/income/)).
+You could have to pay back some or all of the premium tax credit you received when you file your taxes. If it ends up lower, you could qualify for more. Update your application as soon as your expected income changes.
 
 ### Can I deduct my health insurance premiums?
 
@@ -163,13 +163,13 @@ Often, yes. The IRS self-employed health insurance deduction can cover premiums 
 
 ### Can I sign up outside Open Enrollment?
 
-Only with a Special Enrollment Period, such as losing job-based coverage, moving to a new ZIP code or county, getting married or having a baby ([HealthCare.gov](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)). Open Enrollment for 2027 runs November 1, 2026, to January 15, 2027.
+Only with a Special Enrollment Period, such as losing job-based coverage, moving to a new ZIP code or county, getting married or having a baby. Open Enrollment for 2027 runs November 1, 2026, to January 15, 2027.
 
 ### I have one employee. Do I still use the individual Marketplace?
 
-If your business has at least one employee other than yourself, a spouse, a family member or an owner, you may be able to use the SHOP Marketplace for small businesses instead ([HealthCare.gov](https://www.healthcare.gov/self-employed/)). Hiring independent contractors alone doesn't make you an employer.
+If your business has at least one employee other than yourself, a spouse, a family member or an owner, you may be able to use the SHOP Marketplace for small businesses instead. Hiring independent contractors alone doesn't make you an employer.
 
-## Confirm with the official sources
+## Sources
 
 - [HealthCare.gov: health coverage if you're self-employed](https://www.healthcare.gov/self-employed/)
 - [HealthCare.gov: reporting self-employment income](https://www.healthcare.gov/self-employed/income/)
@@ -179,6 +179,10 @@ If your business has at least one employee other than yourself, a spouse, a fami
 - [HealthCare.gov: Special Enrollment Periods](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)
 - [HealthCare.gov: Open Enrollment dates](https://www.healthcare.gov/quick-guide/dates-and-deadlines/)
 - [Marketplace application checklist (PDF)](https://marketplace.cms.gov/outreach-and-education/marketplace-application-checklist.pdf)
+- [CMS: fact sheet on short-term plans and independent noncoordinated excepted benefits](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms)
+- [HealthCare.gov: Federal poverty level (FPL)](https://www.healthcare.gov/glossary/federal-poverty-level-fpl/)
+- [HealthCare.gov: Plan categories (Bronze, Silver, Gold, Platinum)](https://www.healthcare.gov/choose-a-plan/plans-categories/)
+- [HHS ASPE: 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines)
 
 <div class="bottom-cta"><h3>Open Enrollment starts November 1.</h3><p>Call for a free 2027 plan comparison with a licensed bilingual Florida broker.</p><a href="tel:18003806821" class="bottom-cta-btn">Call 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=I%27m%20self-employed%20and%20need%20health%20insurance" class="cta-text-link">Or message us on WhatsApp →</a></div>
 

@@ -17,7 +17,7 @@ hreflang_en: nch-drops-cigna-wellcare-medicare-advantage-2027
 
 *Actualizado el 16 de noviembre de 2026: agregamos un enlace al inicio a nuestra guía completa de Lee Health y NCH para 2027. (19 de octubre de 2026: agregamos qué planes sigue incluyendo NCH Medical Group, qué puedes hacer durante el AEP y una revisión gratis de tu red.)*
 
-Naples Comprehensive Health (NCH) informa que, **a partir del 1 de enero de 2027, dejará de aceptar planes Cigna/HealthSpring Medicare Advantage y Wellcare Medicare Advantage** ([actualización de NCH sobre Medicare Advantage 2027](https://nchmd.org/maupdate/)).
+Naples Comprehensive Health (NCH) informa que, **a partir del 1 de enero de 2027, dejará de aceptar planes Cigna/HealthSpring Medicare Advantage y Wellcare Medicare Advantage**.
 
 NCH indica que las personas que usan NCH pueden mantener el acceso dentro de la red si se cambian a un plan Medicare Advantage que esté en la red de NCH, o a Medicare Original con una póliza Medicare Supplement (Medigap). Cuál de esas opciones te conviene es una decisión personal. Un agente licenciado puede revisarlo contigo, pero nosotros no elegimos el plan por ti.
 
@@ -53,7 +53,7 @@ Estas opciones relacionadas con Medicare aparecen en la lista de aseguradoras co
 
 ## Lee Health vs. NCH en 2027: Medicare Advantage de un vistazo
 
-Esta tabla muestra solo lo que dice la página oficial de seguros de cada sistema de salud, al 19 de octubre de 2026. Fuentes: [Lee Health: Health Insurance Coverage](https://www.leehealth.org/billing/insurance-help/health-insurance-coverage) y [NCH: Contracted Insurance Plans](https://nchmd.org/patients-and-visitors/contracted-insurance-plans/).
+Esta tabla muestra solo lo que dice la página oficial de seguros de cada sistema de salud, al 19 de octubre de 2026.
 
 | Aseguradora Medicare Advantage | Lee Health (hospitales) | NCH (listas de Medical Group y del hospital) |
 |---|---|---|
@@ -69,13 +69,13 @@ Esta tabla muestra solo lo que dice la página oficial de seguros de cada sistem
 
 ## Qué puedes hacer durante el AEP (15 de octubre–7 de diciembre de 2026)
 
-Según [Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan), durante la Inscripción Abierta puedes:
+Durante la Inscripción Abierta puedes:
 
 1. **Cambiarse a otro plan Medicare Advantage**, con o sin cobertura de medicamentos. Por ejemplo, podría elegir un plan 2027 que esté en la red de NCH.
 2. **Cambiarse de Medicare Advantage a Medicare Original** e inscribirse en un plan de medicamentos aparte si desea esa cobertura.
 3. **Asegurarte de que el plan reciba tu solicitud a más tardar el 7 de diciembre.** Tu nueva cobertura comienza el **1 de enero de 2027**.
 
-**Si estás pensando en Medicare Original con Medigap:** Medicare.gov indica que, fuera de tu Período de Inscripción Abierta de Medigap (que ocurre una sola vez), una aseguradora puede negarte una póliza Medigap por evaluación médica, o puede costarte más ([Medicare.gov](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)). Algunas personas tienen "derechos de emisión garantizada", por ejemplo si [dejan un plan Medicare Advantage dentro de su período de prueba](https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works). Confírmalo antes de dejar tu plan Medicare Advantage. Medicare.gov también recomienda consultar con el Departamento de Seguros de tu estado, porque la ley estatal podría darte derechos adicionales.
+**Si estás pensando en Medicare Original con Medigap:** Medicare.gov indica que, fuera de tu Período de Inscripción Abierta de Medigap (que ocurre una sola vez), una aseguradora puede negarte una póliza Medigap por evaluación médica, o puede costarte más. Algunas personas tienen "derechos de emisión garantizada", por ejemplo si [dejan un plan Medicare Advantage dentro de su período de prueba](https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works). Confírmalo antes de dejar tu plan Medicare Advantage. Medicare.gov también recomienda consultar con el Departamento de Seguros de tu estado, porque la ley estatal podría darte derechos adicionales.
 
 ¿Quieres comparar? [Compara tus planes de Medicare 2027](/es/inscripcion-anual-medicare-2027/) con nuestra guía de Inscripción Anual 2027, o lee [Medicare Advantage vs. Medicare Original](/es/blog/medicare-advantage-vs-medicare-original/).
 
@@ -148,7 +148,7 @@ Si ya tienes un plan Medicare Advantage, Medicare indica que puedes cambiarte a 
 
 Los materiales de los planes 2027 de Wellcare indican sus directorios de proveedores y farmacias en [go.wellcare.com/2027providerdirectories](https://go.wellcare.com/2027providerdirectories). Elige tu estado, el nombre del plan, el condado y el año del plan.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [Actualización de NCH para Medicare Advantage 2027](https://nchmd.org/maupdate/) (preguntas: MAQuestions@nchmd.org)
 - [Planes de seguro contratados de NCH](https://nchmd.org/patients-and-visitors/contracted-insurance-plans/)
@@ -156,6 +156,7 @@ Los materiales de los planes 2027 de Wellcare indican sus directorios de proveed
 - [Medicare.gov: inscribirse en un plan](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Directorios de proveedores 2027 de Wellcare](https://go.wellcare.com/2027providerdirectories)
 - [Comparador de planes de Medicare](https://www.medicare.gov/plan-compare/)
+- [Medicare.gov: Medigap, listo para comprar (en inglés)](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy)
 
 <div class="bottom-cta">
   <h3>¿Tienes una pregunta sobre tu red de Medicare?</h3>

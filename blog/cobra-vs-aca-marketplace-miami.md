@@ -17,7 +17,7 @@ permalink: /blog/cobra-vs-aca-marketplace-miami/
 <p class="source-note">Updated October 26, 2026, with KFF's 2026 employer premium survey and Florida's 2027 Marketplace estimates.</p>
 
 <div class="quick-answer"><span class="qa-label">Quick answer</span>
-<p>COBRA lets you keep your job plan, but you can be charged <strong>up to 102% of the plan's full cost</strong>. Based on KFF's 2026 average employer premiums, that's about <strong>$833 a month for one person</strong> and <strong>$2,406 a month for a family</strong>.</p>
+<p>COBRA lets you keep your job plan, but you can be charged <strong>up to 102% of the plan's full cost</strong>. Based on 2026 average employer premiums, that's about <strong>$833 a month for one person</strong> and <strong>$2,406 a month for a family</strong>.</p>
 <p>In Florida's 2027 examples, the average Silver Marketplace plan after the average subsidy is <strong>$381 a month for a single adult in Miami-Dade</strong> ($312 in Broward) and <strong>$1,219 for a family of four</strong> ($959 in Broward). That's about <strong>$450 to $520 a month less for one person</strong> and <strong>$1,190 to $1,450 a month less for a family</strong>.</p>
 <p>No subsidy? The gap can shrink or flip. You have <strong>60 days</strong> after losing job coverage to choose either one.</p></div>
 
@@ -35,26 +35,26 @@ permalink: /blog/cobra-vs-aca-marketplace-miami/
 </table>
 </div>
 
-<p class="source-note"><strong>How we got these numbers.</strong> COBRA column: KFF's 2026 average annual employer premiums ($9,804 single, $28,303 family) × 102% ÷ 12 (<a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/">KFF 2026 Employer Health Benefits Survey</a>, Summary of Findings). These are national averages for all ages, not your plan. Marketplace columns: Florida OIR's 2027 average Silver examples for <a href="https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-single-36k.pdf">one adult age 28 earning $36,000</a> and <a href="https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-family-4-87k.pdf">two adults age 40 and two children age 10 earning $87,000</a>. OIR says they are for illustration only and subject to final federal review. Your COBRA notice and your Marketplace quote show your real prices.</p>
+<p class="source-note"><strong>How we got these numbers.</strong> COBRA column: KFF's 2026 average annual employer premiums ($9,804 single, $28,303 family) × 102% ÷ 12. These are national averages for all ages, not your plan. Marketplace columns: Florida OIR's 2027 average Silver examples for <a href="https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-single-36k.pdf">one adult age 28 earning $36,000</a> and <a href="https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-family-4-87k.pdf">two adults age 40 and two children age 10 earning $87,000</a>. OIR says they are for illustration only and subject to final federal review. Your COBRA notice and your Marketplace quote show your real prices.</p>
 
-Using KFF's lower average for the South ($9,272 single, $26,702 family), COBRA works out to about $788 and $2,270 a month. The Miami-Dade gaps would then be about $407 for one person and $1,051 for a family.
+Using the lower 2026 average for the South ($9,272 single, $26,702 family), COBRA works out to about $788 and $2,270 a month. The Miami-Dade gaps would then be about $407 for one person and $1,051 for a family.
 
 <div class="inline-cta"><div class="inline-cta-text"><strong>Got your COBRA letter?</strong><span>Send us the monthly price. We'll compare it with your real 2027 options, at no cost, in English or Spanish.</span></div><a href="#cobra-quote" class="inline-cta-btn">Compare with COBRA →</a></div>
 
 ## Why COBRA costs so much
 
-While you're working, your employer usually pays most of the premium. In KFF's 2026 survey, workers paid on average **18% of the premium for single coverage and 27% for family coverage**: about **$1,672 a year ($139 a month)** for single coverage and **$7,471 a year ($623 a month)** for family coverage ([KFF](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/)).
+While you're working, your employer usually pays most of the premium. In 2026, workers paid on average **18% of the premium for single coverage and 27% for family coverage**: about **$1,672 a year ($139 a month)** for single coverage and **$7,471 a year ($623 a month)** for family coverage.
 
-With COBRA, your employer usually stops paying its share. Federal law lets the plan charge you **up to 102% of the full premium**: the whole cost plus 2% ([29 U.S.C. § 1162](https://www.law.cornell.edu/uscode/text/29/1162)). On an average plan, that turns about $139 a month into about $833.
+With COBRA, your employer usually stops paying its share. Federal law lets the plan charge you **up to 102% of the full premium**: the whole cost plus 2%. On an average plan, that turns about $139 a month into about $833.
 
 ## Why the Marketplace can cost less
 
-The Marketplace has a tax credit that COBRA doesn't. For 2027, you generally qualify if your household income is **between 100% and 400% of the federal poverty level** and you don't have an affordable job-based offer ([HealthCare.gov](https://www.healthcare.gov/glossary/federal-poverty-level-fpl/)). Based on the [2026 HHS poverty guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines), 400% is about:
+The Marketplace has a tax credit that COBRA doesn't. For 2027, you generally qualify if your household income is **between 100% and 400% of the federal poverty level** and you don't have an affordable job-based offer. Based on the 2026 federal poverty guidelines, 400% is about:
 
 - **$63,840** for one person
 - **$132,000** for a family of four
 
-The credit is based on your **expected income for the year you need coverage**, not last year's salary. If you lost your job partway through the year, your income may be lower than you think. For 2027, the IRS sets what you're expected to pay for the benchmark Silver plan at **2.15% to 10.22% of income** ([IRS Rev. Proc. 2026-26](https://www.irs.gov/pub/irs-drop/rp-26-26.pdf)).
+The credit is based on your **expected income for the year you need coverage**, not last year's salary. If you lost your job partway through the year, your income may be lower than you think. For 2027, the IRS sets what you're expected to pay for the benchmark Silver plan at **2.15% to 10.22% of income**.
 
 ### If you earn more than the cliff
 
@@ -62,7 +62,7 @@ Above 400% of the poverty level, there's no tax credit for 2027, so you pay the 
 
 - In Florida's examples, the **unsubsidized** Silver price for a 28-year-old in Miami-Dade is $776, close to the $833 average COBRA price.
 - For the family example, the unsubsidized Silver price is **$2,917 in Miami-Dade and $2,717 in Broward. That's more than the $2,406 average COBRA price.**
-- Age matters. Marketplace premiums can be up to **3 times higher for older adults** than for younger ones ([HealthCare.gov](https://www.healthcare.gov/how-plans-set-your-premiums/)).
+- Age matters. Marketplace premiums can be up to **3 times higher for older adults** than for younger ones.
 
 So if your income is above the cliff, compare your actual COBRA price with Bronze, Silver and Gold quotes before you decide. Sometimes COBRA is the better deal.
 
@@ -71,7 +71,7 @@ So if your income is above the cliff, compare your actual COBRA price with Bronz
 <div class="quick-answer value-box"><span class="qa-label">Over the subsidy limit and healthy?</span>
 <p>A private plan <strong>may cost less than a full-price ACA plan</strong>, and you <strong>don't have to wait for Open Enrollment</strong>. Some private plans accept applications any month. Ask us for a quote, and we'll put it next to your ACA and COBRA prices.</p></div>
 
-This section is for you if your income is over the subsidy limit ($63,840 for one person or $132,000 for a family of four in 2027), so any ACA plan would cost full price. That full price is rising: Florida approved an average 10.4% increase in 2027 ACA premiums, before subsidies ([Florida OIR](https://floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/aca-2027-web-tables_deliverable-part-1.pdf)). The extra ACA subsidies ended after 2025, and Congress hasn't renewed them ([KFF](https://www.kff.org/faqs/faqs-health-insurance-marketplace-and-the-aca/help-paying-marketplace-premiums-the-basics/what-kind-of-recent-changes-to-the-marketplace-premium-subsidies-have-happened-that-i-should-know-about/)). KFF found that people who kept the same plan in 2026 saw what they pay after tax credits rise 114% ([KFF](https://www.kff.org/elections/midterm-election-update-the-affordable-care-act-marketplaces/)). Here's how the two options compare:
+This section is for you if your income is over the subsidy limit ($63,840 for one person or $132,000 for a family of four in 2027), so any ACA plan would cost full price. That full price is rising: Florida approved an average 10.4% increase in 2027 ACA premiums, before subsidies. The extra ACA subsidies ended after 2025, and Congress hasn't renewed them. KFF found that people who kept the same plan in 2026 saw what they pay after tax credits rise 114%. Here's how the two options compare:
 
 <div class="table-scroll">
 <table class="cost-table compare-table">
@@ -86,14 +86,12 @@ This section is for you if your income is over the subsidy limit ($63,840 for on
 </table>
 </div>
 
-<p class="source-note network-note"><strong>HMO:</strong> you use the plan's local network, and some plans require a referral for specialists. <strong>EPO:</strong> no out-of-network coverage except emergencies. <strong>PPO:</strong> out-of-network care is covered but costs more.<br>Network data: in 2026, 138 of 189 Miami-Dade Marketplace plans were HMOs, and all 14 PPOs were Florida Blue (<a href="https://www.cms.gov/marketplace/resources/data/public-use-files">CMS 2026 plan data</a>). 2027 carriers and network types: <a href="https://floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/aca-2027-web-tables_deliverable-part-1.pdf">Florida OIR</a>; <a href="https://www.floridablue.com/individualsandfamilies/blueoptions-2027">Florida Blue BlueOptions PPO 2027</a>. Private networks: <a href="https://www.uhone.com/api/supplysystem/?FileName=46994E-G202510.pdf">UnitedHealthcare / Golden Rule</a> and <a href="https://allstatehealth.com/provider-search/browse-networks/">Allstate Health Solutions</a>.</p>
-
-<p class="source-note">Sources: HealthCare.gov on <a href="https://www.healthcare.gov/how-plans-set-your-premiums/">how ACA premiums are set</a>, <a href="https://www.healthcare.gov/glossary/medical-underwriting/">medical underwriting</a>, <a href="https://www.healthcare.gov/quick-guide/dates-and-deadlines/">enrollment dates</a>, <a href="https://www.healthcare.gov/coverage/pre-existing-conditions/">pre-existing conditions</a>, <a href="https://www.healthcare.gov/coverage/what-marketplace-plans-cover/">essential health benefits</a>, <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/">the 2027 out-of-pocket limit</a> and <a href="https://www.healthcare.gov/glossary/premium-tax-credit/">the premium tax credit</a>. Private plans: <a href="https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms">CMS</a>.</p>
+<p class="source-note network-note"><strong>HMO:</strong> you use the plan's local network, and some plans require a referral for specialists. <strong>EPO:</strong> no out-of-network coverage except emergencies. <strong>PPO:</strong> out-of-network care is covered but costs more.<br>Network data: in 2026, 138 of 189 Miami-Dade Marketplace plans were HMOs, and all 14 PPOs were Florida Blue.</p>
 
 **Good to know**
 
 - **Have a health condition or ongoing care?** An ACA plan's coverage rules may matter more to you than the price. You can also buy an ACA plan directly from an insurer. It keeps every ACA rule, but there's no tax credit.
-- **Private plans ask health questions.** If you're in good health, you may qualify for a lower rate ([UnitedHealthcare / Golden Rule](https://www.uhone.com/api/supplysystem/?FileName=52404FL-G202510.pdf)). Private short-term plans generally don't cover pre-existing conditions and aren't ACA plans ([UnitedHealthcare / Golden Rule](https://www.uhone.com/api/supplysystem/?FileName=46994E-G202510.pdf); [CMS](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms)).
+- **Private plans ask health questions.** If you're in good health, you may qualify for a lower rate. Private short-term plans generally don't cover pre-existing conditions and aren't ACA plans.
 - **Short-term plans are a bridge.** Ask us how long the plan can last.
 - **If your income drops into the subsidy range,** a Marketplace plan with a tax credit could cost less. We'll tell you if that happens.
 
@@ -118,19 +116,19 @@ COBRA's big advantage is that **it's the same plan**: same network, same doctors
 - **Your income is above the subsidy cliff**, and COBRA costs less than your unsubsidized quotes.
 - **Your former employer pays part of COBRA** as part of severance. Use that lower price in your comparison.
 
-**Turning 65 or already 65?** COBRA doesn't count as job-based coverage for Medicare. Getting COBRA doesn't extend your window to sign up for Part B without a penalty ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start)). Talk to a [licensed Medicare agent](/medicare-agent-miami/) before you choose COBRA.
+**Turning 65 or already 65?** COBRA doesn't count as job-based coverage for Medicare. Getting COBRA doesn't extend your window to sign up for Part B without a penalty. Talk to a [licensed Medicare agent](/medicare-agent-miami/) before you choose COBRA.
 
 ## Deadlines that matter
 
 | Deadline | COBRA | Marketplace |
 |---|---|---|
-| Time to decide | At least **60 days** to elect ([29 U.S.C. § 1165](https://www.law.cornell.edu/uscode/text/29/1165)) | **60 days before or after** you lose job coverage ([HealthCare.gov](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)) |
-| First payment | Can't be required until **45 days** after you elect ([29 U.S.C. § 1162](https://www.law.cornell.edu/uscode/text/29/1162)) | Follow the due date your new insurer gives you |
-| How long it lasts | Generally **18 months** after a job loss or cut in hours. Longer in some cases, such as a disability extension, where the plan can charge up to 150% ([26 CFR 54.4980B-8](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-D/part-54/section-54.4980B-8)) | Renews each year. 2027 Open Enrollment is **Nov 1, 2026 to Jan 15, 2027** ([HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/)) |
+| Time to decide | At least **60 days** to elect | **60 days before or after** you lose job coverage |
+| First payment | Can't be required until **45 days** after you elect | Follow the due date your new insurer gives you |
+| How long it lasts | Generally **18 months** after a job loss or cut in hours. Longer in some cases, such as a disability extension, where the plan can charge up to 150% | Renews each year. 2027 Open Enrollment is **Nov 1, 2026 to Jan 15, 2027** |
 
-**Switching later:** you can move from COBRA to a Marketplace plan during Open Enrollment, when your COBRA runs out, or within 60 days of losing your job coverage. If you **drop COBRA early on purpose** or stop paying, that **doesn't** open a Special Enrollment Period ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)). Decide inside your 60-day window.
+**Switching later:** you can move from COBRA to a Marketplace plan during Open Enrollment, when your COBRA runs out, or within 60 days of losing your job coverage. If you **drop COBRA early on purpose** or stop paying, that **doesn't** open a Special Enrollment Period. Decide inside your 60-day window.
 
-**Small employer?** Federal COBRA doesn't apply to plans of employers that normally had fewer than 20 employees ([29 U.S.C. § 1161](https://www.law.cornell.edu/uscode/text/29/1161)). Florida's state continuation law covers smaller employers, and there the premium can be up to **115%** ([Florida Statutes § 627.6692](https://www.flsenate.gov/Laws/Statutes/2026/627.6692)).
+**Small employer?** Federal COBRA doesn't apply to plans of employers that normally had fewer than 20 employees. Florida's state continuation law covers smaller employers, and there the premium can be up to **115%**.
 
 <div class="lead-magnet" id="cobra-quote">
   <div class="lead-magnet-copy">
@@ -159,35 +157,69 @@ COBRA's big advantage is that **it's the same plan**: same network, same doctors
 
 ### How much does COBRA cost per month?
 
-Up to 102% of the plan's full premium ([29 U.S.C. § 1162](https://www.law.cornell.edu/uscode/text/29/1162)). Based on KFF's 2026 average employer premiums of $9,804 for single coverage and $28,303 for family coverage, that's about $833 a month for one person and $2,406 for a family ([KFF](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/)). Your COBRA notice shows your exact price.
+Up to 102% of the plan's full premium. Based on 2026 average employer premiums of $9,804 for single coverage and $28,303 for family coverage, that's about $833 a month for one person and $2,406 for a family. Your COBRA notice shows your exact price.
 
 ### Is the Marketplace cheaper than COBRA in Miami?
 
-Often, if you qualify for a subsidy. In Florida's 2027 examples, a single adult in Miami-Dade pays about $381 a month after the average subsidy, and a family of four pays about $1,219 ([Florida OIR](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-single-36k.pdf)). Without a subsidy, Marketplace prices can be close to or higher than COBRA, especially for older adults and families.
+Often, if you qualify for a subsidy. In Florida's 2027 examples, a single adult in Miami-Dade pays about $381 a month after the average subsidy, and a family of four pays about $1,219. Without a subsidy, Marketplace prices can be close to or higher than COBRA, especially for older adults and families.
 
 ### How long do I have to choose COBRA or a Marketplace plan?
 
-You get at least 60 days to elect COBRA ([29 U.S.C. § 1165](https://www.law.cornell.edu/uscode/text/29/1165)). Losing job coverage also gives you a Special Enrollment Period to buy a Marketplace plan from 60 days before to 60 days after the loss ([HealthCare.gov](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)).
+You get at least 60 days to elect COBRA. Losing job coverage also gives you a Special Enrollment Period to buy a Marketplace plan from 60 days before to 60 days after the loss.
 
 ### Can I drop COBRA later and switch to a Marketplace plan?
 
-Yes during Open Enrollment (November 1 to January 15) or when your COBRA runs out. Outside those times, voluntarily dropping COBRA or stopping payments doesn't qualify you for a Special Enrollment Period ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)).
+Yes during Open Enrollment (November 1 to January 15) or when your COBRA runs out. Outside those times, voluntarily dropping COBRA or stopping payments doesn't qualify you for a Special Enrollment Period.
 
 ### Do I have to sign up for COBRA first?
 
-No. You don't have to enroll in COBRA, and you can compare it with Marketplace plans before you decide ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)). If you elect COBRA within your election period, coverage generally goes back to the day your job coverage ended ([26 CFR 54.4980B-6](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-D/part-54/section-54.4980B-6)).
+No. You don't have to enroll in COBRA, and you can compare it with Marketplace plans before you decide. If you elect COBRA within your election period, coverage generally goes back to the day your job coverage ended.
 
 ### Are private plans outside the Marketplace cheaper than COBRA?
 
-They can be, especially if you're healthy. A private plan is priced on your age and health, and some accept applications any month. There's no premium tax credit ([HealthCare.gov](https://www.healthcare.gov/glossary/premium-tax-credit/)) and coverage varies by plan, so we compare each quote with your COBRA price and show you what it covers before you buy anything.
+They can be, especially if you're healthy. A private plan is priced on your age and health, and some accept applications any month. There's no premium tax credit and coverage varies by plan, so we compare each quote with your COBRA price and show you what it covers before you buy anything.
 
 ### Is private health insurance cheaper than ACA if I don't qualify for a subsidy?
 
-It can be. Over the subsidy limit, you pay full price for any ACA plan, and that price is the same whether you're healthy or not. A private plan is priced on your age and health, so a healthy person may get a lower quote. Your health can also affect approval, and coverage varies by plan ([HealthCare.gov](https://www.healthcare.gov/glossary/medical-underwriting/)). We'll put both quotes side by side and show you what each one covers.
+It can be. Over the subsidy limit, you pay full price for any ACA plan, and that price is the same whether you're healthy or not. A private plan is priced on your age and health, so a healthy person may get a lower quote. Your health can also affect approval, and coverage varies by plan. We'll put both quotes side by side and show you what each one covers.
 
 ### Can I buy private health insurance outside Open Enrollment?
 
-Yes, some private plans accept applications any month, so you don't have to wait for Open Enrollment. ACA plans need Open Enrollment (November 1 to January 15) or a Special Enrollment Period, such as losing job coverage ([HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/)).
+Yes, some private plans accept applications any month, so you don't have to wait for Open Enrollment. ACA plans need Open Enrollment (November 1 to January 15) or a Special Enrollment Period, such as losing job coverage.
+
+## Sources
+
+- [26 CFR 54.4980B-6 (COBRA election rules)](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-D/part-54/section-54.4980B-6)
+- [26 CFR 54.4980B-8 (COBRA coverage length)](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-D/part-54/section-54.4980B-8)
+- [29 U.S.C. § 1161 (COBRA coverage requirement)](https://www.law.cornell.edu/uscode/text/29/1161)
+- [29 U.S.C. § 1162 (COBRA premium cap)](https://www.law.cornell.edu/uscode/text/29/1162)
+- [29 U.S.C. § 1165 (COBRA election period)](https://www.law.cornell.edu/uscode/text/29/1165)
+- [Allstate Health Solutions: browse networks](https://allstatehealth.com/provider-search/browse-networks/)
+- [CMS: fact sheet on short-term plans and independent noncoordinated excepted benefits](https://www.cms.gov/newsroom/fact-sheets/short-term-limited-duration-insurance-and-independent-noncoordinated-excepted-benefits-coverage-cms)
+- [CMS: Marketplace 2026 plan data (public use files)](https://www.cms.gov/marketplace/resources/data/public-use-files)
+- [Florida Blue: BlueOptions PPO 2027](https://www.floridablue.com/individualsandfamilies/blueoptions-2027)
+- [Florida Office of Insurance Regulation: 2027 ACA rate summary](https://floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/aca-2027-web-tables_deliverable-part-1.pdf)
+- [Florida OIR: 2027 average ACA example, family of four, $87,000 income](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-family-4-87k.pdf)
+- [Florida OIR: 2027 average ACA example, single adult age 28, $36,000 income](https://www.floir.gov/docs-sf/life-health-libraries/federal-health-insurance/2027-plan-year/indiv-aca-average-single-36k.pdf)
+- [Florida Statutes § 627.6692 (state continuation coverage)](https://www.flsenate.gov/Laws/Statutes/2026/627.6692)
+- [HealthCare.gov: COBRA coverage](https://www.healthcare.gov/unemployed/cobra-coverage/)
+- [HealthCare.gov: Federal poverty level (FPL)](https://www.healthcare.gov/glossary/federal-poverty-level-fpl/)
+- [HealthCare.gov: How plans set your premiums](https://www.healthcare.gov/how-plans-set-your-premiums/)
+- [HealthCare.gov: Key dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/)
+- [HealthCare.gov: Medical underwriting](https://www.healthcare.gov/glossary/medical-underwriting/)
+- [HealthCare.gov: Out-of-pocket maximum](https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/)
+- [HealthCare.gov: Pre-existing conditions](https://www.healthcare.gov/coverage/pre-existing-conditions/)
+- [HealthCare.gov: Premium tax credit](https://www.healthcare.gov/glossary/premium-tax-credit/)
+- [HealthCare.gov: Special Enrollment Period](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)
+- [HealthCare.gov: What Marketplace plans cover](https://www.healthcare.gov/coverage/what-marketplace-plans-cover/)
+- [HHS ASPE: 2026 poverty guidelines](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines)
+- [IRS: Rev. Proc. 2026-26 (2027 affordability and required contribution percentages)](https://www.irs.gov/pub/irs-drop/rp-26-26.pdf)
+- [KFF: 2026 Employer Health Benefits Survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/)
+- [KFF: Recent changes to Marketplace premium subsidies](https://www.kff.org/faqs/faqs-health-insurance-marketplace-and-the-aca/help-paying-marketplace-premiums-the-basics/what-kind-of-recent-changes-to-the-marketplace-premium-subsidies-have-happened-that-i-should-know-about/)
+- [KFF: The ACA Marketplaces, midterm election update](https://www.kff.org/elections/midterm-election-update-the-affordable-care-act-marketplaces/)
+- [Medicare.gov: When does Medicare coverage start?](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start)
+- [UnitedHealthcare / Golden Rule: short-term plan brochure 46994E](https://www.uhone.com/api/supplysystem/?FileName=46994E-G202510.pdf)
+- [UnitedHealthcare / Golden Rule: short-term plan brochure 52404FL](https://www.uhone.com/api/supplysystem/?FileName=52404FL-G202510.pdf)
 
 ## Related guides
 
@@ -209,7 +241,7 @@ Yes, some private plans accept applications any month, so you don't have to wait
 @media(max-width:760px){.lead-magnet{grid-template-columns:1fr;padding:34px 20px;gap:24px}.form-grid{grid-template-columns:1fr}.lead-form-wrap{padding:20px}.article-body table{display:block;overflow-x:auto}.table-scroll{overflow:visible;border:0;background:none}.article-body .cost-table{display:block;min-width:0;background:none}.cost-table thead{display:none}.cost-table tbody{display:block}.cost-table tr{display:block;border:2px solid #ddd3e5;border-radius:12px;background:#fbf8f2;margin:0 0 14px;overflow:hidden}.cost-table tbody th{display:block;background:#452068!important;color:#fff;font-size:16px;padding:10px 14px;border:0}.cost-table td{display:flex;justify-content:space-between;gap:12px;font-size:15.5px;padding:9px 14px;background:#fbf8f2!important}.cost-table td::before{content:attr(data-label);color:#3a2f47;font-weight:600;flex:1}.cost-table td.save{background:#f4eefa!important}.compare-table td{display:block}.compare-table td::before{display:block;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#452068;margin-bottom:2px}}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does COBRA cost per month?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 102% of the plan's full premium. Based on KFF's 2026 average employer premiums of $9,804 for single coverage and $28,303 for family coverage, that's about $833 a month for one person and $2,406 for a family. Your COBRA notice shows your exact price."}}, {"@type": "Question", "name": "Is the Marketplace cheaper than COBRA in Miami?", "acceptedAnswer": {"@type": "Answer", "text": "Often, if you qualify for a subsidy. In Florida's 2027 examples, a single adult in Miami-Dade pays about $381 a month after the average subsidy, and a family of four pays about $1,219. Without a subsidy, Marketplace prices can be close to or higher than COBRA, especially for older adults and families."}}, {"@type": "Question", "name": "How long do I have to choose COBRA or a Marketplace plan?", "acceptedAnswer": {"@type": "Answer", "text": "You get at least 60 days to elect COBRA. Losing job coverage also gives you a Special Enrollment Period to buy a Marketplace plan from 60 days before to 60 days after the loss."}}, {"@type": "Question", "name": "Can I drop COBRA later and switch to a Marketplace plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes during Open Enrollment (November 1 to January 15) or when your COBRA runs out. Outside those times, voluntarily dropping COBRA or stopping payments doesn't qualify you for a Special Enrollment Period."}}, {"@type": "Question", "name": "Do I have to sign up for COBRA first?", "acceptedAnswer": {"@type": "Answer", "text": "No. You don't have to enroll in COBRA, and you can compare it with Marketplace plans before you decide. If you elect COBRA within your election period, coverage generally goes back to the day your job coverage ended."}}, {"@type": "Question", "name": "Are private plans outside the Marketplace cheaper than COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "They can be, especially if you're healthy. A private plan is priced on your age and health, and some accept applications any month. There's no premium tax credit and coverage varies by plan, so we compare each quote with your COBRA price and show you what it covers before you buy anything."}}, {"@type": "Question", "name": "Is private health insurance cheaper than ACA if I don't qualify for a subsidy?", "acceptedAnswer": {"@type": "Answer", "text": "It can be. Over the subsidy limit, you pay full price for any ACA plan, and that price is the same whether you're healthy or not. A private plan is priced on your age and health, so a healthy person may get a lower quote. Your health can also affect approval, and coverage varies by plan. We'll put both quotes side by side and show you what each one covers."}}, {"@type": "Question", "name": "Can I buy private health insurance outside Open Enrollment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, some private plans accept applications any month, so you don't have to wait for Open Enrollment. ACA plans need Open Enrollment (November 1 to January 15) or a Special Enrollment Period, such as losing job coverage."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does COBRA cost per month?", "acceptedAnswer": {"@type": "Answer", "text": "Up to 102% of the plan's full premium. Based on 2026 average employer premiums of $9,804 for single coverage and $28,303 for family coverage, that's about $833 a month for one person and $2,406 for a family. Your COBRA notice shows your exact price."}}, {"@type": "Question", "name": "Is the Marketplace cheaper than COBRA in Miami?", "acceptedAnswer": {"@type": "Answer", "text": "Often, if you qualify for a subsidy. In Florida's 2027 examples, a single adult in Miami-Dade pays about $381 a month after the average subsidy, and a family of four pays about $1,219. Without a subsidy, Marketplace prices can be close to or higher than COBRA, especially for older adults and families."}}, {"@type": "Question", "name": "How long do I have to choose COBRA or a Marketplace plan?", "acceptedAnswer": {"@type": "Answer", "text": "You get at least 60 days to elect COBRA. Losing job coverage also gives you a Special Enrollment Period to buy a Marketplace plan from 60 days before to 60 days after the loss."}}, {"@type": "Question", "name": "Can I drop COBRA later and switch to a Marketplace plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes during Open Enrollment (November 1 to January 15) or when your COBRA runs out. Outside those times, voluntarily dropping COBRA or stopping payments doesn't qualify you for a Special Enrollment Period."}}, {"@type": "Question", "name": "Do I have to sign up for COBRA first?", "acceptedAnswer": {"@type": "Answer", "text": "No. You don't have to enroll in COBRA, and you can compare it with Marketplace plans before you decide. If you elect COBRA within your election period, coverage generally goes back to the day your job coverage ended."}}, {"@type": "Question", "name": "Are private plans outside the Marketplace cheaper than COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "They can be, especially if you're healthy. A private plan is priced on your age and health, and some accept applications any month. There's no premium tax credit and coverage varies by plan, so we compare each quote with your COBRA price and show you what it covers before you buy anything."}}, {"@type": "Question", "name": "Is private health insurance cheaper than ACA if I don't qualify for a subsidy?", "acceptedAnswer": {"@type": "Answer", "text": "It can be. Over the subsidy limit, you pay full price for any ACA plan, and that price is the same whether you're healthy or not. A private plan is priced on your age and health, so a healthy person may get a lower quote. Your health can also affect approval, and coverage varies by plan. We'll put both quotes side by side and show you what each one covers."}}, {"@type": "Question", "name": "Can I buy private health insurance outside Open Enrollment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, some private plans accept applications any month, so you don't have to wait for Open Enrollment. ACA plans need Open Enrollment (November 1 to January 15) or a Special Enrollment Period, such as losing job coverage."}}]}</script>
 <script>
 (function(){var form=document.getElementById('cobra-quote-form');if(!form)return;var loaded=Date.now();form.addEventListener('submit',async function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return}var btn=document.getElementById('cobra-quote-submit');btn.disabled=true;btn.textContent='Sending…';var d=Object.fromEntries(new FormData(form).entries());var q=new URLSearchParams(location.search);d.source_key='en-private';d.source='Blog: COBRA vs Marketplace Miami';d.looking_for=d.private_reason;d.coverage_type=d.private_reason;d.tags='private,blog,cobra,organic,english';d.language='english';d.lang='english';d.channel='organic';d.utm_source=q.get('utm_source')||'';d.utm_medium=q.get('utm_medium')||'';d.utm_campaign=q.get('utm_campaign')||'';d.page=location.href;d.page_url=location.href;d.page_path=location.pathname;d._form_loaded_at=loaded;d.submitted_at=new Date().toISOString();try{var r=await fetch('/.netlify/functions/submit-lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw new Error('submit failed');form.hidden=true;document.getElementById('cobra-quote-success').hidden=false;if(typeof gtag==='function')gtag('event','generate_lead',{campaign:'cobra_vs_marketplace',language:'en'});}catch(err){btn.disabled=false;btn.textContent="Compare my options free →";alert('We could not send your request. Please call 1-800-380-6821.');}})})();
 </script>

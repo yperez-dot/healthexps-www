@@ -102,3 +102,8 @@ In most cases, yes. Dual-eligible and Extra Help beneficiaries have monthly oppo
 </script>
 
 *The Health Experts Insurance is a licensed, independent insurance brokerage in Doral, FL. Benefits described vary by plan and eligibility level.*
+
+<div class="under65-block" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:28px 0;color:#3a2468;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;">
+<div style="flex:1 1 300px;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Family under 65?</p>
+<p style="margin:0;font-size:16px;line-height:1.5;color:#3a2468;">Have family under 65 losing COBRA or job coverage? We help with private and Marketplace plans too.</p></div>
+<a href="/private-health-insurance-miami/" style="display:inline-block;background:#452068;color:#ffffff;padding:10px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'under65_block',target:'private_page'})">See private plan options →</a></div>
