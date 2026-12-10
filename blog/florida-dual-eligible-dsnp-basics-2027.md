@@ -19,12 +19,12 @@ Having two programs can be confusing: different cards, different rules, differen
 
 <div class="alert-box"><strong>You may have more chances to enroll than most people</strong><span>Medicare gives people with Medicaid or Extra Help special enrollment opportunities during the year, not only during Open Enrollment (October 15 – December 7, 2026).</span></div>
 
-<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">After Annual Enrollment closes on December 7, 2026, you may still have options. If you have Medicaid or Extra Help, you can make certain coverage changes once a calendar month — for example, switch drug plans, or leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a stand-alone drug plan. If you have full Medicaid, you may also join or switch to an integrated D-SNP once a month, if one is available in your area. Changes start the first day of the next month. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Special Enrollment Periods</a>; <a href="https://www.cms.gov/files/document/duals-lissepsjobaid01012025.pdf" style="color:#452068;font-weight:600;text-decoration:underline;">CMS: Dual/LIS SEP job aid</a>)</p>
-<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If you're in a Medicare Advantage plan (including a D-SNP), the Medicare Advantage Open Enrollment Period (January 1–March 31, 2027) also lets you make one change: switch to another Medicare Advantage plan, or return to Original Medicare and join a separate drug plan. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</p>
+<div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">After Annual Enrollment closes on December 7, 2026, you may still have options. If you have Medicaid or Extra Help, you can make certain coverage changes once a calendar month — for example, switch drug plans, or leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a stand-alone drug plan. If you have full Medicaid, you may also join or switch to an integrated D-SNP once a month, if one is available in your area. Changes start the first day of the next month.</p>
+<p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">If you're in a Medicare Advantage plan (including a D-SNP), the Medicare Advantage Open Enrollment Period (January 1–March 31, 2027) also lets you make one change: switch to another Medicare Advantage plan, or return to Original Medicare and join a separate drug plan.</p>
 <ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
 <li style="margin:0 0 6px;">A Special Enrollment Period may also apply if you move (generally 2 full months after you move).</li>
 <li style="margin:0 0 6px;">If a 5-star Medicare plan is available in your area, you can use the 5-star Special Enrollment Period once between December 8, 2026, and November 30, 2027.</li>
-<li style="margin:0 0 6px;">Medigap guaranteed-issue rights apply in limited situations, such as when your Medicare Advantage plan leaves Medicare or no longer covers where you live and you switch to Original Medicare. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">Medigap guaranteed-issue rights apply in limited situations, such as when your Medicare Advantage plan leaves Medicare or no longer covers where you live and you switch to Original Medicare.</li>
 </ul>
 <a href="#dsnp-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'dsnp_check'})">Check my D-SNP options →</a></div>
 
@@ -34,7 +34,7 @@ A D-SNP is a Medicare Advantage plan that only enrolls people who are entitled t
 
 ## Who may qualify?
 
-According to CMS, D-SNP Medicaid eligibility categories can include:
+D-SNP Medicaid eligibility categories can include:
 
 | Medicaid category | In plain words |
 |---|---|
@@ -49,7 +49,7 @@ Each D-SNP decides which of these groups it enrolls, and states can define categ
 
 ## Your enrollment chances during the year
 
-| If you... | Medicare says you can... | When |
+| If you... | You can... | When |
 |---|---|---|
 | Have Medicaid or get Extra Help | Switch to a different Medicare drug plan, or drop a Medicare Advantage Plan with drug coverage and return to Original Medicare with a stand-alone drug plan | Once per calendar month; the change starts the first day of the next month |
 | Have full Medicaid benefits | Join or switch to an integrated D-SNP, if one is available in your area | Once per calendar month; the change starts the first day of the next month |
@@ -59,7 +59,7 @@ Not every D-SNP is integrated. An integrated D-SNP coordinates more closely with
 
 ## What changes for D-SNPs starting in 2027
 
-CMS finalized rules to help more dual-eligible people get their Medicare and Medicaid from the same organization. According to CMS, **starting in 2027**, when a company offers a D-SNP and also runs a Medicaid managed care plan for full-benefit dual-eligible people in the same area, that D-SNP can only **newly** enroll people who are already in, or are enrolling in, the same company's Medicaid plan. Members who were already enrolled and aren't aligned can stay until 2030.
+CMS finalized rules to help more dual-eligible people get their Medicare and Medicaid from the same organization. **Starting in 2027**, when a company offers a D-SNP and also runs a Medicaid managed care plan for full-benefit dual-eligible people in the same area, that D-SNP can only **newly** enroll people who are already in, or are enrolling in, the same company's Medicaid plan. Members who were already enrolled and aren't aligned can stay until 2030.
 
 <div class="flag-note">How this affects a specific Florida plan depends on the plan, its Medicaid contract and your service area. Confirm with the plan, or let a licensed agent check for you.</div>
 
@@ -103,7 +103,7 @@ A Dual Eligible Special Needs Plan is a Medicare Advantage plan that only enroll
 
 ### Can I change plans outside Open Enrollment if I have Medicaid?
 
-Often, yes. Medicare says people with Medicaid or Extra Help can change their drug coverage once a calendar month, and people with full Medicaid can join or switch to an integrated D-SNP once a month if one is available.
+Often, yes. People with Medicaid or Extra Help can change their drug coverage once a calendar month, and people with full Medicaid can join or switch to an integrated D-SNP once a month if one is available.
 
 ### What happens if I lose Medicaid?
 
@@ -111,9 +111,9 @@ Medicare gives you a Special Enrollment Period that lasts 3 full months from whe
 
 ### What changes in 2027?
 
-According to CMS, starting in 2027, D-SNPs whose company also runs a Medicaid managed care plan in the same area can only newly enroll people who are in, or are enrolling in, that company's Medicaid plan. Existing unaligned members can stay until 2030.
+Starting in 2027, D-SNPs whose company also runs a Medicaid managed care plan in the same area can only newly enroll people who are in, or are enrolling in, that company's Medicaid plan. Existing unaligned members can stay until 2030.
 
-## Confirm with the official sources
+## Sources
 
 - [Medicare: Special Needs Plans (SNP)](https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options/SNP)
 - [Medicare: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
@@ -126,6 +126,7 @@ According to CMS, starting in 2027, D-SNPs whose company also runs a Medicaid ma
 - [CMS: Dual/LIS and integrated-care Special Enrollment Periods job aid (PDF)](https://www.cms.gov/files/document/duals-lissepsjobaid01012025.pdf)
 - [Medicare.gov: joining a plan (including the Medicare Advantage Open Enrollment Period)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 
+
 <div class="bottom-cta"><h3>December 7 will arrive fast.</h3><p>Have Medicare and Medicaid? Call now for a free D-SNP review with a licensed bilingual Florida agent.</p><a href="tel:18003806821" class="bottom-cta-btn">Call 1-800-380-6821</a><br><a href="https://wa.me/13054646888?text=I%20have%20Medicare%20and%20Medicaid%20and%20want%20a%20D-SNP%20review" class="cta-text-link">Or message us on WhatsApp →</a></div>
 
 <style>
@@ -133,7 +134,7 @@ According to CMS, starting in 2027, D-SNPs whose company also runs a Medicaid ma
 .checklist-box{background:#f7f3fb;border:2px solid #e4d9ef;border-radius:12px;padding:20px 24px;margin:26px 0}.checklist-box strong{color:#3F2566}.checklist-box ul{margin:10px 0 0 22px}.flag-note{font-size:15px;color:#3a2f47;background:#fffaf0;border-left:4px solid #c98a00;padding:10px 14px;border-radius:6px;margin:18px 0}
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a D-SNP?", "acceptedAnswer": {"@type": "Answer", "text": "A Dual Eligible Special Needs Plan is a Medicare Advantage plan that only enrolls people who have both Medicare and Medicaid. It helps coordinate your Medicare and Medicaid benefits."}}, {"@type": "Question", "name": "Can I change plans outside Open Enrollment if I have Medicaid?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Medicare says people with Medicaid or Extra Help can change their drug coverage once a calendar month, and people with full Medicaid can join or switch to an integrated D-SNP once a month if one is available."}}, {"@type": "Question", "name": "What happens if I lose Medicaid?", "acceptedAnswer": {"@type": "Answer", "text": "Medicare gives you a Special Enrollment Period that lasts 3 full months from when you're no longer eligible or when you're notified, whichever is later. If you're in a D-SNP and no longer qualify, you may also have a Special Enrollment Period to join another plan."}}, {"@type": "Question", "name": "What changes in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "According to CMS, starting in 2027, D-SNPs whose company also runs a Medicaid managed care plan in the same area can only newly enroll people who are in, or are enrolling in, that company's Medicaid plan. Existing unaligned members can stay until 2030."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a D-SNP?", "acceptedAnswer": {"@type": "Answer", "text": "A Dual Eligible Special Needs Plan is a Medicare Advantage plan that only enrolls people who have both Medicare and Medicaid. It helps coordinate your Medicare and Medicaid benefits."}}, {"@type": "Question", "name": "Can I change plans outside Open Enrollment if I have Medicaid?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. People with Medicaid or Extra Help can change their drug coverage once a calendar month, and people with full Medicaid can join or switch to an integrated D-SNP once a month if one is available."}}, {"@type": "Question", "name": "What happens if I lose Medicaid?", "acceptedAnswer": {"@type": "Answer", "text": "Medicare gives you a Special Enrollment Period that lasts 3 full months from when you're no longer eligible or when you're notified, whichever is later. If you're in a D-SNP and no longer qualify, you may also have a Special Enrollment Period to join another plan."}}, {"@type": "Question", "name": "What changes in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Starting in 2027, D-SNPs whose company also runs a Medicaid managed care plan in the same area can only newly enroll people who are in, or are enrolling in, that company's Medicaid plan. Existing unaligned members can stay until 2030."}}]}</script>
 <script>
 (function(){var form=document.getElementById('network-form');if(!form)return;var loaded=Date.now();form.addEventListener('submit',async function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return}var btn=document.getElementById('network-submit');btn.disabled=true;btn.textContent="Sending…";var d=Object.fromEntries(new FormData(form).entries());d.source_key="aep-2027";d.source="2027 Florida D-SNP Basics Blog";d.looking_for="Dual-eligible D-SNP review";d.coverage_type="Medicare + Medicaid — D-SNP review 2027";d.tags="aep-2027,dsnp,organic,english";d.lang="english";d.page=location.href;d._form_loaded_at=loaded;d.submitted_at=new Date().toISOString();try{var r=await fetch('/.netlify/functions/submit-lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw new Error('submit failed');form.hidden=true;document.getElementById('network-form-success').hidden=false;if(typeof gtag==='function')gtag('event','generate_lead',{campaign:"dsnp_basics_2027",language:'en'});}catch(err){btn.disabled=false;btn.textContent="Check my D-SNP options →";alert("We could not send your request. Please call 1-800-380-6821.");}})})();
 </script>

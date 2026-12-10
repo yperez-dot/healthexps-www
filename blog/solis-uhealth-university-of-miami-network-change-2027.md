@@ -25,11 +25,11 @@ UHealth includes specialists at **Bascom Palmer Eye Institute** and **Sylvester 
 
 <div class="after-aep" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">What to do after December 7</p><p style="margin:0 0 10px;font-size:16px;line-height:1.5;color:#3a2468;">After Annual Enrollment closes on December 7, 2026, you may still have options:</p>
 <ul style="margin:0 0 12px;padding-left:1.2em;font-size:16px;line-height:1.5;color:#3a2468;">
-<li style="margin:0 0 6px;">If you're in a Medicare Advantage plan, the Medicare Advantage Open Enrollment Period (January 1–March 31, 2027) lets you make one change: switch to another Medicare Advantage plan, or return to Original Medicare and join a separate drug plan. Coverage starts the first of the month after the plan gets your request. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
-<li style="margin:0 0 6px;">A Special Enrollment Period may apply if you move (generally 2 full months after you move). Medicare may also grant one if you're notified of a significant change in your plan's provider network, but those are reviewed case by case. (<a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov: Special Enrollment Periods</a>)</li>
+<li style="margin:0 0 6px;">If you're in a Medicare Advantage plan, the Medicare Advantage Open Enrollment Period (January 1–March 31, 2027) lets you make one change: switch to another Medicare Advantage plan, or return to Original Medicare and join a separate drug plan. Coverage starts the first of the month after the plan gets your request.</li>
+<li style="margin:0 0 6px;">A Special Enrollment Period may apply if you move (generally 2 full months after you move). Medicare may also grant one if you're notified of a significant change in your plan's provider network, but those are reviewed case by case.</li>
 <li style="margin:0 0 6px;">If a 5-star Medicare plan is available in your area, you can use the 5-star Special Enrollment Period once between December 8, 2026, and November 30, 2027.</li>
 <li style="margin:0 0 6px;">If you have Medicaid or Extra Help, you can make certain coverage changes once a calendar month — for example, switch drug plans, or leave a Medicare Advantage plan with drug coverage and return to Original Medicare with a stand-alone drug plan. If you have full Medicaid, you may also join or switch to an integrated D-SNP once a month, if one is available in your area.</li>
-<li style="margin:0 0 6px;">Medigap guaranteed-issue rights apply in limited situations, such as when your Medicare Advantage plan leaves Medicare or no longer covers where you live and you switch to Original Medicare — not automatically because a doctor leaves the network. (<a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when" style="color:#452068;font-weight:600;text-decoration:underline;">Medicare.gov</a>)</li>
+<li style="margin:0 0 6px;">Medigap guaranteed-issue rights apply in limited situations, such as when your Medicare Advantage plan leaves Medicare or no longer covers where you live and you switch to Original Medicare — not automatically because a doctor leaves the network.</li>
 </ul>
 <a href="#network-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'after_dec7',target:'network_check'})">Check my 2027 network free →</a></div>
 
@@ -109,7 +109,7 @@ Use the online Provider Directory at solishealthplans.com to find participating 
 
 No. This news doesn't mean everyone should switch. If your UHealth doctors are important to you, the Annual Enrollment Period (October 15 – December 7, 2026) is when you can review other plans for 2027. A licensed agent can explain your options, but the final decision is yours.
 
-## Confirm with the official sources
+## Sources
 
 - [Solis Health Plans: Provider Directory](https://solishealthplans.com)
 - [Medicare Plan Compare](https://www.medicare.gov/plan-compare/)
@@ -117,6 +117,7 @@ No. This news doesn't mean everyone should switch. If your UHealth doctors are i
 - [Medicare.gov: joining a plan (including the Medicare Advantage Open Enrollment Period)](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan)
 - [Medicare.gov: Special Enrollment Periods](https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods)
 - [Medicare.gov: When can I buy a Medigap policy?](https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/when)
+
 
 <div class="bottom-cta"><h3>December 7 will arrive fast.</h3><p>Call now for a free 2027 provider-network and plan review with a licensed bilingual Florida agent.</p><a href="tel:18003806821" class="bottom-cta-btn">Call 1-800-380-6821</a><br><a href="https://healthexps.com/contact" class="cta-text-link">Or send us a message →</a></div>
 
