@@ -19,8 +19,8 @@ permalink: /es/blog/cobra-vs-mercado-de-salud/
 <p class="source-note">Actualizado el 9 de diciembre de 2026 para la Inscripción Abierta 2027. Los datos vienen del Departamento de Trabajo de EE. UU., CuidadoDeSalud.gov y Medicare.gov, con enlaces abajo.</p>
 
 <div class="quick-answer"><span class="qa-label">Respuesta rápida</span>
-<ul><li><strong>El COBRA</strong> te deja quedarte con el mismo plan del trabajo, normalmente hasta <strong>18 meses</strong>. Pagas la prima completa, incluida la parte que pagaba tu empleador, <strong>más un 2%</strong>. Tienes <strong>60 días</strong> para elegirlo (<a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers">Departamento de Trabajo</a>, en inglés).</li>
-<li><strong>El Mercado:</strong> perder el seguro del trabajo te da un Período Especial de Inscripción desde <strong>60 días antes hasta 60 días después</strong> de que termine la cobertura. El subsidio se basa en tu ingreso del año (<a href="https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/">CuidadoDeSalud.gov</a>).</li>
+<ul><li><strong>El COBRA</strong> te deja quedarte con el mismo plan del trabajo, normalmente hasta <strong>18 meses</strong>. Pagas la prima completa, incluida la parte que pagaba tu empleador, <strong>más un 2%</strong>. Tienes <strong>60 días</strong> para elegirlo.</li>
+<li><strong>El Mercado:</strong> perder el seguro del trabajo te da un Período Especial de Inscripción desde <strong>60 días antes hasta 60 días después</strong> de que termine la cobertura. El subsidio se basa en tu ingreso del año.</li>
 <li><strong>Plan privado:</strong> si estás sano y ganas más del límite del subsidio, un plan privado puede costar menos que el COBRA. Estos planes hacen preguntas de salud y no cubren condiciones preexistentes. Pide tu cotización.</li>
 <li><strong>Cuidado:</strong> si cancelas el COBRA por tu cuenta, no se abre un Período Especial de Inscripción en el Mercado. Compara primero.</li></ul></div>
 
@@ -28,14 +28,14 @@ permalink: /es/blog/cobra-vs-mercado-de-salud/
 
 Cuando termina tu seguro del trabajo, corren dos plazos al mismo tiempo:
 
-1. **Elegir el COBRA: 60 días.** El plazo empieza cuando termina tu cobertura o cuando recibes el aviso de elección del COBRA, lo que pase después. Cuando lo eliges, tienes 45 días para hacer el primer pago, y el COBRA es retroactivo al día en que perdiste el plan del trabajo ([Departamento de Trabajo, preguntas sobre COBRA](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers), en inglés).
-2. **Período Especial de Inscripción del Mercado.** Puedes calificar si perdiste tu seguro del trabajo en los últimos 60 días o si lo vas a perder en los próximos 60 días ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)). Si solicitas antes de que termine tu plan del trabajo, evitas quedarte sin cobertura.
+1. **Elegir el COBRA: 60 días.** El plazo empieza cuando termina tu cobertura o cuando recibes el aviso de elección del COBRA, lo que pase después. Cuando lo eliges, tienes 45 días para hacer el primer pago, y el COBRA es retroactivo al día en que perdiste el plan del trabajo.
+2. **Período Especial de Inscripción del Mercado.** Puedes calificar si perdiste tu seguro del trabajo en los últimos 60 días o si lo vas a perder en los próximos 60 días. Si solicitas antes de que termine tu plan del trabajo, evitas quedarte sin cobertura.
 
 Usa los dos plazos. Puedes comparar precios del Mercado y de planes privados primero, y el COBRA sigue disponible mientras tu plazo de elección esté abierto.
 
 ## El COBRA: el mismo plan, a precio completo
 
-Con el COBRA, tú y tu familia se quedan con el mismo plan, con los mismos médicos, copagos y deducibles. Después de perder el trabajo o de una reducción de horas, la cobertura dura normalmente hasta **18 meses**, y algunos eventos la pueden extender hasta 36 meses ([Departamento de Trabajo](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers), en inglés).
+Con el COBRA, tú y tu familia se quedan con el mismo plan, con los mismos médicos, copagos y deducibles. Después de perder el trabajo o de una reducción de horas, la cobertura dura normalmente hasta **18 meses**, y algunos eventos la pueden extender hasta 36 meses.
 
 El problema es el precio. Normalmente pagas **la prima completa**, tu parte más la que pagaba tu empleador, **más un 2%**. El administrador de tu plan te puede decir el monto exacto. Para ver cómo se ve eso en dólares, lee [Alternativas al COBRA en Miami](/es/blog/alternativas-cobra-miami-ahorra-dinero/).
 
@@ -48,11 +48,11 @@ El problema es el precio. Normalmente pagas **la prima completa**, tu parte más
 
 ## El Mercado: subsidios según tu ingreso de este año
 
-Un plan del Mercado puede costar menos que el COBRA, sobre todo si calificas para ahorros según tu ingreso ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)). El subsidio usa tu **ingreso esperado para el año de la cobertura**, así que perder el trabajo puede bajar tu cálculo.
+Un plan del Mercado puede costar menos que el COBRA, sobre todo si calificas para ahorros según tu ingreso. El subsidio usa tu **ingreso esperado para el año de la cobertura**, así que perder el trabajo puede bajar tu cálculo.
 
-Para la cobertura de 2027, el crédito fiscal para la prima está disponible, en general, con ingresos del hogar entre el **100% y el 400% del nivel federal de pobreza** ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)). Según las [guías de pobreza 2026 de HHS](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines) (en inglés), el 400% es **$63,840** para una persona y **$132,000** para una familia de cuatro. Por encima de eso, no hay crédito fiscal.
+Para la cobertura de 2027, el crédito fiscal para la prima está disponible, en general, con ingresos del hogar entre el **100% y el 400% del nivel federal de pobreza**. Según las guías de pobreza 2026 de HHS (en inglés), el 400% es **$63,840** para una persona y **$132,000** para una familia de cuatro. Por encima de eso, no hay crédito fiscal.
 
-Los planes del Mercado tienen que cubrir condiciones preexistentes ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage/pre-existing-conditions/)). Si tú o alguien de tu familia tiene un tratamiento continuo, normalmente esta es la opción que debes comparar con el COBRA. En nuestra página de [planes ACA en Miami](/es/planes-aca-miami/) te explicamos cómo funcionan los subsidios y los niveles de metal.
+Los planes del Mercado tienen que cubrir condiciones preexistentes. Si tú o alguien de tu familia tiene un tratamiento continuo, normalmente esta es la opción que debes comparar con el COBRA. En nuestra página de [planes ACA en Miami](/es/planes-aca-miami/) te explicamos cómo funcionan los subsidios y los niveles de metal.
 
 ## Planes privados: vale la pena verlos si estás sano
 
@@ -68,9 +68,9 @@ Más información en nuestra página de [seguro médico privado en Miami](/es/se
 
 ## Cambiarte después: qué se permite
 
-- **Durante la Inscripción Abierta** (del 1 de noviembre al 15 de enero), puedes pasar del COBRA a un plan del Mercado por cualquier motivo. Para 2027, inscríbete antes del 15 de diciembre para tener cobertura el 1 de enero ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)).
+- **Durante la Inscripción Abierta** (del 1 de noviembre al 15 de enero), puedes pasar del COBRA a un plan del Mercado por cualquier motivo. Para 2027, inscríbete antes del 15 de diciembre para tener cobertura el 1 de enero.
 - **Cuando se acaba el COBRA**, tienes 60 días para inscribirte en un plan del Mercado.
-- **Si cancelas el COBRA por tu cuenta** fuera de la Inscripción Abierta, en general tienes que esperar a la próxima Inscripción Abierta, a menos que tengas otro evento de vida ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)).
+- **Si cancelas el COBRA por tu cuenta** fuera de la Inscripción Abierta, en general tienes que esperar a la próxima Inscripción Abierta, a menos que tengas otro evento de vida.
 - **Los planes privados** pueden aceptar solicitudes cualquier mes, pero la aprobación depende de tus respuestas de salud. Confirma la fecha de inicio del plan nuevo antes de cancelar el COBRA.
 
 ## ¿Se acaba tu COBRA o sube de precio el 1 de enero?
@@ -100,7 +100,7 @@ Ninguna de las tres opciones es la correcta para todos. El COBRA conserva lo que
 
 ## ¿Tienes 65 años o más? Lee esto primero
 
-Para Medicare, el COBRA no cuenta como seguro del trabajo. Tu Período Especial de Inscripción para la Parte B termina **8 meses después de que termine tu empleo o tu seguro del trabajo**, lo que pase primero, y tener COBRA no cambia esa fecha ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start), en inglés). Si te pasas, podrías pagar una multa por inscripción tardía de la Parte B mientras tengas la Parte B. Si ya tienes edad para Medicare y acabas de dejar un trabajo, [habla con un agente de Medicare](/es/agente-de-medicare-miami/) ahora.
+Para Medicare, el COBRA no cuenta como seguro del trabajo. Tu Período Especial de Inscripción para la Parte B termina **8 meses después de que termine tu empleo o tu seguro del trabajo**, lo que pase primero, y tener COBRA no cambia esa fecha. Si te pasas, podrías pagar una multa por inscripción tardía de la Parte B mientras tengas la Parte B. Si ya tienes edad para Medicare y acabas de dejar un trabajo, [habla con un agente de Medicare](/es/agente-de-medicare-miami/) ahora.
 
 ## ¿Qué opción te conviene?
 
@@ -116,7 +116,7 @@ Para Medicare, el COBRA no cuenta como seguro del trabajo. Tu Período Especial 
 
 ### ¿Cuánto tiempo tengo para decidir sobre el COBRA?
 
-Tienes 60 días, desde que termina tu cobertura o desde que recibes el aviso de elección del COBRA, lo que pase después. Si lo eliges, la cobertura es retroactiva al día en que terminó tu plan del trabajo, y tienes 45 días para hacer el primer pago ([Departamento de Trabajo](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers), en inglés).
+Tienes 60 días, desde que termina tu cobertura o desde que recibes el aviso de elección del COBRA, lo que pase después. Si lo eliges, la cobertura es retroactiva al día en que terminó tu plan del trabajo, y tienes 45 días para hacer el primer pago.
 
 ### ¿El Mercado es más barato que el COBRA?
 
@@ -128,11 +128,11 @@ Los planes privados que ofrecemos no las cubren. Son planes a corto plazo que ha
 
 ### ¿Puedo dejar el COBRA después y pasarme a un plan del Mercado?
 
-Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera de la Inscripción Abierta, cancelar el COBRA por tu cuenta no te da un Período Especial de Inscripción. Que se acabe el COBRA sí ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)).
+Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera de la Inscripción Abierta, cancelar el COBRA por tu cuenta no te da un Período Especial de Inscripción. Que se acabe el COBRA sí.
 
 ### ¿El COBRA me protege de la multa de la Parte B de Medicare?
 
-No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA ([Medicare.gov](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start), en inglés).
+No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA.
 
 ### Mi COBRA termina el 31 de diciembre. ¿Qué opciones tengo?
 
@@ -146,13 +146,15 @@ Sí. Durante la Inscripción Abierta (del 1 de noviembre al 15 de enero) puedes 
 
 Si te inscribes del 16 de diciembre al 15 de enero, la cobertura empieza el 1 de febrero. Después del 15 de enero necesitas un Período Especial de Inscripción, por ejemplo por perder cobertura. Si todavía puedes elegir el COBRA, pregúntanos antes de dejarlo vencer para revisar tus opciones.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [Departamento de Trabajo de EE. UU.: preguntas sobre COBRA](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers) (en inglés)
 - [CuidadoDeSalud.gov: la cobertura COBRA si estás desempleado](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)
 - [CuidadoDeSalud.gov: Períodos Especiales de Inscripción](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)
 - [CuidadoDeSalud.gov: fechas de la Inscripción Abierta](https://www.cuidadodesalud.gov/es/quick-guide/dates-and-deadlines/)
 - [CuidadoDeSalud.gov: condiciones preexistentes](https://www.cuidadodesalud.gov/es/coverage/pre-existing-conditions/)
+- [CuidadoDeSalud.gov: Nivel federal de pobreza (FPL)](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)
+- [HHS ASPE: guías federales de pobreza 2026 (en inglés)](https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines)
 - [Medicare.gov: cuándo empieza la cobertura de Medicare](https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start) (en inglés)
 
 Prefer English? Read [COBRA vs. the Marketplace](/blog/cobra-vs-marketplace-losing-job-coverage/).
@@ -170,8 +172,8 @@ Prefer English? Read [COBRA vs. the Marketplace](/blog/cobra-vs-marketplace-losi
     {"@type": "Question", "name": "¿Cuánto tiempo tengo para decidir sobre el COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "Tienes 60 días, desde que termina tu cobertura o desde que recibes el aviso de elección del COBRA, lo que pase después. Si lo eliges, la cobertura es retroactiva al día en que terminó tu plan del trabajo, y tienes 45 días para hacer el primer pago (Departamento de Trabajo de EE. UU.)."}},
     {"@type": "Question", "name": "¿El Mercado es más barato que el COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "Puede serlo, sobre todo si el ingreso de tu hogar te da derecho a un subsidio. Para 2027, el subsidio está disponible en general entre el 100% y el 400% del nivel federal de pobreza. Por encima de eso, compara los planes del Mercado a precio completo, el COBRA y una cotización de plan privado."}},
     {"@type": "Question", "name": "¿Los planes privados cubren condiciones preexistentes?", "acceptedAnswer": {"@type": "Answer", "text": "Los planes privados que ofrecemos no las cubren. Son planes a corto plazo que hacen preguntas de salud. Si tienes una condición de salud, un plan del Mercado tiene que cubrirla, y el COBRA mantiene el plan que ya tienes."}},
-    {"@type": "Question", "name": "¿Puedo dejar el COBRA después y pasarme a un plan del Mercado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera de la Inscripción Abierta, cancelar el COBRA por tu cuenta no te da un Período Especial de Inscripción. Que se acabe el COBRA sí (CuidadoDeSalud.gov)."}},
-    {"@type": "Question", "name": "¿El COBRA me protege de la multa de la Parte B de Medicare?", "acceptedAnswer": {"@type": "Answer", "text": "No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA (Medicare.gov)."}},
+    {"@type": "Question", "name": "¿Puedo dejar el COBRA después y pasarme a un plan del Mercado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera de la Inscripción Abierta, cancelar el COBRA por tu cuenta no te da un Período Especial de Inscripción. Que se acabe el COBRA sí."}},
+    {"@type": "Question", "name": "¿El COBRA me protege de la multa de la Parte B de Medicare?", "acceptedAnswer": {"@type": "Answer", "text": "No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA."}},
     {"@type": "Question", "name": "Mi COBRA termina el 31 de diciembre. ¿Qué opciones tengo?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes inscribirte en un plan del Mercado durante la Inscripción Abierta, que va hasta el 15 de enero. Inscríbete antes del 15 de diciembre si quieres cobertura desde el 1 de enero. También puedes calificar para un Período Especial de Inscripción si pierdes la cobertura en los próximos 60 días o la perdiste en los últimos 60 días. Si calificas para Medicaid o CHIP, puedes inscribirte en cualquier momento. Un plan privado es otra opción para cotizar. Pídenos que revisemos las fechas de tu caso para que no te quedes sin cobertura."}},
     {"@type": "Question", "name": "Mi COBRA sube de precio el 1 de enero. ¿Puedo cambiarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Durante la Inscripción Abierta (del 1 de noviembre al 15 de enero) puedes inscribirte en un plan del Mercado sin importar por qué terminas el COBRA. Para tener cobertura desde el 1 de enero, inscríbete antes del 15 de diciembre. Confirma la fecha de inicio de tu plan nuevo antes de terminar el COBRA."}},
     {"@type": "Question", "name": "¿Qué pasa si me paso del 15 de diciembre?", "acceptedAnswer": {"@type": "Answer", "text": "Si te inscribes del 16 de diciembre al 15 de enero, la cobertura empieza el 1 de febrero. Después del 15 de enero necesitas un Período Especial de Inscripción, por ejemplo por perder cobertura. Si todavía puedes elegir el COBRA, pregúntanos antes de dejarlo vencer para revisar tus opciones."}}
