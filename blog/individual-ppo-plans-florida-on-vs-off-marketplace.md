@@ -20,31 +20,31 @@ permalink: /blog/individual-ppo-plans-florida-on-vs-off-marketplace/
 <p class="source-note">Updated December 8, 2026, for 2027 coverage. Facts come from HealthCare.gov, linked below. Plan types and prices vary by ZIP code, so ask for a quote.</p>
 
 <div class="quick-answer"><span class="qa-label">Quick answer</span>
-<ul><li><strong>What a PPO is:</strong> you pay less when you use providers in the plan's network, and you can go outside the network without a referral for an additional cost (<a href="https://www.healthcare.gov/choose-a-plan/plan-types/">HealthCare.gov</a>).</li>
-<li><strong>Subsidies:</strong> income-based savings are only available on a Marketplace plan. If you buy a plan outside the Marketplace, you can't get premium tax credits or other income-based savings (<a href="https://www.healthcare.gov/private-plan-exceptions-outside-open-enrollment/">HealthCare.gov</a>).</li>
+<ul><li><strong>What a PPO is:</strong> you pay less when you use providers in the plan's network, and you can go outside the network without a referral for an additional cost.</li>
+<li><strong>Subsidies:</strong> income-based savings are only available on a Marketplace plan. If you buy a plan outside the Marketplace, you can't get premium tax credits or other income-based savings.</li>
 <li><strong>Pre-existing conditions:</strong> Marketplace plans must cover them. The private plans we offer outside the Marketplace don't.</li>
 <li><strong>Enrolling:</strong> Marketplace Open Enrollment runs through January 15, and you enroll by December 15 for a January 1 start. Some private plans accept applications any month.</li>
 <li><strong>Price:</strong> it depends on your age, ZIP code and health. Ask for a quote.</li></ul></div>
 
 ## What "PPO" means
 
-PPO stands for Preferred Provider Organization. With a PPO you pay less when you use doctors and hospitals in the plan's network, and you can see providers outside the network without a referral, for an additional cost. Other plan types work differently: an HMO usually limits coverage to its network, and an EPO covers only in-network care, except in an emergency ([HealthCare.gov](https://www.healthcare.gov/choose-a-plan/plan-types/)).
+PPO stands for Preferred Provider Organization. With a PPO you pay less when you use doctors and hospitals in the plan's network, and you can see providers outside the network without a referral, for an additional cost. Other plan types work differently: an HMO usually limits coverage to its network, and an EPO covers only in-network care, except in an emergency.
 
 The plan types you'll find depend on your ZIP code and change every year, so the best first step is to check what is offered where you live.
 
 ## On the Marketplace
 
-Marketplace plans are sold through HealthCare.gov. They are the only plans where you can get savings based on your income. Savings use your **expected income for the year you want coverage**, and household income between 100% and 400% of the federal poverty level qualifies for the premium tax credit ([HealthCare.gov](https://www.healthcare.gov/glossary/federal-poverty-level-fpl/)).
+Marketplace plans are sold through HealthCare.gov. They are the only plans where you can get savings based on your income. Savings use your **expected income for the year you want coverage**, and household income between 100% and 400% of the federal poverty level qualifies for the premium tax credit.
 
-All Marketplace plans must cover pre-existing conditions ([HealthCare.gov](https://www.healthcare.gov/coverage/pre-existing-conditions/)). To enroll, you use Open Enrollment (November 1 to January 15) or you qualify for a Special Enrollment Period, such as losing job-based coverage, including COBRA ([HealthCare.gov](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/)).
+All Marketplace plans must cover pre-existing conditions. To enroll, you use Open Enrollment (November 1 to January 15) or you qualify for a Special Enrollment Period, such as losing job-based coverage, including COBRA.
 
 ## Off the Marketplace
 
-You can also buy health insurance directly from an insurance company or through an agent or broker, and these plans don't have to go through HealthCare.gov. You don't pay more by using an agent or broker, because they are generally paid by the insurance company whose plans they sell ([HealthCare.gov](https://www.healthcare.gov/apply-and-enroll/income-too-high-for-tax-credit/)).
+You can also buy health insurance directly from an insurance company or through an agent or broker, and these plans don't have to go through HealthCare.gov. You don't pay more by using an agent or broker, because they are generally paid by the insurance company whose plans they sell.
 
 Two things are true about plans bought outside the Marketplace:
 
-- **No income-based savings.** You can't get premium tax credits or other savings based on your income, during Open Enrollment or any other time ([HealthCare.gov](https://www.healthcare.gov/private-plan-exceptions-outside-open-enrollment/)).
+- **No income-based savings.** You can't get premium tax credits or other savings based on your income, during Open Enrollment or any other time.
 - **The rules depend on the plan.** The private plans we offer are short-term plans that use national PPO or EPO-style networks (UnitedHealthcare, Aetna or Cigna). They aren't ACA plans, they ask health questions, and they don't cover pre-existing conditions. Some can accept applications in any month, but approval depends on your answers.
 
 ## On vs. off the Marketplace, side by side
@@ -68,7 +68,7 @@ What an independent broker can do is compare the plans we are appointed with, ch
 
 ## If your COBRA ended
 
-If your COBRA coverage ended or is about to end, you may have **60 days** to enroll in a Marketplace plan with a Special Enrollment Period. This applies when COBRA runs out or is no longer available, not when you cancel it on your own ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)). For January 1 coverage in the Marketplace, enroll by December 15. See our guide [COBRA vs. the Marketplace: What to Do When You Lose Job Coverage](/blog/cobra-vs-marketplace-losing-job-coverage/).
+If your COBRA coverage ended or is about to end, you may have **60 days** to enroll in a Marketplace plan with a Special Enrollment Period. This applies when COBRA runs out or is no longer available, not when you cancel it on your own. For January 1 coverage in the Marketplace, enroll by December 15. See our guide [COBRA vs. the Marketplace: What to Do When You Lose Job Coverage](/blog/cobra-vs-marketplace-losing-job-coverage/).
 
 <div class="inline-cta private-route-cta"><div class="inline-cta-text"><strong>Want an individual PPO quote?</strong><span>Tell us your ZIP code, doctors and budget. We'll show you the options we can offer, on and off the Marketplace, at no cost to you.</span></div><a href="/private-health-insurance-miami/#priv-quote-form" class="inline-cta-btn" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'individual_ppo_guide',target:'private_page_form'})">Ask for a quote&nbsp;→</a></div>
 
@@ -76,19 +76,19 @@ If your COBRA coverage ended or is about to end, you may have **60 days** to enr
 
 ### What is an individual PPO plan?
 
-It's a health plan you buy for yourself or your family, not through an employer, that uses a Preferred Provider Organization network. You pay less with in-network providers and can go out of network without a referral, for an additional cost ([HealthCare.gov](https://www.healthcare.gov/choose-a-plan/plan-types/)).
+It's a health plan you buy for yourself or your family, not through an employer, that uses a Preferred Provider Organization network. You pay less with in-network providers and can go out of network without a referral, for an additional cost.
 
 ### Are PPO plans only sold outside the Marketplace?
 
-No. PPO is one of the plan types you can find on the Marketplace, depending on your ZIP code ([HealthCare.gov](https://www.healthcare.gov/choose-a-plan/plan-types/)). The plan types offered change every year, so we check your ZIP.
+No. PPO is one of the plan types you can find on the Marketplace, depending on your ZIP code. The plan types offered change every year, so we check your ZIP.
 
 ### Can I get a subsidy if I buy off the Marketplace?
 
-No. Income-based savings are only available on a Marketplace plan. If you buy a plan outside the Marketplace, at any time, you can't get premium tax credits or other income-based savings ([HealthCare.gov](https://www.healthcare.gov/private-plan-exceptions-outside-open-enrollment/)).
+No. Income-based savings are only available on a Marketplace plan. If you buy a plan outside the Marketplace, at any time, you can't get premium tax credits or other income-based savings.
 
 ### Do off-Marketplace plans cover pre-existing conditions?
 
-The private plans we offer don't. They ask health questions and aren't ACA plans. A Marketplace plan must cover pre-existing conditions ([HealthCare.gov](https://www.healthcare.gov/coverage/pre-existing-conditions/)). If you have ongoing care, we'll explain the rules before you apply.
+The private plans we offer don't. They ask health questions and aren't ACA plans. A Marketplace plan must cover pre-existing conditions. If you have ongoing care, we'll explain the rules before you apply.
 
 ### How much does an individual PPO plan cost?
 
@@ -98,7 +98,7 @@ It depends on your age, ZIP code, health and the plan. We don't post prices here
 
 No. You don't pay us a fee to compare or enroll. Licensed agents and brokers are typically paid a commission by the insurance company. We quote the carriers we are appointed with, and we don't offer every plan available in your area.
 
-## Confirm with the official sources
+## Sources
 
 - [HealthCare.gov: plan and network types](https://www.healthcare.gov/choose-a-plan/plan-types/)
 - [HealthCare.gov: private plans outside the Marketplace](https://www.healthcare.gov/private-plan-exceptions-outside-open-enrollment/)
@@ -127,7 +127,7 @@ Related: [Private health insurance in Miami](/private-health-insurance-miami/) a
       "name": "What is an individual PPO plan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It's a health plan you buy for yourself or your family, not through an employer, that uses a Preferred Provider Organization network. You pay less with in-network providers and can go out of network without a referral, for an additional cost (HealthCare.gov)."
+        "text": "It's a health plan you buy for yourself or your family, not through an employer, that uses a Preferred Provider Organization network. You pay less with in-network providers and can go out of network without a referral, for an additional cost."
       }
     },
     {
@@ -135,7 +135,7 @@ Related: [Private health insurance in Miami](/private-health-insurance-miami/) a
       "name": "Are PPO plans only sold outside the Marketplace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. PPO is one of the plan types you can find on the Marketplace, depending on your ZIP code (HealthCare.gov). The plan types offered change every year, so we check your ZIP."
+        "text": "No. PPO is one of the plan types you can find on the Marketplace, depending on your ZIP code. The plan types offered change every year, so we check your ZIP."
       }
     },
     {
@@ -143,7 +143,7 @@ Related: [Private health insurance in Miami](/private-health-insurance-miami/) a
       "name": "Can I get a subsidy if I buy off the Marketplace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Income-based savings are only available on a Marketplace plan. If you buy a plan outside the Marketplace, at any time, you can't get premium tax credits or other income-based savings (HealthCare.gov)."
+        "text": "No. Income-based savings are only available on a Marketplace plan. If you buy a plan outside the Marketplace, at any time, you can't get premium tax credits or other income-based savings."
       }
     },
     {
@@ -151,7 +151,7 @@ Related: [Private health insurance in Miami](/private-health-insurance-miami/) a
       "name": "Do off-Marketplace plans cover pre-existing conditions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The private plans we offer don't. They ask health questions and aren't ACA plans. A Marketplace plan must cover pre-existing conditions (HealthCare.gov). If you have ongoing care, we'll explain the rules before you apply."
+        "text": "The private plans we offer don't. They ask health questions and aren't ACA plans. A Marketplace plan must cover pre-existing conditions. If you have ongoing care, we'll explain the rules before you apply."
       }
     },
     {

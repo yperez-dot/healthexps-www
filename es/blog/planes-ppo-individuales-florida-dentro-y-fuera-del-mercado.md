@@ -20,31 +20,31 @@ permalink: /es/blog/planes-ppo-individuales-florida-dentro-y-fuera-del-mercado/
 <p class="source-note">Actualizado el 8 de diciembre de 2026 para la cobertura de 2027. Los datos vienen de CuidadoDeSalud.gov, con enlaces abajo. Los tipos de plan y los precios varían según el código postal, así que pide tu cotización.</p>
 
 <div class="quick-answer"><span class="qa-label">Respuesta rápida</span>
-<ul><li><strong>Qué es un PPO:</strong> pagas menos cuando usas proveedores de la red del plan, y puedes ir fuera de la red sin referido por un costo adicional (<a href="https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/">CuidadoDeSalud.gov</a>).</li>
-<li><strong>Subsidios:</strong> los ahorros según tu ingreso solo existen en un plan del Mercado. Si compras un plan fuera del Mercado, no puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso (<a href="https://www.cuidadodesalud.gov/es/private-plan-exceptions-outside-open-enrollment/">CuidadoDeSalud.gov</a>).</li>
+<ul><li><strong>Qué es un PPO:</strong> pagas menos cuando usas proveedores de la red del plan, y puedes ir fuera de la red sin referido por un costo adicional.</li>
+<li><strong>Subsidios:</strong> los ahorros según tu ingreso solo existen en un plan del Mercado. Si compras un plan fuera del Mercado, no puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso.</li>
 <li><strong>Condiciones preexistentes:</strong> los planes del Mercado tienen que cubrirlas. Los planes privados que ofrecemos fuera del Mercado no las cubren.</li>
 <li><strong>Inscripción:</strong> la Inscripción Abierta del Mercado va hasta el 15 de enero, y te inscribes antes del 15 de diciembre para tener cobertura desde el 1 de enero. Algunos planes privados aceptan solicitudes cualquier mes.</li>
 <li><strong>Precio:</strong> depende de tu edad, tu código postal y tu salud. Pide tu cotización.</li></ul></div>
 
 ## Qué significa "PPO"
 
-PPO significa Organización de Proveedores Preferidos (Preferred Provider Organization). Con un PPO pagas menos cuando usas médicos y hospitales de la red del plan, y puedes ver a proveedores fuera de la red sin referido, por un costo adicional. Otros tipos de plan funcionan distinto: un HMO normalmente limita la cobertura a su red, y un EPO solo cubre la atención dentro de la red, salvo una emergencia ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/)).
+PPO significa Organización de Proveedores Preferidos (Preferred Provider Organization). Con un PPO pagas menos cuando usas médicos y hospitales de la red del plan, y puedes ver a proveedores fuera de la red sin referido, por un costo adicional. Otros tipos de plan funcionan distinto: un HMO normalmente limita la cobertura a su red, y un EPO solo cubre la atención dentro de la red, salvo una emergencia.
 
 Los tipos de plan que encuentres dependen de tu código postal y cambian cada año, así que lo mejor es empezar revisando qué se ofrece donde vives.
 
 ## Dentro del Mercado
 
-Los planes del Mercado se venden a través de CuidadoDeSalud.gov. Son los únicos planes donde puedes recibir ahorros según tu ingreso. Los ahorros usan tu **ingreso esperado para el año de la cobertura**, y un ingreso del hogar entre el 100% y el 400% del nivel federal de pobreza califica para el crédito fiscal para la prima ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/glossary/federal-poverty-level-fpl/)).
+Los planes del Mercado se venden a través de CuidadoDeSalud.gov. Son los únicos planes donde puedes recibir ahorros según tu ingreso. Los ahorros usan tu **ingreso esperado para el año de la cobertura**, y un ingreso del hogar entre el 100% y el 400% del nivel federal de pobreza califica para el crédito fiscal para la prima.
 
-Todos los planes del Mercado tienen que cubrir condiciones preexistentes ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage/pre-existing-conditions/)). Para inscribirte usas la Inscripción Abierta (del 1 de noviembre al 15 de enero) o calificas para un Período Especial de Inscripción, por ejemplo por perder el seguro del trabajo, incluido el COBRA ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage-outside-open-enrollment/special-enrollment-period/)).
+Todos los planes del Mercado tienen que cubrir condiciones preexistentes. Para inscribirte usas la Inscripción Abierta (del 1 de noviembre al 15 de enero) o calificas para un Período Especial de Inscripción, por ejemplo por perder el seguro del trabajo, incluido el COBRA.
 
 ## Fuera del Mercado
 
-También puedes comprar seguro médico directamente de una aseguradora o por medio de un agente o corredor, y estos planes no tienen que pasar por CuidadoDeSalud.gov. No pagas más por usar un agente o corredor, porque en general les paga la aseguradora cuyos planes venden ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/apply-and-enroll/income-too-high-for-tax-credit/)).
+También puedes comprar seguro médico directamente de una aseguradora o por medio de un agente o corredor, y estos planes no tienen que pasar por CuidadoDeSalud.gov. No pagas más por usar un agente o corredor, porque en general les paga la aseguradora cuyos planes venden.
 
 Dos cosas son ciertas sobre los planes comprados fuera del Mercado:
 
-- **No hay ahorros según tu ingreso.** No puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso, ni durante la Inscripción Abierta ni en ningún otro momento ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/private-plan-exceptions-outside-open-enrollment/)).
+- **No hay ahorros según tu ingreso.** No puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso, ni durante la Inscripción Abierta ni en ningún otro momento.
 - **Las reglas dependen del plan.** Los planes privados que ofrecemos son planes a corto plazo que usan redes nacionales PPO o tipo EPO (UnitedHealthcare, Aetna o Cigna). No son planes del ACA, hacen preguntas de salud y no cubren condiciones preexistentes. Algunos pueden aceptar solicitudes cualquier mes, pero la aprobación depende de tus respuestas.
 
 ## Dentro y fuera del Mercado, lado a lado
@@ -68,7 +68,7 @@ Lo que sí puede hacer un corredor independiente es comparar los planes con los 
 
 ## Si ya se acabó tu COBRA
 
-Si tu COBRA terminó o está por terminar, es posible que tengas **60 días** para inscribirte en un plan del Mercado con un Período Especial de Inscripción. Esto aplica cuando el COBRA se termina o ya no está disponible, no cuando lo cancelas por tu cuenta ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/unemployed/cobra-coverage/)). Para cobertura del Mercado desde el 1 de enero, inscríbete antes del 15 de diciembre. Lee nuestra guía [COBRA vs. el Mercado de Salud: qué hacer si pierde su cobertura del trabajo](/es/blog/cobra-vs-mercado-de-salud/).
+Si tu COBRA terminó o está por terminar, es posible que tengas **60 días** para inscribirte en un plan del Mercado con un Período Especial de Inscripción. Esto aplica cuando el COBRA se termina o ya no está disponible, no cuando lo cancelas por tu cuenta. Para cobertura del Mercado desde el 1 de enero, inscríbete antes del 15 de diciembre. Lee nuestra guía [COBRA vs. el Mercado de Salud: qué hacer si pierde su cobertura del trabajo](/es/blog/cobra-vs-mercado-de-salud/).
 
 <div class="inline-cta private-route-cta"><div class="inline-cta-text"><strong>¿Quieres una cotización de PPO individual?</strong><span>Dinos tu código postal, tus médicos y tu presupuesto. Te mostramos las opciones que podemos ofrecer, dentro y fuera del Mercado, sin costo para ti.</span></div><a href="/es/seguro-medico-privado-miami/#lead-form" class="inline-cta-btn" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'individual_ppo_guide',target:'private_page_form'})">Pide tu cotización&nbsp;→</a></div>
 
@@ -76,19 +76,19 @@ Si tu COBRA terminó o está por terminar, es posible que tengas **60 días** pa
 
 ### ¿Qué es un plan PPO individual?
 
-Es un plan de salud que compras para ti o tu familia, no por medio de un empleador, y que usa una red de Organización de Proveedores Preferidos. Pagas menos con proveedores de la red y puedes salir de la red sin referido, por un costo adicional ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/)).
+Es un plan de salud que compras para ti o tu familia, no por medio de un empleador, y que usa una red de Organización de Proveedores Preferidos. Pagas menos con proveedores de la red y puedes salir de la red sin referido, por un costo adicional.
 
 ### ¿Los planes PPO solo se venden fuera del Mercado?
 
-No. El PPO es uno de los tipos de plan que puedes encontrar en el Mercado, según tu código postal ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/)). Los tipos de plan que se ofrecen cambian cada año, así que revisamos tu código postal.
+No. El PPO es uno de los tipos de plan que puedes encontrar en el Mercado, según tu código postal. Los tipos de plan que se ofrecen cambian cada año, así que revisamos tu código postal.
 
 ### ¿Puedo recibir un subsidio si compro fuera del Mercado?
 
-No. Los ahorros según tu ingreso solo están disponibles en un plan del Mercado. Si compras un plan fuera del Mercado, en cualquier momento, no puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/private-plan-exceptions-outside-open-enrollment/)).
+No. Los ahorros según tu ingreso solo están disponibles en un plan del Mercado. Si compras un plan fuera del Mercado, en cualquier momento, no puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso.
 
 ### ¿Los planes fuera del Mercado cubren condiciones preexistentes?
 
-Los planes privados que ofrecemos no las cubren. Hacen preguntas de salud y no son planes del ACA. Un plan del Mercado tiene que cubrir las condiciones preexistentes ([CuidadoDeSalud.gov](https://www.cuidadodesalud.gov/es/coverage/pre-existing-conditions/)). Si tienes un tratamiento continuo, te explicamos las reglas antes de que solicites.
+Los planes privados que ofrecemos no las cubren. Hacen preguntas de salud y no son planes del ACA. Un plan del Mercado tiene que cubrir las condiciones preexistentes. Si tienes un tratamiento continuo, te explicamos las reglas antes de que solicites.
 
 ### ¿Cuánto cuesta un plan PPO individual?
 
@@ -98,7 +98,7 @@ Depende de tu edad, tu código postal, tu salud y el plan. No publicamos precios
 
 No. No nos pagas ninguna tarifa por comparar o inscribirte. A los agentes y corredores con licencia normalmente les paga una comisión la aseguradora. Cotizamos las aseguradoras con las que estamos autorizados, y no ofrecemos todos los planes disponibles en tu área.
 
-## Confirma con las fuentes oficiales
+## Fuentes
 
 - [CuidadoDeSalud.gov: tipos de plan y de red](https://www.cuidadodesalud.gov/es/choose-a-plan/plan-types/)
 - [CuidadoDeSalud.gov: planes privados fuera del Mercado](https://www.cuidadodesalud.gov/es/private-plan-exceptions-outside-open-enrollment/)
@@ -127,7 +127,7 @@ Prefer English? Read [Individual PPO Plans in Florida: On vs. Off Marketplace](/
       "name": "¿Qué es un plan PPO individual?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Es un plan de salud que compras para ti o tu familia, no por medio de un empleador, y que usa una red de Organización de Proveedores Preferidos. Pagas menos con proveedores de la red y puedes salir de la red sin referido, por un costo adicional (CuidadoDeSalud.gov)."
+        "text": "Es un plan de salud que compras para ti o tu familia, no por medio de un empleador, y que usa una red de Organización de Proveedores Preferidos. Pagas menos con proveedores de la red y puedes salir de la red sin referido, por un costo adicional."
       }
     },
     {
@@ -135,7 +135,7 @@ Prefer English? Read [Individual PPO Plans in Florida: On vs. Off Marketplace](/
       "name": "¿Los planes PPO solo se venden fuera del Mercado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. El PPO es uno de los tipos de plan que puedes encontrar en el Mercado, según tu código postal (CuidadoDeSalud.gov). Los tipos de plan que se ofrecen cambian cada año, así que revisamos tu código postal."
+        "text": "No. El PPO es uno de los tipos de plan que puedes encontrar en el Mercado, según tu código postal. Los tipos de plan que se ofrecen cambian cada año, así que revisamos tu código postal."
       }
     },
     {
@@ -143,7 +143,7 @@ Prefer English? Read [Individual PPO Plans in Florida: On vs. Off Marketplace](/
       "name": "¿Puedo recibir un subsidio si compro fuera del Mercado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Los ahorros según tu ingreso solo están disponibles en un plan del Mercado. Si compras un plan fuera del Mercado, en cualquier momento, no puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso (CuidadoDeSalud.gov)."
+        "text": "No. Los ahorros según tu ingreso solo están disponibles en un plan del Mercado. Si compras un plan fuera del Mercado, en cualquier momento, no puedes recibir créditos fiscales para la prima ni otros ahorros según tu ingreso."
       }
     },
     {
@@ -151,7 +151,7 @@ Prefer English? Read [Individual PPO Plans in Florida: On vs. Off Marketplace](/
       "name": "¿Los planes fuera del Mercado cubren condiciones preexistentes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Los planes privados que ofrecemos no las cubren. Hacen preguntas de salud y no son planes del ACA. Un plan del Mercado tiene que cubrir las condiciones preexistentes (CuidadoDeSalud.gov). Si tienes un tratamiento continuo, te explicamos las reglas antes de que solicites."
+        "text": "Los planes privados que ofrecemos no las cubren. Hacen preguntas de salud y no son planes del ACA. Un plan del Mercado tiene que cubrir las condiciones preexistentes. Si tienes un tratamiento continuo, te explicamos las reglas antes de que solicites."
       }
     },
     {

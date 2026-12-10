@@ -88,14 +88,12 @@ Learn more on our [private health insurance in Miami](/private-health-insurance-
 | February 1 | Coverage starts if you enrolled December 16 through January 15 and paid your first premium. |
 | 60 days | Time you have to elect COBRA, counted from when your coverage ends or you get your COBRA notice, whichever is later. |
 
-Sources: [HealthCare.gov dates and deadlines](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) and [U.S. Department of Labor COBRA FAQs](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers).
-
 ### A simple order to follow
 
 1. **Find your COBRA end date and your election notice.** Ask your plan sponsor for the exact price.
 2. **Decide by December 15** if you want a Marketplace plan that starts January 1.
 3. **Get the quotes side by side:** your COBRA price, a Marketplace plan and a private plan.
-4. **Check the new plan's start date before you end COBRA.** HealthCare.gov says to always check your coverage start date before you end COBRA, because ending it early on your own can mean waiting for the next Open Enrollment.
+4. **Check the new plan's start date before you end COBRA.** If you end COBRA early on your own, you may have to wait for the next Open Enrollment.
 5. **Keep your paperwork.** You may need to send proof of when your coverage ended.
 
 None of the three options is the right answer for everyone. COBRA keeps what you know. The Marketplace can bring savings and covers pre-existing conditions. A private plan can fit some healthy people who don't qualify for savings.
@@ -142,11 +140,11 @@ You can enroll in a Marketplace plan during Open Enrollment, which runs through 
 
 ### My COBRA price goes up on January 1. Can I switch?
 
-Yes. During Open Enrollment (November 1 to January 15) you can enroll in a Marketplace plan regardless of why you're ending COBRA. For a January 1 start, enroll by December 15. Check your new plan's start date before you end COBRA ([HealthCare.gov](https://www.healthcare.gov/unemployed/cobra-coverage/)).
+Yes. During Open Enrollment (November 1 to January 15) you can enroll in a Marketplace plan regardless of why you're ending COBRA. For a January 1 start, enroll by December 15. Check your new plan's start date before you end COBRA.
 
 ### What if I miss December 15?
 
-If you enroll from December 16 through January 15, coverage starts February 1. After January 15, you need a Special Enrollment Period, such as losing coverage ([HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/)). If COBRA is still open to you, ask us before you let it lapse so we can check your options.
+If you enroll from December 16 through January 15, coverage starts February 1. After January 15, you need a Special Enrollment Period, such as losing coverage. If COBRA is still open to you, ask us before you let it lapse so we can check your options.
 
 ## Confirm with the official sources
 
@@ -174,8 +172,8 @@ If you enroll from December 16 through January 15, coverage starts February 1. A
     {"@type": "Question", "name": "Can I drop COBRA later and switch to a Marketplace plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, during Open Enrollment (November 1 to January 15). Outside Open Enrollment, dropping COBRA on your own doesn't qualify you for a Special Enrollment Period. COBRA running out does (HealthCare.gov)."}},
     {"@type": "Question", "name": "Does COBRA protect me from the Medicare Part B penalty?", "acceptedAnswer": {"@type": "Answer", "text": "No. COBRA isn't group health plan coverage for Medicare. Your 8-month Part B window starts when your job or group coverage ends, even if COBRA continues (Medicare.gov)."}},
     {"@type": "Question", "name": "My COBRA ends December 31. What are my options?", "acceptedAnswer": {"@type": "Answer", "text": "You can enroll in a Marketplace plan during Open Enrollment, which runs through January 15. Enroll by December 15 if you want coverage to start January 1. You may also qualify for a Special Enrollment Period if you lose coverage in the next 60 days or lost it in the past 60 days. If you qualify for Medicaid or CHIP, you can enroll at any time. A private plan is another option to quote. Ask us to check the dates for your situation so you don't have a gap."}},
-    {"@type": "Question", "name": "My COBRA price goes up on January 1. Can I switch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. During Open Enrollment (November 1 to January 15) you can enroll in a Marketplace plan regardless of why you're ending COBRA. For a January 1 start, enroll by December 15. Check your new plan's start date before you end COBRA (HealthCare.gov)."}},
-    {"@type": "Question", "name": "What if I miss December 15?", "acceptedAnswer": {"@type": "Answer", "text": "If you enroll from December 16 through January 15, coverage starts February 1. After January 15, you need a Special Enrollment Period, such as losing coverage (HealthCare.gov). If COBRA is still open to you, ask us before you let it lapse so we can check your options."}}
+    {"@type": "Question", "name": "My COBRA price goes up on January 1. Can I switch?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. During Open Enrollment (November 1 to January 15) you can enroll in a Marketplace plan regardless of why you're ending COBRA. For a January 1 start, enroll by December 15. Check your new plan's start date before you end COBRA."}},
+    {"@type": "Question", "name": "What if I miss December 15?", "acceptedAnswer": {"@type": "Answer", "text": "If you enroll from December 16 through January 15, coverage starts February 1. After January 15, you need a Special Enrollment Period, such as losing coverage. If COBRA is still open to you, ask us before you let it lapse so we can check your options."}}
   ]
 }
 </script>
