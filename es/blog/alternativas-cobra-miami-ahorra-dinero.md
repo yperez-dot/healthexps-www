@@ -133,7 +133,7 @@ La gran ventaja del COBRA es que **es el mismo plan**: la misma red, los mismos 
 <div class="lead-magnet" id="cobra-quote">
   <div class="lead-magnet-copy">
     <span class="lead-kicker">COMPARACIÓN GRATIS CON TU COBRA</span>
-    <h2>¿Es el COBRA tu opción más barata?</h2>
+    <h2>¿Podrías pagar menos que el COBRA?</h2>
     <p>Dinos tu código postal y quién necesita cobertura. Un corredor bilingüe con licencia en Florida comparará tu precio del COBRA con los planes 2027 disponibles para ti, con o sin subsidio. Sin costo y sin compromiso.</p>
     <ul><li>COBRA vs Mercado vs planes fuera del Mercado</li><li>Revisión de médicos y medicamentos</li><li>Ayuda en español o inglés</li></ul>
   </div>

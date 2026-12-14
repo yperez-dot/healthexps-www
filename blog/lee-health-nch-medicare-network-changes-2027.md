@@ -1,4 +1,5 @@
 ---
+seoTitle: "Which Medicare Plans Do Lee Health & NCH Accept in 2027?"
 layout: layouts/blog-post.njk
 category: "Medicare"
 title: "Will Lee Health or NCH Accept Your Medicare Plan in 2027?"

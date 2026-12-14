@@ -1,4 +1,5 @@
 ---
+seoTitle: "Term vs. Whole vs. Final Expense Life Insurance"
 layout: layouts/blog-post.njk
 category: "Life Insurance"
 title: "Term vs. Whole vs. Final Expense Life Insurance: Which Is Right for You?"

@@ -1,4 +1,5 @@
 ---
+seoTitle: "Are Health Insurance Premiums Subject to FICA?"
 layout: layouts/blog-post.njk
 category: "Private Insurance"
 title: "Are Health Insurance Premiums Subject to FICA Taxes?"

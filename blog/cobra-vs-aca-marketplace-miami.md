@@ -134,7 +134,7 @@ COBRA's big advantage is that **it's the same plan**: same network, same doctors
 <div class="lead-magnet" id="cobra-quote">
   <div class="lead-magnet-copy">
     <span class="lead-kicker">FREE COBRA COMPARISON</span>
-    <h2>Is COBRA your cheapest option?</h2>
+    <h2>Could you pay less than COBRA?</h2>
     <p>Tell us your ZIP code and who needs coverage. A licensed bilingual Florida broker will compare your COBRA price with the 2027 plans available to you, with or without a subsidy. There's no cost and no obligation.</p>
     <ul><li>COBRA vs Marketplace vs off-exchange plans</li><li>Doctor and prescription check</li><li>English or Spanish help</li></ul>
   </div>
