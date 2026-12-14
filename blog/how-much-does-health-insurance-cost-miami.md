@@ -99,7 +99,7 @@ Dates for the 2027 plan year:
 - **December 15, 2026:** last day to enroll for coverage starting January 1, 2027.
 - **January 15, 2027:** Open Enrollment ends. Plans picked December 16 to January 15 start February 1.
 
-After January 15, you can enroll only with a Special Enrollment Period, for example after losing job-based coverage, moving or having a baby. Losing a job plan? Compare [COBRA alternatives in Miami](/cobra-alternatives-miami/) first.
+After January 15, you can enroll only with a Special Enrollment Period, for example after losing job-based coverage, moving or having a baby. Losing a job plan? Compare [COBRA alternatives in Miami](/cobra-alternatives-miami/) and [what to do when you lose job coverage](/blog/cobra-vs-marketplace-losing-job-coverage/) first.
 
 Already on a Marketplace plan? If you don't act by December 15, you may be automatically re-enrolled, so update your income and compare plans so you get the right subsidy.
 

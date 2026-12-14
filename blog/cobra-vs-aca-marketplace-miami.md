@@ -229,6 +229,7 @@ Yes, some private plans accept applications any month, so you don't have to wait
 - [How much health insurance costs in Miami in 2027](/blog/how-much-does-health-insurance-cost-miami/)
 - [Health insurance for self-employed people in Miami](/blog/self-employed-health-insurance-miami/)
 - [COBRA alternatives in Miami](/cobra-alternatives-miami/)
+- [COBRA vs. the Marketplace: what to do when you lose job coverage](/blog/cobra-vs-marketplace-losing-job-coverage/)
 - [Why work with an independent health insurance broker](/medical-insurance-broker/)
 
 ¿Prefieres español? Lee [alternativas al COBRA en Miami](/es/blog/alternativas-cobra-miami-ahorra-dinero/).
