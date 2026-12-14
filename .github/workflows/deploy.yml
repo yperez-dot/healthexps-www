@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -83,3 +85,18 @@ jobs:
             exit 1
           fi
           echo "Build hook triggered successfully"
+
+      # Tell Bing (and other IndexNow engines) about pages that changed in this push.
+      # Never blocks the deploy. Repeat manually for every page: node scripts/indexnow-submit.js --all
+      - name: IndexNow ping (changed pages)
+        if: success()
+        continue-on-error: true
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          sleep 60
+          since="$BEFORE_SHA"
+          if [ -z "$since" ] || [ "$since" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$since^{commit}" 2>/dev/null; then
+            since="HEAD~1"
+          fi
+          node scripts/indexnow-submit.js --since "$since"
