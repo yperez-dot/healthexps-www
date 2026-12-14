@@ -40,6 +40,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("sitemap.xml");
   // Needed when publish dir is _site (CLI deploy + Netlify git builds)
   eleventyConfig.addPassthroughCopy("_redirects");
+  // IndexNow ownership key (must be served at the site root as /<key>.txt)
+  eleventyConfig.addPassthroughCopy("3588d493ba1464bd47876a61ad940779.txt");
 
   // ── Collections (future-dated posts filtered at build time, ET calendar) ──
   const now = new Date();

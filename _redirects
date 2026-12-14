@@ -346,3 +346,11 @@
 /corvid-10-update/                                                                   /  301!
 /insurance/travelinsurance                                                           /  301!
 /insurance/travelinsurance/                                                          /  301!
+
+# Dec 14, 2026: 301s from the Dec 14 Monday SEO review (Bing Webmaster "broken links")
+# /comparar-planes-de-medicare is the old Spanish URL without the /es/ prefix; the live page is /es/comparar-planes-de-medicare/.
+# There is no referrals page on the site, so /referrals goes to /contact/.
+/comparar-planes-de-medicare    /es/comparar-planes-de-medicare/  301!
+/comparar-planes-de-medicare/   /es/comparar-planes-de-medicare/  301!
+/referrals                      /contact/                         301!
+/referrals/                     /contact/                         301!
