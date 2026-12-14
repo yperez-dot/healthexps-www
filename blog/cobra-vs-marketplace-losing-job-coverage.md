@@ -117,7 +117,7 @@ COBRA isn't considered job-based coverage for Medicare. Your Special Enrollment 
 
 You have 60 days, starting when your coverage ends or when you get your COBRA election notice, whichever is later. If you elect it, coverage is retroactive to the day your job plan ended, and you have 45 days to make the first payment ([DOL](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers)).
 
-### Is the Marketplace cheaper than COBRA?
+### Does the Marketplace cost less than COBRA?
 
 It can be, especially if your household income qualifies you for a subsidy. For 2027, subsidies are generally available between 100% and 400% of the federal poverty level. Above that, compare full-price Marketplace plans, COBRA and a private plan quote.
 
@@ -166,7 +166,7 @@ No. COBRA isn't group health plan coverage for Medicare. Your 8-month Part B win
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "How long do I have to decide on COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "You have 60 days, starting when your coverage ends or when you get your COBRA election notice, whichever is later. If you elect it, coverage is retroactive to the day your job plan ended, and you have 45 days to make the first payment (U.S. Department of Labor)."}},
-    {"@type": "Question", "name": "Is the Marketplace cheaper than COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "It can be, especially if your household income qualifies you for a subsidy. For 2027, subsidies are generally available between 100% and 400% of the federal poverty level. Above that, compare full-price Marketplace plans, COBRA and a private plan quote."}},
+    {"@type": "Question", "name": "Does the Marketplace cost less than COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "It can be, especially if your household income qualifies you for a subsidy. For 2027, subsidies are generally available between 100% and 400% of the federal poverty level. Above that, compare full-price Marketplace plans, COBRA and a private plan quote."}},
     {"@type": "Question", "name": "Do private plans cover pre-existing conditions?", "acceptedAnswer": {"@type": "Answer", "text": "The private plans we offer don't. They're short-term plans that ask health questions. If you have a health condition, a Marketplace plan must cover it, and COBRA keeps the plan you already have."}},
     {"@type": "Question", "name": "Can I drop COBRA later and switch to a Marketplace plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, during Open Enrollment (November 1 to January 15). Outside Open Enrollment, dropping COBRA on your own doesn't qualify you for a Special Enrollment Period. COBRA running out does (HealthCare.gov)."}},
     {"@type": "Question", "name": "Does COBRA protect me from the Medicare Part B penalty?", "acceptedAnswer": {"@type": "Answer", "text": "No. COBRA isn't group health plan coverage for Medicare. Your 8-month Part B window starts when your job or group coverage ends, even if COBRA continues (Medicare.gov)."}}

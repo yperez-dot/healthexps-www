@@ -12,7 +12,7 @@ permalink: /es/blog/lee-health-nch-cambios-red-medicare-2027/
 hreflang_en: lee-health-nch-medicare-network-changes-2027
 ---
 
-# ¿Lee Health o NCH aceptará su plan de Medicare en 2027?
+# ¿Lee Health o NCH aceptará tu plan de Medicare en 2027?
 
 <div class="quick-answer" style="background:#f4eefa;border:1px solid #e3d8ef;border-radius:12px;padding:14px 18px;margin:16px 0 24px;color:#3a2468;"><p style="margin:0 0 4px;font-size:14px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#452068;">Respuesta rápida</p><p style="margin:0 0 12px;font-size:16px;line-height:1.5;color:#3a2468;">Desde el 1 de enero de 2027, Lee Health queda fuera de la red de los planes UnitedHealthcare Medicare Advantage afectados, y NCH deja de aceptar Wellcare y Cigna/HealthSpring Medicare Advantage. Medigap no cambia.</p><a href="#network-check" style="display:inline-block;background:#452068;color:#ffffff;padding:8px 18px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;" onclick="if(typeof gtag==='function')gtag('event','contact_click',{page:location.pathname,position:'quick_answer',target:'network_check'})">Pide tu revisión gratis →</a></div>
 
