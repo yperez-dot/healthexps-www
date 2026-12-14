@@ -1,6 +1,7 @@
 ---
 layout: layouts/blog-post.njk
 category: "Private Insurance"
+seoTitle: "COBRA vs ACA in Miami: Costs, Subsidies & Private Options"
 title: "COBRA vs ACA Marketplace in Miami: Which One Actually Saves You More Money?"
 description: "Lost job coverage in Miami? COBRA averages about $833/month for one person. Compare 2027 Marketplace & private plans in Miami-Dade & Broward. Bilingual help."
 keywords: "COBRA vs ACA Miami, COBRA vs Marketplace, COBRA cost Florida, how much is COBRA, COBRA alternatives Miami, cheaper than COBRA, lost job health insurance Miami, COBRA vs Obamacare 2027"
