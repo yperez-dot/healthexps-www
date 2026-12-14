@@ -12,7 +12,7 @@ permalink: /es/blog/cobra-vs-mercado-de-salud/
 <!-- META TITLE (59): COBRA vs. Obamacare 2026: Qué Hacer al Perder su Cobertura -->
 <!-- META DESCRIPTION (158): ¿Perdió el seguro del trabajo? Compare COBRA vs. Obamacare vs. planes privados en 2026 — costos, plazos y la regla de 60 días. Ayuda bilingüe gratis en Miami. -->
 
-# COBRA vs. el Mercado de Salud: qué hacer si pierde su cobertura del trabajo
+# COBRA vs. el Mercado de Salud: qué hacer si pierdes tu cobertura del trabajo
 
 **¿Perdiste tu trabajo, o te redujeron las horas, en Miami-Dade o Broward? Tienes tres caminos para seguir con seguro médico: el COBRA, un plan del Mercado o un plan privado. Cada uno tiene su propio plazo y sus propias reglas. Aquí te explicamos cómo compararlos antes de pagar nada.**
 
