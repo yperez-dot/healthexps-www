@@ -958,6 +958,11 @@ details[open] .faq-icon{transform:rotate(45deg);}
             <form id="privLeadForm" novalidate>
                   <!-- Honeypot: hidden from humans, bots fill it in -->
                   <input type="text" name="_hp_name" id="_hp_name" autocomplete="off" tabindex="-1" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;" value="">
+                  <!-- Lead attribution: native (non-JS-handled) submits post these with the form, so submit-lead gets the load time and page -->
+                  <input type="hidden" name="_form_loaded_at" value=""/>
+                  <input type="hidden" name="page_path" value="/es/seguro-medico-privado-miami/"/>
+                  <input type="hidden" name="form_page" value="/es/seguro-medico-privado-miami/"/>
+                  <script>(function(){var s=document.currentScript;var f=(s&&s.form)||(s&&s.closest&&s.closest('form'))||document.getElementById('privLeadForm');if(!f)return;var t=f.elements['_form_loaded_at'];if(t&&!t.value)t.value=String(Date.now());var p=window.location.pathname||'/es/seguro-medico-privado-miami/';['page_path','form_page'].forEach(function(n){var el=f.elements[n];if(el)el.value=p;});})();</script>
               <div style="font-weight:700;font-size:17px;color:#241a30;margin-bottom:16px">Solicita tu Consulta Gratis</div>
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
                 <input placeholder="Su nombre" id="privFirst" name="first_name" required style="padding:13px 14px;border-radius:10px;border:2px solid #ddd2e6;font-size:16px;width:100%;box-sizing:border-box"/>
