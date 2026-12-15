@@ -16,6 +16,7 @@
 .clg-lbl{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:#3a2f47;min-width:0}
 .clg-lbl input{font:inherit;font-size:16px;font-weight:400;padding:9px 11px;border:1px solid #cbb8dc;border-radius:9px;background:#fff;color:#241a30;width:100%;min-width:0}
 .clg-lbl input:focus{outline:2px solid #452068;outline-offset:1px;border-color:#452068}
+.clg-contact{margin-top:10px}
 .clg-email{margin-top:10px}
 .clg-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
 .clg-consent{margin:12px 0 0;font-size:14px;line-height:1.45;color:#3a2f47}
@@ -37,5 +38,5 @@
 @media (max-width:600px){
   .clg-card{padding:16px 14px}
   .clg-title{font-size:18px}
-  .clg-grid,.clg-grid3{grid-template-columns:1fr}
+  .clg-contact,.clg-grid3{grid-template-columns:1fr}
 }

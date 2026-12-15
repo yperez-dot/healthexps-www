@@ -36,12 +36,12 @@
   /* ---------- copy ---------- */
   var COMMON = {
     en: {
-      fname: 'First name', phone: 'Mobile phone', email: 'Email (optional)', zip: 'ZIP code',
+      fname: 'First name', lname: 'Last name', phone: 'Mobile phone', email: 'Email (optional)', zip: 'ZIP code',
       consentShort: 'I agree to be contacted by a licensed agent at The Health Experts Insurance.',
       consentFullTitle: 'TCPA Notice & Consent', consentView: 'View full consent', consentHide: 'Hide full consent',
       consentFull: "By providing your phone number and checking this box, you authorize The Health Experts Insurance, its agents, and representatives to contact you via phone, text, email, or other electronic means at the number you provided, even if that number is on the National Do Not Call Registry. Standard message and data rates apply. You understand you're not required to agree to this to purchase services, and you can revoke this consent at any time.",
       privacy: 'We never sell or share your personal information.', privacyLink: 'Privacy Policy', privacyHref: '/privacy',
-      errName: 'Please enter your first name.', errPhone: 'Please enter a valid 10-digit US phone number.',
+      errName: 'Please enter your first name.', errLast: 'Please enter your last name.', errPhone: 'Please enter a valid 10-digit US phone number.',
       errZip: 'Please enter your 5-digit ZIP code.', errEmail: 'That email doesn’t look right (or leave it blank).',
       errConsent: 'Please check the box so an agent can contact you.',
       sendErr: 'Something went wrong saving your request. Please try again or call 1-800-380-6821.',
@@ -53,12 +53,12 @@
       doneCall: 'A licensed agent from The Health Experts Insurance will contact you at the number you gave us.'
     },
     es: {
-      fname: 'Nombre', phone: 'Teléfono celular', email: 'Correo electrónico (opcional)', zip: 'Código postal',
+      fname: 'Nombre', lname: 'Su apellido', phone: 'Teléfono celular', email: 'Correo electrónico (opcional)', zip: 'Código postal',
       consentShort: 'Acepto ser contactado/a por un agente licenciado de The Health Experts Insurance.',
       consentFullTitle: 'TCPA Notice & Consent', consentView: 'Ver consentimiento completo', consentHide: 'Ocultar consentimiento completo',
       consentFull: 'Al proporcionar su número de teléfono y marcar esta casilla, autoriza a The Health Experts Insurance, sus agentes y representantes a contactarle por teléfono, mensaje de texto, correo electrónico u otros medios electrónicos al número proporcionado, incluso si ese número está en el Registro Nacional de No Llamar. Se aplican tarifas estándar de mensajes y datos. Entiende que no está obligado/a a aceptar esto para adquirir servicios, y puede revocar este consentimiento en cualquier momento.',
       privacy: 'Nunca vendemos ni compartimos su información personal.', privacyLink: 'Política de Privacidad', privacyHref: '/es/privacidad',
-      errName: 'Por favor escriba su nombre.', errPhone: 'Escriba un número de teléfono de EE. UU. válido de 10 dígitos.',
+      errName: 'Por favor escriba su nombre.', errLast: 'Por favor escriba su apellido.', errPhone: 'Escriba un número de teléfono de EE. UU. válido de 10 dígitos.',
       errZip: 'Escriba su código postal de 5 dígitos.', errEmail: 'Ese correo no parece correcto (o déjelo en blanco).',
       errConsent: 'Marque la casilla para que un agente pueda contactarle.',
       sendErr: 'Algo salió mal al guardar su solicitud. Intente de nuevo o llame al 1-800-380-6821.',
@@ -155,8 +155,11 @@
         '<form id="clgForm" class="clg-form" novalidate>' +
           '<input type="text" name="_hp_name" tabindex="-1" autocomplete="off" aria-hidden="true" class="clg-hp" value="">' +
           lean +
-          '<div class="clg-grid' + (CFG.zip ? ' clg-grid3' : '') + '">' +
+          '<div class="clg-grid">' +
             '<label class="clg-lbl">' + esc(C.fname) + '<input id="clgFirst" name="first_name" type="text" autocomplete="given-name" maxlength="40" required></label>' +
+            '<label class="clg-lbl">' + esc(C.lname) + '<input id="clgLast" name="last_name" type="text" autocomplete="family-name" maxlength="40" required></label>' +
+          '</div>' +
+          '<div class="clg-grid clg-contact">' +
             '<label class="clg-lbl">' + esc(C.phone) + '<input id="clgPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="16" required></label>' +
             zip +
           '</div>' +
@@ -234,6 +237,7 @@
     if (lean) cf.calc_medigap_leaning = lean;
     var p = {
       first_name: f.first, firstName: f.first,
+      last_name: f.last, lastName: f.last,
       phone: f.phone,
       email: f.email || '',
       consent: 'yes',
@@ -259,12 +263,14 @@
     if (sending) return;
     var f = {
       first: $('clgFirst').value.trim(),
+      last: $('clgLast').value.trim(),
       phone: $('clgPhone').value.trim(),
       email: $('clgEmail').value.trim(),
       zip: CFG.zip ? $('clgZip').value.replace(/\D/g, '').slice(0, 5) : ''
     };
     var consent = $('clgConsent').checked;
     if (!f.first) return fail(C.errName, 'name');
+    if (!f.last) return fail(C.errLast, 'last_name');
     if (!validPhone(f.phone)) return fail(C.errPhone, 'phone');
     if (CFG.zip && !/^\d{5}$/.test(f.zip)) return fail(C.errZip, 'zip');
     if (f.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) return fail(C.errEmail, 'email');
