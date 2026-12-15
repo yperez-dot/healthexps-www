@@ -351,3 +351,21 @@ body.lc-focus .lc-legal a{color:#6f667a;text-decoration:underline}
   body.lc-focus .lc .lc-opts-tiles .lc-opt{min-height:108px;padding:20px 10px 16px}
   body.lc-focus .lc .lc-sel select,body.lc-focus .lc .lc-sel input,body.lc-focus .lc .lc-lbl input,body.lc-focus .lc .lc-field input{font-size:16px}
 }
+
+/* ===== intro / welcome screen (EN+ES) ===== */
+body.lc-focus .lc .lc-welcome{display:flex;flex-direction:column;align-items:stretch;padding-top:20px}
+body.lc-focus .lc .lc-intro-eye{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8a7ba3}
+body.lc-focus .lc h1.lc-intro-h{font-family:Poppins,system-ui,sans-serif;font-size:30px;line-height:1.22;font-weight:600;letter-spacing:-.01em;color:#241a30;margin:0 0 12px}
+body.lc-focus .lc .lc-intro-sub{font-size:16px;line-height:1.55;color:#6f667a;margin:0 0 28px}
+body.lc-focus .lc .lc-intro-rows{list-style:none;margin:0 0 32px;padding:0;display:flex;flex-direction:column;gap:14px}
+body.lc-focus .lc .lc-intro-rows li{display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.45;color:#3a2f47}
+body.lc-focus .lc .lc-intro-rows .lc-svg{width:22px;height:22px;flex:none;color:#9a86c0}
+body.lc-focus .lc .lc-intro-btn{width:100%;margin:0}
+body.lc-focus .lc .lc-intro-talk{margin:18px 0 0;text-align:center;font-size:14px;color:#6f667a}
+body.lc-focus .lc .lc-intro-talk a{color:#3f2566;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:640px){
+  body.lc-focus .lc .lc-welcome{padding-top:8px}
+  body.lc-focus .lc h1.lc-intro-h{font-size:24px}
+  body.lc-focus .lc .lc-intro-sub{font-size:15px;margin-bottom:24px}
+  body.lc-focus .lc .lc-intro-rows{margin-bottom:28px}
+}

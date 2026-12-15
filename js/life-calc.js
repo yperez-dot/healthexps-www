@@ -70,7 +70,7 @@ var S = {
   quoted_high: 0, score: 0,
   fname: '', lname: '', email: '', phone: '', consent: false,
   language: LANG, completion: '', timestamp: '', from: '',
-  screen: 'age', history: [], started: false
+  screen: 'intro', history: [], started: false
 };
 
 /* --- VERBATIM from v2: formulas + results email template --- */
@@ -293,6 +293,7 @@ en: {
   fexCta: 'See my options →',
   preQ: 'Now let’s price it', preSub: 'A few quick questions about your age and health. No medical exam, no obligation.',
   preCta: 'Continue →',
+  introEye: 'Life insurance calculator', introH: 'Let’s find the right coverage for you', introSub: 'Answer a few quick questions and see your personalized coverage estimate. It takes about 2 minutes.', introRows: [['check', 'Free, no obligation'], ['lock', 'No personal info needed to see your number'], ['chat', 'Real help from a licensed bilingual agent']], introBtn: 'Get started', introTalk: 'Prefer to talk? Call',
   dobQ: 'What’s your date of birth?', dobWhy: 'This helps us estimate your rate.',
   month: 'Month', day: 'Day', year: 'Year', select: 'Select',
   months: ['January','February','March','April','May','June','July','August','September','October','November','December'],
@@ -352,6 +353,7 @@ es: {
   fexCta: 'Ver mis opciones →',
   preQ: 'Ahora calculemos el precio', preSub: 'Unas preguntas rápidas sobre su edad y su salud. Sin examen médico, sin compromiso.',
   preCta: 'Continuar →',
+  introEye: 'Calculadora de seguro de vida', introH: 'Encontremos la cobertura adecuada para usted', introSub: 'Responda unas preguntas rápidas y vea su estimado de cobertura personalizado. Toma unos 2 minutos.', introRows: [['check', 'Gratis, sin compromiso'], ['lock', 'No necesita dar datos personales para ver su número'], ['chat', 'Ayuda real de un agente licenciado bilingüe']], introBtn: 'Empezar', introTalk: '¿Prefiere hablar? Llame al',
   dobQ: '¿Cuál es su fecha de nacimiento?', dobWhy: 'Nos ayuda a estimar su tarifa.',
   month: 'Mes', day: 'Día', year: 'Año', select: 'Elegir',
   months: ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],
@@ -464,7 +466,7 @@ function showDobErr(r) {
   else e.hidden = true;
 }
 var STEPS = ['age', 'who', 'income', 'debt', 'cov', 'tob', 'health', 'gate']; // 8 steps counted in the progress bar
-function path() { return ['age', 'who', 'income', 'mid', 'debt', 'cov', 'tob', 'health', 'result', 'gate', 'rate']; } // 'mid' = gentle reassurance card, not a numbered step
+function path() { return ['intro', 'age', 'who', 'income', 'mid', 'debt', 'cov', 'tob', 'health', 'result', 'gate', 'rate']; } // 'mid' = gentle reassurance card, not a numbered step
 var SINGLE_AUTO = { cov: 1, tob: 1, health: 1 }; // one-tap steps: show the selection ~350ms, then advance. DOB, who, income and debt use Next.
 
 var WHO_ORDER = ['spouse_kids', 'kids', 'spouse', 'parents', 'business', 'none'];
@@ -548,6 +550,7 @@ function next() {
 function back() {
   if (S.screen === 'rate') return; // rate is final
   var prev = S.history.pop();
+  if (!prev && S.screen === 'age') prev = 'intro';
   if (!prev) return;
   go(prev, { back: true });
 }
@@ -580,17 +583,17 @@ function freeRange() {
 
 /* ---------- rendering ---------- */
 function progressHtml() {
-  var n = STEPS.length, k = STEPS.indexOf(S.screen === 'mid' ? 'income' : S.screen), isResult = S.screen === 'result';
+  var n = STEPS.length, k = STEPS.indexOf(S.screen === 'mid' ? 'income' : S.screen), isResult = S.screen === 'result', isIntro = S.screen === 'intro';
   var pos = isResult ? 7.5 : k + 1; // result sits between question 7 and the gate
-  var pct = Math.max(4, Math.round((pos / n) * 100));
-  var label = isResult ? t('estReady') : t('step') + ' ' + (k + 1) + ' ' + t('of') + ' ' + n;
+  var pct = isIntro ? 0 : Math.max(4, Math.round((pos / n) * 100));
+  var label = isIntro ? '' : isResult ? t('estReady') : t('step') + ' ' + (k + 1) + ' ' + t('of') + ' ' + n;
   return '<div class="lc-progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + n + '" aria-valuenow="' + Math.floor(pos) + '">' +
     '<div class="lc-progress-top"><span>' + label + '</span><span>' + pct + '%</span></div>' +
     '<div class="lc-progress-track"><div class="lc-progress-fill" style="width:' + pct + '%"></div></div></div>';
 }
 function navHtml(opts) {
   opts = opts || {};
-  var canBack = S.history.length > 0;
+  var canBack = S.history.length > 0 || S.screen === 'age'; // Back from the DOB step returns to the intro
   var ok = answered(S.screen);
   return '<div class="lc-nav">' +
     '<button type="button" class="lc-btn lc-btn-ghost" data-act="back"' + (canBack ? '' : ' disabled') + '>← ' + t('back') + '</button>' +
@@ -609,6 +612,8 @@ var ICON_PATHS = {
   cart: '<circle cx="9.5" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/><path d="M3 4.5h2.2l2.2 10.5h10.3l1.8-7.5H6.3"/>',
   book: '<path d="M12 6.5C10.3 5.2 7.8 4.7 4.5 5v13c3.3-.3 5.8.2 7.5 1.5 1.7-1.3 4.2-1.8 7.5-1.5V5c-3.3-.3-5.8.2-7.5 1.5z"/><path d="M12 6.5v13"/>',
   flower: '<circle cx="12" cy="9" r="2.2"/><path d="M12 6.8c-2.4-3.6-6-.6-3.4 1.6M14.2 9c3.6-2.4.6-6-1.6-3.4M12 11.2c2.4 3.6 6 .6 3.4-1.6M9.8 9c-3.6 2.4-.6 6 1.6 3.4"/><path d="M12 13v7"/>',
+  lock: '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/>',
+  chat: '<path d="M20.5 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 20.5 12z"/>',
   check: '<circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16 9.5"/>'
 };
 function icon(name, cls) {
@@ -624,8 +629,19 @@ function optList(name, opts, isSel, cls, multi) {
 }
 function waHref(msgKey, vars) { return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(tf(msgKey, vars || {})); }
 
+function introHtml() {
+  return '<div class="lc-welcome">' +
+    '<p class="lc-intro-eye">' + esc(t('introEye')) + '</p>' +
+    '<h1 class="lc-q lc-intro-h" tabindex="-1">' + esc(t('introH')) + '</h1>' +
+    '<p class="lc-why lc-intro-sub">' + esc(t('introSub')) + '</p>' +
+    '<ul class="lc-intro-rows">' + t('introRows').map(function (r) { return '<li>' + icon(r[0], 'lc-svg-sm') + '<span>' + esc(r[1]) + '</span></li>'; }).join('') + '</ul>' +
+    '<button type="button" class="lc-btn lc-btn-primary lc-intro-btn" data-act="next">' + esc(t('introBtn')) + '</button>' +
+    '<p class="lc-intro-talk">' + esc(t('introTalk')) + ' <a href="tel:+' + PHONE_TEL + '">' + PHONE_TXT + '</a></p>' +
+    '</div>';
+}
 function screenHtml(id) {
   switch (id) {
+    case 'intro': return introHtml();
     case 'age': return qHead('dobQ', 'dobWhy') + dobHtml() + navHtml();
     case 'who': return qHead('whoQ', 'whoWhy') + optList('who', t('whoOpts'), function (v) { return whoSel().indexOf(v) >= 0; }, 'lc-opts-tiles', true) + navHtml();
     case 'income': return qHead('incomeQ', 'incomeWhy') + moneyHtml('income', S.income_set && !S.income_none ? S.income : (S.income_none ? 0 : ''), t('exactPh'), !!S.income_none) + navHtml();
@@ -977,7 +993,7 @@ function restart() {
   ['income','zip','protecting','child_count','youngest_child_age','mortgage_balance','other_debt','existing_coverage','liquid_savings','recommended','gross_need','net_need','years_to_replace','income_replacement','debt_payoff','offsets','age_range','dob','dob_m','dob_d','dob_y','age','sex','rate_class','product_fit','quoted_low','quoted_high','score'].forEach(function (k) { S[k] = typeof S[k] === 'number' ? 0 : ''; });
   S.dependents = []; S.conditions = []; S.has_children = false; S.income_custom = false; S.debt_custom = false; S.debt_set = false;
   S.existing_choice = null; S.existing_unknown = false; S.tobacco = null; S.tobacco_type = 'none'; S.history = []; S.language = keepLang; S.needViewed = false;
-  S.screen = 'age'; render(); save();
+  S.screen = 'intro'; render(); save();
 }
 
 /* ---------- events ---------- */
@@ -1070,7 +1086,7 @@ var FROM_H = {
   if (hl && h1) h1.textContent = hl;
   if (key === 'business') { var lead = document.getElementById('lc-lead'); if (lead) lead.textContent += LANG === 'es' ? ' Nota: si es para cobertura de persona clave o acuerdo de compra-venta, menciónelo a su agente.' : ' Note: if this is for key-person or buy-sell coverage, mention that to your agent — it may involve different amounts.'; }
 })();
-if (path().indexOf(S.screen) < 0) S.screen = 'age';
+if (path().indexOf(S.screen) < 0) S.screen = 'intro';
 if (S.screen === 'rate' && !alreadySent()) S.screen = 'gate';
 if (S.screen === 'result' || S.screen === 'rate') computeCoverage();
 render();
