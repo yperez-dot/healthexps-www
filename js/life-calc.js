@@ -296,13 +296,13 @@ en: {
   healthQ: 'In the last 5 years, have you been treated for any of these?', healthWhy: 'Tap the one that applies — if several, pick the most serious. Honest answers give you an accurate number.',
   healthOpts: [['cardiac','Heart condition or stroke'],['cancer','Cancer'],['diabetes','Diabetes'],['respiratory','COPD or serious lung condition'],['organ','Kidney or liver disease'],['controlled_bp','High blood pressure (controlled)'],['none','None of these']],
   gateQ: 'Get your exact rate', gateSub: 'Where should we send it? A licensed bilingual agent will confirm your exact rate with 14+ carriers. No obligation.',
-  fname: 'First name', phone: 'Mobile phone', phonePh: '(305) 000-0000', email: 'Email (optional) — for a copy of your estimate', emailPh: 'you@email.com',
+  fname: 'First name', lname: 'Last name', phone: 'Mobile phone', phonePh: '(305) 000-0000', email: 'Email (optional) — for a copy of your estimate', emailPh: 'you@email.com',
   privacy: '🔒 We never sell or share your personal information.', privacyLink: 'Privacy Policy', privacyHref: '/privacy',
   consentShort: 'I agree to be contacted by a licensed agent at The Health Experts Insurance.',
   consentFullTitle: 'TCPA Notice & Consent', consentView: 'View full consent', consentHide: 'Hide full consent',
   consentFull: 'By providing your phone number and checking this box, you authorize The Health Experts Insurance, its agents, and representatives to contact you via phone, text, email, or other electronic means at the number you provided, even if that number is on the National Do Not Call Registry. Standard message and data rates apply. You understand you\'re not required to agree to this to purchase services, and you can revoke this consent at any time.',
   gateBtn: 'Get my exact rate →', sending: 'One moment…',
-  errName: 'Please enter your first name.', errPhone: 'Please enter a valid 10-digit US phone number.', errConsent: 'Please check the box so an agent can contact you.', errEmail: 'That email doesn’t look right (or leave it blank).',
+  errName: 'Please enter your first name.', errLast: 'Please enter your last name.', errPhone: 'Please enter a valid 10-digit US phone number.', errConsent: 'Please check the box so an agent can contact you.', errEmail: 'That email doesn’t look right (or leave it blank).',
   sendErr: 'Something went wrong saving your info. Please try again or call ' + PHONE_TXT + '.',
   rateKicker: 'Your estimated monthly rate', rateTerm: '20-year term', perMo: '/ month', rateFor: 'for {amt} in 20-year term coverage',
   rateAge: 'Rates are based on your age today.',
@@ -353,13 +353,13 @@ es: {
   healthQ: 'En los últimos 5 años, ¿ha recibido tratamiento por alguna de estas condiciones?', healthWhy: 'Toque la que aplique — si son varias, elija la más seria. Responder con honestidad le da un número preciso.',
   healthOpts: [['cardiac','Condición del corazón o derrame'],['cancer','Cáncer'],['diabetes','Diabetes'],['respiratory','EPOC o condición pulmonar grave'],['organ','Enfermedad del riñón o del hígado'],['controlled_bp','Presión alta (controlada)'],['none','Ninguna de estas']],
   gateQ: 'Obtenga su tarifa exacta', gateSub: '¿A dónde se la enviamos? Un agente licenciado bilingüe confirmará su tarifa exacta con más de 14 aseguradoras. Sin compromiso.',
-  fname: 'Nombre', phone: 'Teléfono celular', phonePh: '(305) 000-0000', email: 'Correo electrónico (opcional) — para una copia de su estimado', emailPh: 'usted@correo.com',
+  fname: 'Nombre', lname: 'Su apellido', phone: 'Teléfono celular', phonePh: '(305) 000-0000', email: 'Correo electrónico (opcional) — para una copia de su estimado', emailPh: 'usted@correo.com',
   privacy: '🔒 Nunca vendemos ni compartimos su información personal.', privacyLink: 'Política de Privacidad', privacyHref: '/es/privacidad',
   consentShort: 'Acepto ser contactado/a por un agente licenciado de The Health Experts Insurance.',
   consentFullTitle: 'TCPA Notice & Consent', consentView: 'Ver consentimiento completo', consentHide: 'Ocultar consentimiento completo',
   consentFull: 'Al proporcionar su número de teléfono y marcar esta casilla, autoriza a The Health Experts Insurance, sus agentes y representantes a contactarle por teléfono, mensaje de texto, correo electrónico u otros medios electrónicos al número proporcionado, incluso si ese número está en el Registro Nacional de No Llamar. Se aplican tarifas estándar de mensajes y datos. Entiende que no está obligado/a a aceptar esto para adquirir servicios, y puede revocar este consentimiento en cualquier momento.',
   gateBtn: 'Ver mi tarifa exacta →', sending: 'Un momento…',
-  errName: 'Por favor escriba su nombre.', errPhone: 'Escriba un número de teléfono de EE. UU. válido de 10 dígitos.', errConsent: 'Marque la casilla para que un agente pueda contactarle.', errEmail: 'Ese correo no parece correcto (o déjelo en blanco).',
+  errName: 'Por favor escriba su nombre.', errLast: 'Por favor escriba su apellido.', errPhone: 'Escriba un número de teléfono de EE. UU. válido de 10 dígitos.', errConsent: 'Marque la casilla para que un agente pueda contactarle.', errEmail: 'Ese correo no parece correcto (o déjelo en blanco).',
   sendErr: 'Algo salió mal al guardar sus datos. Por favor intente de nuevo o llame al ' + PHONE_TXT + '.',
   rateKicker: 'Su tarifa mensual estimada', rateTerm: 'término de 20 años', perMo: '/ mes', rateFor: 'por {amt} en cobertura de término de 20 años',
   rateAge: 'Las tarifas se basan en su edad de hoy.',
@@ -563,10 +563,11 @@ function resultHtml() {
 function gateHtml() {
   return '<div class="lc-gate"><div class="lc-gate-ico" aria-hidden="true">✅</div>' + '<h2 class="lc-q" tabindex="-1">' + esc(t('gateQ')) + '</h2><p class="lc-why">' + esc(t('gateSub')) + '</p>' +
     '<form id="lc-gate-form" novalidate>' +
-    '<div class="lc-row2"><label class="lc-lbl">' + esc(t('fname')) + '<input id="lc-fname" name="first_name" type="text" autocomplete="given-name" value="' + esc(S.fname) + '" required></label>' +
-    '<label class="lc-lbl">' + esc(t('phone')) + '<input id="lc-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="' + esc(t('phonePh')) + '" value="' + esc(S.phone) + '" required></label></div>' +
-    '<div class="lc-row2"><label class="lc-lbl">' + esc(t('zipLbl')) + '<input id="lc-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="' + esc(t('zipPh')) + '" value="' + esc(S.zip) + '" required></label>' +
-    '<label class="lc-lbl">' + esc(t('email')) + '<input id="lc-email" name="email" type="email" autocomplete="email" placeholder="' + esc(t('emailPh')) + '" value="' + esc(S.email) + '"></label></div>' +
+    '<div class="lc-row2 lc-row-names"><label class="lc-lbl">' + esc(t('fname')) + '<input id="lc-fname" name="first_name" type="text" autocomplete="given-name" value="' + esc(S.fname) + '" required></label>' +
+    '<label class="lc-lbl">' + esc(t('lname')) + '<input id="lc-lname" name="last_name" type="text" autocomplete="family-name" value="' + esc(S.lname) + '" required></label></div>' +
+    '<div class="lc-row2"><label class="lc-lbl">' + esc(t('phone')) + '<input id="lc-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="' + esc(t('phonePh')) + '" value="' + esc(S.phone) + '" required></label>' +
+    '<label class="lc-lbl">' + esc(t('zipLbl')) + '<input id="lc-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="' + esc(t('zipPh')) + '" value="' + esc(S.zip) + '" required></label>' +
+    '</div><div class="lc-row2"><label class="lc-lbl">' + esc(t('email')) + '<input id="lc-email" name="email" type="email" autocomplete="email" placeholder="' + esc(t('emailPh')) + '" value="' + esc(S.email) + '"></label></div>' +
     '<p class="lc-grp lc-grp-sm">' + esc(t('sexLbl')) + '</p><div class="lc-opts lc-opts-row lc-opts-sm" role="group">' + t('sexOpts').map(function (o) { var on = S.sex === o[0]; return '<button type="button" class="lc-opt' + (on ? ' is-sel' : '') + '" aria-pressed="' + on + '" data-sex="' + o[0] + '"><span class="lc-opt-l">' + esc(o[1]) + '</span><span class="lc-check" aria-hidden="true">✓</span></button>'; }).join('') + '</div>' +
     '<p class="lc-privacy">' + esc(t('privacy')) + ' <a href="' + t('privacyHref') + '">' + esc(t('privacyLink')) + '</a></p>' +
     '<div class="lc-consent"><label><input id="lc-consent" type="checkbox"' + (S.consent ? ' checked' : '') + '> <span>' + esc(t('consentShort')) + '</span></label>' +
@@ -655,6 +656,7 @@ function buildPayload() {
   S.score = computeScore();
   return {
     first_name: S.fname, firstName: S.fname,
+    last_name: S.lname, lastName: S.lname,
     phone: S.phone,
     email: S.email || '',
     postal_code: S.zip,
@@ -722,12 +724,13 @@ function submitGate(ev) {
   if (sending) return;
   var err = document.getElementById('lc-gate-err');
   var f = document.getElementById('lc-fname').value.trim();
+  var l = document.getElementById('lc-lname').value.trim();
   var p = document.getElementById('lc-phone').value.trim();
   var z = document.getElementById('lc-zip').value.replace(/\D/g, '').slice(0, 5);
   var e = document.getElementById('lc-email').value.trim();
   var c = document.getElementById('lc-consent').checked;
-  S.fname = f; S.phone = p; S.zip = z; S.email = e; S.consent = c; save();
-  var msg = !f ? t('errName') : !validPhone(p) ? t('errPhone') : !/^\d{5}$/.test(z) ? t('errZip') : !S.sex ? t('errSex') : (e && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) ? t('errEmail') : !c ? t('errConsent') : '';
+  S.fname = f; S.lname = l; S.phone = p; S.zip = z; S.email = e; S.consent = c; save();
+  var msg = !f ? t('errName') : !l ? t('errLast') : !validPhone(p) ? t('errPhone') : !/^\d{5}$/.test(z) ? t('errZip') : !S.sex ? t('errSex') : (e && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) ? t('errEmail') : !c ? t('errConsent') : '';
   if (msg) { err.textContent = msg; err.hidden = false; return; }
   err.hidden = true;
   getRateClass(); calcRate();

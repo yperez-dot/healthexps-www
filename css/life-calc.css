@@ -130,3 +130,6 @@
 .lc-grp-sm{margin:2px 0 8px;font-size:14px}
 .lc-opts-sm{margin-bottom:12px}
 .lc-opts-sm .lc-opt{min-height:42px;padding:8px 14px}
+
+/* gate: first + last name stay side by side on mobile (checked at 390) */
+@media (max-width:900px){.lc-row-names{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}}
