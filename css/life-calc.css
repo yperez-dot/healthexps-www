@@ -127,3 +127,6 @@
 .lc-grp{font-size:15px;font-weight:700;margin:18px 0 8px}
 .lc-opts-row{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
 .lc-opts-row .lc-opt{min-height:46px;padding:10px 14px}
+.lc-grp-sm{margin:2px 0 8px;font-size:14px}
+.lc-opts-sm{margin-bottom:12px}
+.lc-opts-sm .lc-opt{min-height:42px;padding:8px 14px}
