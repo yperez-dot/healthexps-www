@@ -25,7 +25,7 @@ var WEBHOOK = {
 var WA_NUMBER = '13054646888'; // site-wide WhatsApp link (top bar / footer)
 var PHONE_TEL = '18003806821';
 var PHONE_TXT = '1-800-380-6821';
-var STORE_KEY = 'life_calc_v3';
+var STORE_KEY = 'life_calc_v4';
 var SENT_KEY = 'life_calc_v3_sent';
 
 /* --- VERBATIM from v2 --- */
@@ -289,10 +289,11 @@ en: {
   dobQ: 'What’s your date of birth?', dobWhy: 'Life insurance is priced by exact age, so we need your birthday for the rate.',
   month: 'Month', day: 'Day', year: 'Year', select: 'Select',
   months: ['January','February','March','April','May','June','July','August','September','October','November','December'],
-  sexQ: 'Sex as listed on your insurance application', sexWhy: 'Carriers use this to set rates.', sexOpts: [['F','Female'],['M','Male']],
-  tobQ: 'Any tobacco or nicotine in the last 12 months?', tobWhy: 'Cigarettes, cigars, vaping, chew, patches or gum.',
-  tobOpts: [['none','No'],['cigarettes','Yes — cigarettes'],['cigars','Yes — cigars or pipe'],['vape','Yes — vape / e-cigarette'],['chewing','Yes — chewing tobacco']],
-  healthQ: 'In the last 5 years, have you been treated for any of these?', healthWhy: 'Check all that apply. Being honest gets you an accurate number.',
+  stQ: 'Two quick questions to price it', stWhy: 'A few quick questions about your age and health. No medical exam, no obligation.', estReady: 'Free estimate ready', zipLbl: 'ZIP code', errZip: 'Please enter your 5-digit ZIP code.',
+  sexQ: 'Sex as listed on your insurance application', sexOpts: [['F','Female'],['M','Male']],
+  tobQ: 'Tobacco or nicotine in the last 12 months?',
+  tobOpts: [['none','No'],['yes','Yes']],
+  healthQ: 'In the last 5 years, have you been treated for any of these?', healthWhy: 'Tap the one that applies — if several, pick the most serious. Honest answers give you an accurate number.',
   healthOpts: [['cardiac','Heart condition or stroke'],['cancer','Cancer'],['diabetes','Diabetes'],['respiratory','COPD or serious lung condition'],['organ','Kidney or liver disease'],['controlled_bp','High blood pressure (controlled)'],['none','None of these']],
   gateQ: 'Get your exact rate', gateSub: 'Where should we send it? A licensed bilingual agent will confirm your exact rate with 14+ carriers. No obligation.',
   fname: 'First name', phone: 'Mobile phone', phonePh: '(305) 000-0000', email: 'Email (optional) — for a copy of your estimate', emailPh: 'you@email.com',
@@ -310,7 +311,7 @@ en: {
   callNow: 'Call ' + PHONE_TXT,
   rateDisc: 'Estimated monthly premiums for illustrative purposes only. Actual rates vary by carrier, health history, and coverage amount. No rate is guaranteed until a policy is issued.',
   waResult: 'Hi THEI! I used your life insurance calculator. My estimated coverage need is {amt}. Can you help me with a quote?',
-  waRate: 'Hi THEI! I used your life insurance calculator. I\'m {age}, looking for 20-year term — {amt} in coverage. My estimate was {low}–{high}/mo. Can you help me lock in my exact rate?',
+  waRate: 'Hi THEI! I used your life insurance calculator. My age range is {age}. I\'m looking for 20-year term — {amt} in coverage. My estimate was {low}–{high}/mo. Can you help me lock in my exact rate?',
   waFex: 'Hi THEI! I used your life insurance calculator. I\'m interested in final expense coverage. Can you help me?',
   waGeneral: 'Hi, I\'m interested in life insurance and would like a quick quote.'
 },
@@ -345,10 +346,11 @@ es: {
   dobQ: '¿Cuál es su fecha de nacimiento?', dobWhy: 'El seguro de vida se cotiza por edad exacta, así que necesitamos su cumpleaños para la tarifa.',
   month: 'Mes', day: 'Día', year: 'Año', select: 'Elegir',
   months: ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],
-  sexQ: 'Sexo según su solicitud de seguro', sexWhy: 'Las aseguradoras lo usan para fijar tarifas.', sexOpts: [['F','Femenino'],['M','Masculino']],
-  tobQ: '¿Ha usado tabaco o nicotina en los últimos 12 meses?', tobWhy: 'Cigarrillos, puros, vapeo, tabaco de mascar, parches o chicles.',
-  tobOpts: [['none','No'],['cigarettes','Sí — cigarrillos'],['cigars','Sí — puros o pipa'],['vape','Sí — vapeo / cigarrillo electrónico'],['chewing','Sí — tabaco de mascar']],
-  healthQ: 'En los últimos 5 años, ¿ha recibido tratamiento por alguna de estas condiciones?', healthWhy: 'Marque todas las que apliquen. Ser honesto le da un número preciso.',
+  stQ: 'Dos preguntas rápidas para el precio', stWhy: 'Unas preguntas rápidas sobre su edad y su salud. Sin examen médico, sin compromiso.', estReady: 'Estimado gratis listo', zipLbl: 'Código postal', errZip: 'Escriba su código postal de 5 dígitos.',
+  sexQ: 'Sexo según su solicitud de seguro', sexOpts: [['F','Femenino'],['M','Masculino']],
+  tobQ: '¿Tabaco o nicotina en los últimos 12 meses?',
+  tobOpts: [['none','No'],['yes','Sí']],
+  healthQ: 'En los últimos 5 años, ¿ha recibido tratamiento por alguna de estas condiciones?', healthWhy: 'Toque la que aplique — si son varias, elija la más seria. Responder con honestidad le da un número preciso.',
   healthOpts: [['cardiac','Condición del corazón o derrame'],['cancer','Cáncer'],['diabetes','Diabetes'],['respiratory','EPOC o condición pulmonar grave'],['organ','Enfermedad del riñón o del hígado'],['controlled_bp','Presión alta (controlada)'],['none','Ninguna de estas']],
   gateQ: 'Obtenga su tarifa exacta', gateSub: '¿A dónde se la enviamos? Un agente licenciado bilingüe confirmará su tarifa exacta con más de 14 aseguradoras. Sin compromiso.',
   fname: 'Nombre', phone: 'Teléfono celular', phonePh: '(305) 000-0000', email: 'Correo electrónico (opcional) — para una copia de su estimado', emailPh: 'usted@correo.com',
@@ -366,7 +368,7 @@ es: {
   callNow: 'Llame al ' + PHONE_TXT,
   rateDisc: 'Primas mensuales estimadas solo para fines ilustrativos. Las tarifas reales varían según asegurador, historial de salud y monto de cobertura. Ninguna tarifa está garantizada hasta que se emita una póliza.',
   waResult: '¡Hola THEI! Usé su calculadora de seguro de vida. Mi necesidad de cobertura estimada es {amt}. ¿Me pueden ayudar con una cotización?',
-  waRate: '¡Hola THEI! Usé su calculadora de seguro de vida. Tengo {age} años y busco un término de 20 años — {amt} en cobertura. Mi estimado fue {low}–{high}/mes. ¿Me ayudan a asegurar mi tarifa exacta?',
+  waRate: '¡Hola THEI! Usé su calculadora de seguro de vida. Mi rango de edad es {age} y busco un término de 20 años — {amt} en cobertura. Mi estimado fue {low}–{high}/mes. ¿Me ayudan a asegurar mi tarifa exacta?',
   waFex: '¡Hola THEI! Usé su calculadora de seguro de vida. Me interesa un seguro de gastos finales. ¿Me pueden ayudar?',
   waGeneral: 'Hola, me interesa un seguro de vida y quisiera una cotización rápida.'
 }
@@ -399,16 +401,12 @@ function track(name, params) {
 
 /* ---------- flow ---------- */
 var AGE_RANGES = { 'u40': [18, 39], '40-54': [40, 54], '55-64': [55, 64], '65-74': [65, 74], '75+': [75, 80] };
-function needsDob() { return S.age_range === 'u40' || S.age_range === '40-54' || S.age_range === '55-64' || !S.age_range; }
-function path() {
-  var p = ['age', 'who', 'zip'];
-  if (S.has_children) p.push('child');
-  p.push('income', 'debt', 'cov', 'result', 'pre');
-  if (needsDob()) p.push('dob');
-  p.push('sex', 'tob', 'health', 'gate', 'rate');
-  return p;
-}
-var SINGLE_AUTO = { age: 1, who: 1, child: 1, sex: 1, tob: 1 };
+/* Representative age per range, used ONLY to pick the existing rate-table band (no DOB is asked). */
+var REP_AGE = { 'u40': 28, '40-54': 47, '55-64': 59, '65-74': 69, '75+': 77 };
+var AGE_LABEL = { 'u40': 'Under 40', '40-54': '40–54', '55-64': '55–64', '65-74': '65–74', '75+': '75+' };
+var STEPS = ['age', 'who', 'income', 'debt', 'cov', 'st', 'health', 'gate']; // 8 steps counted in the progress bar
+function path() { return ['age', 'who', 'income', 'debt', 'cov', 'result', 'st', 'health', 'gate', 'rate']; }
+var SINGLE_AUTO = { age: 1, who: 1, health: 1 };
 
 function applyWho(v) {
   var map = { spouse_kids: ['spouse', 'children'], kids: ['children'], spouse: ['spouse'], parents: ['parents'], business: ['business'], none: ['none'] };
@@ -421,14 +419,10 @@ function answered(id) {
   switch (id) {
     case 'age': return !!S.age_range;
     case 'who': return !!S.protecting;
-    case 'zip': return /^\d{5}$/.test(S.zip);
-    case 'child': return S.youngest_child_age > 0;
     case 'income': return S.income > 0;
     case 'debt': return !!S.debt_set;
     case 'cov': return S.existing_choice !== null && S.existing_choice !== undefined;
-    case 'dob': return !!S.dob && S.age >= 18;
-    case 'sex': return !!S.sex;
-    case 'tob': return S.tobacco !== null && S.tobacco !== undefined;
+    case 'st': return !!S.sex && S.tobacco !== null && S.tobacco !== undefined;
     case 'health': return S.conditions.length > 0;
     default: return true;
   }
@@ -480,10 +474,12 @@ function freeRange() {
 
 /* ---------- rendering ---------- */
 function progressHtml() {
-  var p = path(); var i = p.indexOf(S.screen); var n = p.length;
-  var pct = Math.max(4, Math.round(((i + 1) / n) * 100));
-  return '<div class="lc-progress" role="progressbar" aria-valuemin="1" aria-valuemax="' + n + '" aria-valuenow="' + (i + 1) + '">' +
-    '<div class="lc-progress-top"><span>' + t('step') + ' ' + (i + 1) + ' ' + t('of') + ' ' + n + '</span><span>' + pct + '%</span></div>' +
+  var n = STEPS.length, k = STEPS.indexOf(S.screen), isResult = S.screen === 'result';
+  var pos = isResult ? 5.5 : k + 1; // result sits between question 5 and 6
+  var pct = Math.max(4, Math.round((pos / n) * 100));
+  var label = isResult ? t('estReady') : t('step') + ' ' + (k + 1) + ' ' + t('of') + ' ' + n;
+  return '<div class="lc-progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + n + '" aria-valuenow="' + Math.floor(pos) + '">' +
+    '<div class="lc-progress-top"><span>' + label + '</span><span>' + pct + '%</span></div>' +
     '<div class="lc-progress-track"><div class="lc-progress-fill" style="width:' + pct + '%"></div></div></div>';
 }
 function navHtml(opts) {
@@ -509,18 +505,15 @@ function screenHtml(id) {
   switch (id) {
     case 'age': return qHead('ageQ', 'ageWhy') + optList('age', t('ageOpts'), function (v) { return S.age_range === v; }, 'lc-opts-5') + navHtml();
     case 'who': return qHead('whoQ', 'whoWhy') + optList('who', t('whoOpts'), function (v) { return S.protecting === v; }, 'lc-opts-tiles') + navHtml();
-    case 'zip': return qHead('zipQ', 'zipWhy') + '<div class="lc-field lc-field-zip"><input id="lc-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="' + esc(t('zipPh')) + '" value="' + esc(S.zip) + '" aria-label="ZIP"></div><p class="lc-err" hidden>' + esc(t('zipErr')) + '</p>' + navHtml();
-    case 'child': return qHead('childQ', 'childWhy') + optList('child', t('childOpts'), function (v) { return S.youngest_child_age === Number(v); }, 'lc-opts-2col') + navHtml();
     case 'income': return qHead('incomeQ', 'incomeWhy') + optList('income', t('incomeOpts'), function (v) { return !S.income_custom && S.income === Number(v); }) +
       customHtml('income', S.income_custom, S.income_custom ? S.income : '', t('exactPh')) + navHtml();
     case 'debt': return qHead('debtQ', 'debtWhy') + optList('debt', t('debtOpts'), function (v) { return S.debt_set && !S.debt_custom && S.mortgage_balance === Number(v); }) +
       customHtml('debt', S.debt_custom, S.debt_custom ? S.mortgage_balance : '', t('debtPh')) + navHtml();
     case 'cov': return qHead('covQ', 'covWhy') + optList('cov', t('covOpts'), function (v) { return String(S.existing_choice) === String(v); }) + navHtml({ nextLabel: t('seeResult') });
     case 'result': return resultHtml();
-    case 'pre': return '<div class="lc-pre"><div class="lc-pre-ico" aria-hidden="true">🩺</div><h2 class="lc-q" tabindex="-1">' + esc(t('preQ')) + '</h2><p class="lc-why">' + esc(t('preSub')) + '</p></div>' + navHtml({ nextLabel: t('preCta').replace(' →', '') });
-    case 'dob': return dobHtml();
-    case 'sex': return qHead('sexQ', 'sexWhy') + optList('sex', t('sexOpts'), function (v) { return S.sex === v; }, 'lc-opts-2col') + navHtml();
-    case 'tob': return qHead('tobQ', 'tobWhy') + optList('tob', t('tobOpts'), function (v) { return S.tobacco !== null && S.tobacco_type === v; }) + navHtml();
+    case 'st': return qHead('stQ', 'stWhy') +
+      '<p class="lc-grp">' + esc(t('sexQ')) + '</p>' + optList('sex', t('sexOpts'), function (v) { return S.sex === v; }, 'lc-opts-row') +
+      '<p class="lc-grp">' + esc(t('tobQ')) + '</p>' + optList('tob', t('tobOpts'), function (v) { return S.tobacco !== null && (S.tobacco ? 'yes' : 'none') === v; }, 'lc-opts-row') + navHtml();
     case 'health': return qHead('healthQ', 'healthWhy') + optList('health', t('healthOpts'), function (v) { return S.conditions.indexOf(v) >= 0; }) + navHtml();
     case 'gate': return gateHtml();
     case 'rate': return rateHtml();
@@ -567,29 +560,13 @@ function resultHtml() {
     '<p class="lc-disc">' + esc(t('resultDisc')) + '</p></div>';
   return h + navHtml({ noNext: true });
 }
-function dobRange() {
-  var now = new Date().getFullYear();
-  var r = AGE_RANGES[S.age_range] || [18, 80];
-  return { from: now - r[1] - 1, to: now - r[0] };
-}
-function dobHtml() {
-  var r = dobRange(); var years = []; for (var y = r.to; y >= r.from; y--) years.push(y);
-  var sel = function (id, label, opts, cur) {
-    return '<label class="lc-sel"><span>' + esc(label) + '</span><select id="' + id + '"><option value="">' + esc(t('select')) + '</option>' +
-      opts.map(function (o) { return '<option value="' + o[0] + '"' + (String(cur) === String(o[0]) ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('') + '</select></label>';
-  };
-  var days = []; for (var d = 1; d <= 31; d++) days.push([d, d]);
-  return qHead('dobQ', 'dobWhy') + '<div class="lc-dob">' +
-    sel('lc-dob-m', t('month'), t('months').map(function (m, i) { return [i + 1, m]; }), S.dob_m) +
-    sel('lc-dob-d', t('day'), days, S.dob_d) +
-    sel('lc-dob-y', t('year'), years.map(function (y) { return [y, y]; }), S.dob_y) + '</div>' + navHtml();
-}
 function gateHtml() {
   return '<div class="lc-gate"><div class="lc-gate-ico" aria-hidden="true">✅</div>' + '<h2 class="lc-q" tabindex="-1">' + esc(t('gateQ')) + '</h2><p class="lc-why">' + esc(t('gateSub')) + '</p>' +
     '<form id="lc-gate-form" novalidate>' +
     '<div class="lc-row2"><label class="lc-lbl">' + esc(t('fname')) + '<input id="lc-fname" name="first_name" type="text" autocomplete="given-name" value="' + esc(S.fname) + '" required></label>' +
     '<label class="lc-lbl">' + esc(t('phone')) + '<input id="lc-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="' + esc(t('phonePh')) + '" value="' + esc(S.phone) + '" required></label></div>' +
-    '<label class="lc-lbl">' + esc(t('email')) + '<input id="lc-email" name="email" type="email" autocomplete="email" placeholder="' + esc(t('emailPh')) + '" value="' + esc(S.email) + '"></label>' +
+    '<div class="lc-row2"><label class="lc-lbl">' + esc(t('zipLbl')) + '<input id="lc-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="' + esc(t('zipPh')) + '" value="' + esc(S.zip) + '" required></label>' +
+    '<label class="lc-lbl">' + esc(t('email')) + '<input id="lc-email" name="email" type="email" autocomplete="email" placeholder="' + esc(t('emailPh')) + '" value="' + esc(S.email) + '"></label></div>' +
     '<p class="lc-privacy">' + esc(t('privacy')) + ' <a href="' + t('privacyHref') + '">' + esc(t('privacyLink')) + '</a></p>' +
     '<div class="lc-consent"><label><input id="lc-consent" type="checkbox"' + (S.consent ? ' checked' : '') + '> <span>' + esc(t('consentShort')) + '</span></label>' +
     '<button type="button" class="lc-link lc-consent-toggle" data-act="consent">' + esc(t('consentView')) + '</button>' +
@@ -613,7 +590,7 @@ function rateHtml() {
     '<p class="lc-rate-age">' + esc(t('rateAge')) + '</p>' +
     '<div class="lc-big-lbl">' + esc(tf('rateFor', { amt: money(S.recommended) })) + '</div>' +
     '<p class="lc-next">' + esc(tf('rateNext', { name: S.fname })) + '</p>' +
-    callBtns + '<a class="lc-btn lc-btn-wa lc-btn-wide" href="' + waHref('waRate', { age: S.age, amt: money(S.recommended), low: low, high: high }) + '" target="_blank" rel="noopener" data-wa="rate">' + waIcon() + esc(t('waCta')) + '</a></div>' +
+    callBtns + '<a class="lc-btn lc-btn-wa lc-btn-wide" href="' + waHref('waRate', { age: AGE_LABEL[S.age_range] || '', amt: money(S.recommended), low: low, high: high }) + '" target="_blank" rel="noopener" data-wa="rate">' + waIcon() + esc(t('waCta')) + '</a></div>' +
     '<p class="lc-disc">' + esc(t('rateDisc')) + '</p></div>';
 }
 function waIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M12.04 2C6.5 2 2 6.48 2 12c0 1.77.46 3.45 1.28 4.9L2 22l5.25-1.38A9.96 9.96 0 0 0 12.04 22C17.56 22 22 17.52 22 12S17.56 2 12.04 2zm5.8 14.13c-.24.68-1.43 1.32-1.97 1.37-.5.05-.98.24-3.3-.69-2.8-1.1-4.56-3.96-4.7-4.15-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.56.8 1.93.87 2.07.07.14.12.3.02.48-.09.18-.14.3-.27.45-.14.16-.29.36-.41.48-.14.13-.28.28-.12.55.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg>'; }
@@ -631,9 +608,9 @@ function render() {
 /* ---------- answers ---------- */
 function choose(q, v) {
   switch (q) {
-    case 'age': S.age_range = v; if (S.dob && !needsDob()) { S.dob = ''; S.dob_m = S.dob_d = S.dob_y = ''; } if (!needsDob()) S.age = AGE_RANGES[v][0]; else if (!S.dob) S.age = 0; break;
+    case 'age': S.age_range = v; S.age = REP_AGE[v]; S.dob = ''; break;
+    case 'age_unused': break;
     case 'who': applyWho(v); break;
-    case 'child': S.youngest_child_age = Number(v); S.child_count = S.child_count || 1; break;
     case 'income': S.income = Number(v); S.income_custom = false; break;
     case 'debt': S.mortgage_balance = Number(v); S.other_debt = 0; S.debt_custom = false; S.debt_set = true; break;
     case 'cov':
@@ -644,14 +621,8 @@ function choose(q, v) {
       else { S.existing_coverage = Number(v); S.existing_unknown = false; }
       break;
     case 'sex': S.sex = v; break;
-    case 'tob': S.tobacco = v !== 'none'; S.tobacco_type = v; break;
-    case 'health':
-      if (v === 'none') S.conditions = S.conditions.indexOf('none') >= 0 ? [] : ['none'];
-      else {
-        S.conditions = S.conditions.filter(function (c) { return c !== 'none'; });
-        var i = S.conditions.indexOf(v); if (i >= 0) S.conditions.splice(i, 1); else S.conditions.push(v);
-      }
-      break;
+    case 'tob': S.tobacco = v === 'yes'; S.tobacco_type = v === 'yes' ? 'yes' : 'none'; break;
+    case 'health': S.conditions = [v]; break;
   }
   if (!S.started) { S.started = true; track('calc_start', {}); }
   save();
@@ -660,20 +631,6 @@ function choose(q, v) {
     render();
     setTimeout(function () { if (S.screen === q || (q === 'cov' && S.screen === 'cov')) next(); }, 260);
   } else render();
-}
-function readDob() {
-  var m = document.getElementById('lc-dob-m').value, d = document.getElementById('lc-dob-d').value, y = document.getElementById('lc-dob-y').value;
-  S.dob_m = m; S.dob_d = d; S.dob_y = y;
-  if (!m || !d || !y) { S.dob = ''; S.age = 0; save(); return; }
-  var dob = new Date(+y, +m - 1, +d), now = new Date();
-  var age = now.getFullYear() - dob.getFullYear();
-  var md = now.getMonth() - dob.getMonth();
-  if (md < 0 || (md === 0 && now.getDate() < dob.getDate())) age--;
-  S.dob = y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
-  S.age = age;
-  // The exact birthday wins over the tapped range (keeps the range consistent for the agent)
-  for (var k in AGE_RANGES) { if (age >= AGE_RANGES[k][0] && (age <= AGE_RANGES[k][1] || k === '75+')) { S.age_range = k; break; } }
-  save();
 }
 function syncNextState() {
   var b = ROOT.querySelector('[data-act="next"]');
@@ -724,7 +681,7 @@ function buildPayload() {
       life_calc_zip: S.zip,
       life_calc_income: S.income,
       life_calc_dependents: S.dependents.join(','),
-      life_calc_youngest_age: S.youngest_child_age,
+      life_calc_youngest_age: '', life_calc_years_support: S.years_to_replace,
       life_calc_debt_total: S.mortgage_balance,
       life_calc_existing_coverage: S.existing_coverage,
       life_calc_existing_unknown: S.existing_unknown,
@@ -765,10 +722,11 @@ function submitGate(ev) {
   var err = document.getElementById('lc-gate-err');
   var f = document.getElementById('lc-fname').value.trim();
   var p = document.getElementById('lc-phone').value.trim();
+  var z = document.getElementById('lc-zip').value.replace(/\D/g, '').slice(0, 5);
   var e = document.getElementById('lc-email').value.trim();
   var c = document.getElementById('lc-consent').checked;
-  S.fname = f; S.phone = p; S.email = e; S.consent = c; save();
-  var msg = !f ? t('errName') : !validPhone(p) ? t('errPhone') : (e && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) ? t('errEmail') : !c ? t('errConsent') : '';
+  S.fname = f; S.phone = p; S.zip = z; S.email = e; S.consent = c; save();
+  var msg = !f ? t('errName') : !validPhone(p) ? t('errPhone') : !/^\d{5}$/.test(z) ? t('errZip') : (e && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) ? t('errEmail') : !c ? t('errConsent') : '';
   if (msg) { err.textContent = msg; err.hidden = false; return; }
   err.hidden = true;
   getRateClass(); calcRate();
@@ -829,14 +787,13 @@ ROOT.addEventListener('click', function (e) {
 });
 ROOT.addEventListener('input', function (e) {
   var id = e.target.id;
-  if (id === 'lc-zip') { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 5); S.zip = e.target.value; var er = ROOT.querySelector('.lc-err'); if (er && answered('zip')) er.hidden = true; }
+  if (id === 'lc-zip') { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 5); S.zip = e.target.value; return; }
   else if (id === 'lc-custom-income') { var v = parseInt(e.target.value.replace(/\D/g, ''), 10) || 0; S.income = Math.max(0, v); S.income_custom = true; }
   else if (id === 'lc-custom-debt') { var dv = parseInt(e.target.value.replace(/\D/g, ''), 10); S.mortgage_balance = Math.max(0, dv || 0); S.other_debt = 0; S.debt_custom = true; S.debt_set = !isNaN(dv); }
   else return;
   save(); syncNextState();
 });
-ROOT.addEventListener('change', function (e) { if (/^lc-dob-/.test(e.target.id)) { readDob(); syncNextState(); } });
-ROOT.addEventListener('keydown', function (e) { if (e.key === 'Enter' && (e.target.id === 'lc-zip' || /^lc-custom-/.test(e.target.id))) { e.preventDefault(); next(); } });
+ROOT.addEventListener('keydown', function (e) { if (e.key === 'Enter' && /^lc-custom-/.test(e.target.id)) { e.preventDefault(); next(); } });
 ROOT.addEventListener('submit', function (e) { if (e.target.id === 'lc-gate-form') submitGate(e); });
 window.addEventListener('pagehide', function () {
   if (S.started && !alreadySent()) track('calc_dropoff', { last_step: S.screen, transport_type: 'beacon' });
@@ -859,6 +816,7 @@ var FROM_H = {
   if (hl && h1) h1.textContent = hl;
   if (key === 'business') { var lead = document.getElementById('lc-lead'); if (lead) lead.textContent += LANG === 'es' ? ' Nota: si es para cobertura de persona clave o acuerdo de compra-venta, menciónelo a su agente.' : ' Note: if this is for key-person or buy-sell coverage, mention that to your agent — it may involve different amounts.'; }
 })();
+if (path().indexOf(S.screen) < 0) S.screen = 'age';
 if (S.screen === 'rate' && !alreadySent()) S.screen = 'gate';
 if (S.screen === 'result' || S.screen === 'rate') computeCoverage();
 render();

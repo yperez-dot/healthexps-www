@@ -124,3 +124,6 @@
 .lc-est{margin:14px auto 0;max-width:560px;background:#f6f1fb;border-radius:10px;padding:10px 14px}
 .lc-est-line{font-size:18px;font-weight:700;color:#241a30;margin:0}
 .lc-est-note{font-size:13px;color:#5a5068;margin:4px 0 0}
+.lc-grp{font-size:15px;font-weight:700;margin:18px 0 8px}
+.lc-opts-row{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.lc-opts-row .lc-opt{min-height:46px;padding:10px 14px}
