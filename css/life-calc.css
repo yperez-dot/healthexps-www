@@ -48,8 +48,8 @@
 .lc-opts-tiles .lc-check{position:absolute;top:8px;right:8px}
 .lc-ico{font-size:28px;line-height:1}
 .lc-field{display:flex;align-items:center;gap:8px;margin-top:10px}
-.lc-field input,.lc-lbl input,.lc-sel select{width:100%;font:inherit;font-size:16px;color:var(--lc-ink);background:#fff;border:1.5px solid #ddd0ea;border-radius:10px;padding:12px 14px;min-width:0}
-.lc-field input:focus,.lc-lbl input:focus,.lc-sel select:focus{outline:none;border-color:var(--lc-purple);box-shadow:0 0 0 3px rgba(69,32,104,.15)}
+.lc-field input,.lc-lbl input,.lc-sel select,.lc-sel input{width:100%;font:inherit;font-size:16px;color:var(--lc-ink);background:#fff;border:1.5px solid #ddd0ea;border-radius:10px;padding:12px 14px;min-width:0}
+.lc-field input:focus,.lc-lbl input:focus,.lc-sel select:focus,.lc-sel input:focus{outline:none;border-color:var(--lc-purple);box-shadow:0 0 0 3px rgba(69,32,104,.15)}
 .lc-field-zip input{max-width:220px;font-size:20px;letter-spacing:.08em}
 .lc-prefix{font-weight:700;color:var(--lc-muted)}
 .lc-link{background:none;border:0;padding:0;margin:12px 0 0;font:inherit;font-size:15px;font-weight:600;color:var(--lc-purple);text-decoration:underline;cursor:pointer}
@@ -133,3 +133,50 @@
 
 /* gate: first + last name stay side by side on mobile (checked at 390) */
 @media (max-width:900px){.lc-row-names{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}}
+
+/* SEO text below the calculator (EN): calm, secondary — scoped to .lc-seo */
+.lc-seo{max-width:720px;margin:0 auto;padding:88px 24px 48px}
+.lc-seo h2{font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:17px;line-height:1.35;color:#6b6178;margin:0 0 10px}
+.lc-seo p{font-size:15px;color:#6f667a;line-height:1.7;margin:0 0 10px}
+.lc-seo strong{font-weight:600}
+.lc-seo a{color:#5a4a70;font-weight:500}
+.lc-seo p:last-child{margin-bottom:0}
+@media (max-width:900px){.lc-seo{padding:64px 18px 36px}.lc-seo h2{font-size:16px}}
+/* multi-select "who" cards + exact-amount income/debt inputs */
+.lc-multi-hint{font-size:13px;color:var(--lc-muted);margin:-6px 0 10px}
+.lc-opts-multi .lc-check{border-radius:6px}
+.lc-opts-multi .lc-opt{border-width:1.5px}
+.lc-opts-multi .lc-opt.is-sel{border-color:var(--lc-purple);background:#efe6f8;box-shadow:inset 0 0 0 1px var(--lc-purple)}
+.lc-opts-tiles .lc-opt{min-height:64px}
+.lc-field-money{max-width:320px;margin-top:4px}
+.lc-field-money input{font-size:18px;font-weight:600}
+.lc-none-row{margin-top:12px}
+.lc-opt-none{display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:8px 16px}
+/* result: calm, collapsed breakdown */
+.lc-result .lc-actions{margin:18px 0 26px}
+.lc-how{border-top:1px solid #f0e8f6;padding-top:12px}
+.lc-how-sum{cursor:pointer;font-size:14px;font-weight:600;color:var(--lc-purple);list-style:none;display:inline-flex;align-items:center;gap:6px}
+.lc-how-sum::-webkit-details-marker{display:none}
+.lc-how-sum::before{content:"▸";font-size:12px;transition:transform .15s}
+.lc-how[open] .lc-how-sum::before{transform:rotate(90deg)}
+.lc-table-calm{margin-top:8px;font-size:13.5px;color:#6b6178}
+.lc-table-calm td{padding:5px 8px;border-bottom:1px solid #f4eef8}
+.lc-table-calm td:last-child{font-weight:500;color:#5a5068}
+.lc-table-calm tr.is-sub td{background:transparent;font-weight:600}
+.lc-table-calm tr.is-total td{background:#f8f4fb;font-weight:600;color:#5a3a7a}
+.lc-table-calm small{font-size:12px}
+.lc-restart-sm{margin:14px 0 0;font-size:13px}
+.lc-restart-sm .lc-link{font-size:13px}
+.lc-disc-sm{font-size:12px;color:#8a8194;margin:8px 0 0}
+/* step transitions: forward = out to the left / in from the right; Back reverses. Transform + opacity only. */
+.lc-card.lc-anim{overflow:hidden}
+.lc-screen.lc-out-fwd{opacity:0;transform:translateX(-14px);transition:opacity .15s ease-in,transform .15s ease-in}
+.lc-screen.lc-out-back{opacity:0;transform:translateX(14px);transition:opacity .15s ease-in,transform .15s ease-in}
+.lc-screen.lc-in-fwd{opacity:0;transform:translateX(18px)}
+.lc-screen.lc-in-back{opacity:0;transform:translateX(-18px)}
+.lc-screen.lc-in-fwd.lc-in-on,.lc-screen.lc-in-back.lc-in-on{opacity:1;transform:translateX(0);transition:opacity .22s ease-out,transform .22s ease-out}
+.lc-screen:focus{outline:none}
+@media (prefers-reduced-motion: reduce){
+  .lc-screen,.lc-card,.lc-progress-fill{transition:none!important}
+  .lc-screen.lc-out-fwd,.lc-screen.lc-out-back,.lc-screen.lc-in-fwd,.lc-screen.lc-in-back{opacity:1;transform:none}
+}
