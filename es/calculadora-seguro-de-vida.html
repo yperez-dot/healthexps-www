@@ -828,9 +828,9 @@ details[open] .why-we-ask-chevron { transform:rotate(180deg); }
   color: #452068; background: #f4f0fa; border-radius: 6px; padding: 2px 7px;
 }
 </style>
-<link rel="stylesheet" href="/css/life-calc.css?v=8">
+<link rel="stylesheet" href="/css/life-calc.css?v=9">
 </head>
-<body>
+<body class="lc-focus">
 <div style="font-family: Inter, sans-serif; color: #241a30; background: #fff;">
 
 <!-- Utility bar -->
@@ -907,6 +907,11 @@ details[open] .why-we-ask-chevron { transform:rotate(180deg); }
 </nav>
 
 <!-- Calculadora de seguro de vida v3 (motor compartido: /js/life-calc.js) -->
+<header class="lc-top">
+  <a class="lc-top-logo" href="/es/"><img src="/images/logo.webp" alt="The Health Experts Insurance" width="456" height="143"></a>
+  <div class="lc-top-right"><span class="lc-top-help">&iquest;Necesita ayuda?</span><a class="lc-top-tel" href="tel:+18003806821">1-800-380-6821</a><a class="lc-top-lang" href="/life-insurance-calculator/" hreflang="en" lang="en">EN</a></div>
+</header>
+
 <section class="lc" id="lc" data-lang="es" aria-label="Calculadora de seguro de vida">
   <div class="lc-grid">
     <div class="lc-intro-top">
@@ -923,6 +928,7 @@ details[open] .why-we-ask-chevron { transform:rotate(180deg); }
 
 
 <p class="lc-note-band">Las tarifas mostradas son primas mensuales estimadas solo para fines ilustrativos. Las tarifas reales varían según asegurador, historial de salud, edad y monto de cobertura. Ninguna tarifa está garantizada hasta que se emita una póliza. Comuníquese con un agente licenciado para su cotización exacta.</p>
+<p class="lc-legal">&copy; 2026 The Health Experts Insurance &middot; <a href="/es/privacidad">Pol&iacute;tica de Privacidad y T&eacute;rminos</a> &middot; <a href="tel:+18003806821">1-800-380-6821</a></p>
 
 <!-- FOOTER -->
 <div id="site-footer" style="background: #fff; color: #241a30; padding: 56px 56px 24px; border-top: 1px solid #ece5f0;">
@@ -975,7 +981,7 @@ details[open] .why-we-ask-chevron { transform:rotate(180deg); }
 <button id="scrollToTop" aria-label="Back to top"></button>
 
 
-<script src="/js/life-calc.js?v=8" defer></script>
+<script src="/js/life-calc.js?v=9" defer></script>
 <script>
 // === SCROLL TO TOP ===
 (function() {

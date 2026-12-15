@@ -650,7 +650,7 @@ function moneyHtml(name, val, ph, none) {
   return '<div class="lc-money">' +
     '<div class="lc-money-top"><button type="button" class="lc-money-big' + (answeredAny ? '' : ' is-empty') + '" data-act="type-' + name + '" aria-label="' + esc(t('tapToType')) + '"><span id="lc-money-num-' + name + '">' + (answeredAny ? esc(sliderLabel(n)) : '$0') + '</span><span class="lc-money-pen" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span></button>' +
     '<p class="lc-money-hint">' + esc(t('tapToType')) + '</p></div>' +
-    '<input class="lc-slider" id="lc-slider-' + name + '" type="range" min="0" max="' + SLIDER_MAX + '" step="5000" value="' + Math.min(n, SLIDER_MAX) + '" aria-label="' + esc(t('sliderLbl')) + '" aria-valuetext="' + esc(sliderLabel(n)) + '">' +
+    '<input class="lc-slider" id="lc-slider-' + name + '" type="range" min="0" max="' + SLIDER_MAX + '" step="5000" value="' + Math.min(n, SLIDER_MAX) + '" style="--lc-fill:' + (Math.min(n, SLIDER_MAX) / SLIDER_MAX * 100) + '%" aria-label="' + esc(t('sliderLbl')) + '" aria-valuetext="' + esc(sliderLabel(n)) + '">' +
     '<div class="lc-slider-ends" aria-hidden="true"><span>$0</span><span>$1M+</span></div>' +
     '<div class="lc-field lc-field-money" id="lc-type-' + name + '" hidden><span class="lc-prefix">$</span><input id="lc-custom-' + name + '" type="text" inputmode="numeric" pattern="[0-9,]*" autocomplete="off" maxlength="10" aria-label="' + esc(ph) + '" placeholder="' + esc(ph) + '" value="' + esc(answeredAny && !none ? fmtMoneyInput(n) : (none ? '0' : '')) + '"></div>' +
     '<div class="lc-none-row"><button type="button" class="lc-opt lc-opt-none' + (none ? ' is-sel' : '') + '" aria-pressed="' + none + '" data-q="' + name + '" data-v="0"><span class="lc-opt-l">' + esc(t('noneZero')) + '</span><span class="lc-check" aria-hidden="true">✓</span></button></div>' +
@@ -658,7 +658,7 @@ function moneyHtml(name, val, ph, none) {
 }
 function setMoneyUI(name, n, answeredAny) {
   var num = ROOT.querySelector('#lc-money-num-' + name); if (num) { num.textContent = answeredAny ? sliderLabel(n) : '$0'; num.parentNode.classList.toggle('is-empty', !answeredAny); }
-  var sl = ROOT.querySelector('#lc-slider-' + name); if (sl) { sl.value = Math.min(n, SLIDER_MAX); sl.setAttribute('aria-valuetext', sliderLabel(n)); }
+  var sl = ROOT.querySelector('#lc-slider-' + name); if (sl) { sl.value = Math.min(n, SLIDER_MAX); sl.style.setProperty('--lc-fill', (Math.min(n, SLIDER_MAX) / SLIDER_MAX * 100) + '%'); sl.setAttribute('aria-valuetext', sliderLabel(n)); }
 }
 function midHtml() {
   var steps = t('midSteps');
