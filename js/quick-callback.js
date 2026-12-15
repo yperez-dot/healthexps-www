@@ -20,6 +20,7 @@
   var T = {
     en: {
       first: 'First name',
+      last: 'Last name',
       phone: 'Phone',
       email: 'Email (optional)',
       button: 'Request a callback',
@@ -31,6 +32,7 @@
       consentFull:
         "By providing your phone number and checking this box, you authorize The Health Experts Insurance, its agents, and representatives to contact you via phone, text, email, or other electronic means at the number you provided, even if that number is on the National Do Not Call Registry. Standard message and data rates apply. You understand you're not required to agree to this to purchase services, and you can revoke this consent at any time.",
       errFirst: 'Please enter your first name.',
+      errLast: 'Please enter your last name.',
       errPhone: 'Please enter a valid 10-digit US phone number.',
       errEmail: 'Please enter a valid email, or leave it blank.',
       errConsent: 'Please check the consent box so we can call you.',
@@ -43,6 +45,7 @@
     },
     es: {
       first: 'Nombre',
+      last: 'Su apellido',
       phone: 'Teléfono',
       email: 'Correo electrónico (opcional)',
       button: 'Solicitar una llamada',
@@ -54,6 +57,7 @@
       consentFull:
         'Al proporcionar su número de teléfono y marcar esta casilla, autoriza a The Health Experts Insurance, sus agentes y representantes a contactarle por teléfono, mensaje de texto, correo electrónico u otros medios electrónicos al número proporcionado, incluso si ese número está en el Registro Nacional de No Llamar. Se aplican tarifas estándar de mensajes y datos. Entiende que no está obligado/a a aceptar esto para adquirir servicios, y puede revocar este consentimiento en cualquier momento.',
       errFirst: 'Por favor escriba su nombre.',
+      errLast: 'Por favor escriba su apellido.',
       errPhone: 'Por favor escriba un número de teléfono de EE. UU. válido de 10 dígitos.',
       errEmail: 'Por favor escriba un correo válido, o déjelo en blanco.',
       errConsent: 'Por favor marque la casilla de consentimiento para que podamos llamarle.',
@@ -73,8 +77,8 @@
     '.qc p{opacity:1;max-width:none;line-height:1.5;margin-left:0;margin-right:0}' +
     '.qc .qc-title{font-size:18px;font-weight:700;color:#452068;margin:0 0 4px;line-height:1.3}' +
     '.qc .qc-sub{font-size:15px;margin:0 0 12px;color:#3a2f47}' +
-    '.qc-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}' +
-    '.qc-field{display:flex;flex-direction:column;gap:3px;margin-bottom:10px}' +
+    '.qc-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:10px}' +
+    '.qc-field{display:flex;flex-direction:column;gap:3px;margin-bottom:10px;min-width:0}' +
     '.qc-row .qc-field{margin-bottom:0}' +
     '.qc label.qc-lab{font-size:14px;font-weight:700;color:#452068}' +
     '.qc input[type=text],.qc input[type=tel],.qc input[type=email]{width:100%;height:44px;padding:0 12px;border:2px solid #e0d6ee;border-radius:10px;font-size:16px;font-family:inherit;color:#1a1a1a;background:#fff}' +
@@ -93,7 +97,7 @@
     '.qc .qc-ok p.qc-alt{font-size:14px;font-weight:400;color:#3a2f47;margin:0}' +
     '.qc-ok a{color:#452068;font-weight:700;text-decoration:underline}' +
     '.qc-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}' +
-    '@media(max-width:480px){.qc{padding:16px 14px 14px;margin-left:0;margin-right:0}.qc-row{grid-template-columns:1fr}.qc-row .qc-field{margin-bottom:10px}}';
+    '@media(max-width:480px){.qc{padding:16px 14px 14px;margin-left:0;margin-right:0}}';
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -134,9 +138,11 @@
       '<div class="qc-row">' +
       '<div class="qc-field"><label class="qc-lab" for="' + id + '-first">' + esc(t.first) + '</label>' +
       '<input type="text" id="' + id + '-first" name="first_name" autocomplete="given-name"></div>' +
+      '<div class="qc-field"><label class="qc-lab" for="' + id + '-last">' + esc(t.last) + '</label>' +
+      '<input type="text" id="' + id + '-last" name="last_name" autocomplete="family-name"></div>' +
+      '</div>' +
       '<div class="qc-field"><label class="qc-lab" for="' + id + '-phone">' + esc(t.phone) + '</label>' +
       '<input type="tel" id="' + id + '-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(305) 000-0000"></div>' +
-      '</div>' +
       '<div class="qc-field"><label class="qc-lab" for="' + id + '-email">' + esc(t.email) + '</label>' +
       '<input type="email" id="' + id + '-email" name="email" autocomplete="email"></div>' +
       '<label class="qc-consent"><input type="checkbox" id="' + id + '-consent"> <span>' + esc(t.consentShort) + '</span></label>' +
@@ -149,6 +155,7 @@
 
     var form = root.querySelector('form');
     var first = root.querySelector('#' + id + '-first');
+    var last = root.querySelector('#' + id + '-last');
     var phone = root.querySelector('#' + id + '-phone');
     var email = root.querySelector('#' + id + '-email');
     var consent = root.querySelector('#' + id + '-consent');
@@ -181,9 +188,11 @@
       if (sending) return;
       clearErr();
       var name = first.value.trim();
+      var lname = last.value.trim();
       var ph = phone.value.trim();
       var em = email.value.trim();
       if (!name) return showErr(t.errFirst), first.focus();
+      if (!lname) return showErr(t.errLast), last.focus();
       if (!validPhone(ph)) return showErr(t.errPhone), phone.focus();
       if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return showErr(t.errEmail), email.focus();
       if (!consent.checked) return showErr(t.errConsent), consent.focus();
@@ -196,6 +205,8 @@
       if (lang === 'es') tags.push('spanish-lead');
       var payload = {
         first_name: name,
+        last_name: lname,
+        lastName: lname,
         phone: ph,
         email: em,
         looking_for: lookingFor,
