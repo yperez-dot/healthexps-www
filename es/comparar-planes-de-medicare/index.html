@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script src="/js/form-spam-guard.js"></script>
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8">
 <link rel="stylesheet" href="/css/global.css">
@@ -383,6 +384,7 @@ h1,h2,.section-title{font-family:Poppins,sans-serif;}
  <button class="quiz-restart" onclick="restartQuiz()">Empezar de nuevo</button>
  </div>
  </div>
+ <div class="qc" id="quick-callback" data-lang="es" data-source="Comparar Planes Llamada (ES)" data-looking-for="Comparar planes de Medicare" data-title="¿Quiere que un agente con licencia le explique su resultado?" data-sub="Déjenos su nombre y teléfono y le llamaremos. Gratis y sin compromiso." style="max-width:640px;margin:16px 0 0"></div>
  </div>
 </section>
 
@@ -447,6 +449,7 @@ h1,h2,.section-title{font-family:Poppins,sans-serif;}
  <a href="https://wa.me/13054646888" class="btn-cta-wa" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{'page':window.location.pathname})">WhatsApp</a>
  <a href="tel:18003806821" class="btn-outline-white">1-800-380-6821</a>
  </div>
+ <p style="margin:18px 0 0;font-size:15px"><a href="#quick-callback" style="color:#fff;text-decoration:underline">O solicite una llamada</a></p>
  </div>
 </section>
 
@@ -615,5 +618,6 @@ function restartQuiz() {
 </script>
 
 <script src="/js/mobile-nav-accordion.js?v=1" defer></script>
+<script src="/js/quick-callback.js" defer></script>
 </body>
 </html>
