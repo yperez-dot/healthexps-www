@@ -14,13 +14,18 @@ const ROOT = path.join(__dirname, "..");
 function extract(html) {
   const start = html.indexOf("function buildEmailHtml()");
   assert.ok(start !== -1, "buildEmailHtml() is defined");
-  const end = html.indexOf("async function submitToGHL", start);
-  assert.ok(end !== -1, "buildEmailHtml sits before submitToGHL");
+  const end = html.indexOf("/* --- end verbatim --- */", start);
+  assert.ok(end !== -1, "buildEmailHtml sits in the verbatim block");
   return html.slice(start, end);
 }
 
-const enSrc = extract(fs.readFileSync(path.join(ROOT, "life-insurance-calculator.html"), "utf8"));
-const esSrc = extract(fs.readFileSync(path.join(ROOT, "es/calculadora-seguro-de-vida.html"), "utf8"));
+// v3: both pages share one engine (js/life-calc.js); its buildEmailHtml handles EN + ES.
+const engineSrc = extract(fs.readFileSync(path.join(ROOT, "js/life-calc.js"), "utf8"));
+for (const f of ["life-insurance-calculator.html", "es/calculadora-seguro-de-vida.html"]) {
+  assert.ok(fs.readFileSync(path.join(ROOT, f), "utf8").includes('src="/js/life-calc.js'), f + " loads the shared engine");
+}
+const enSrc = engineSrc;
+const esSrc = engineSrc;
 
 function render(fnSrc, lang) {
   const ctx = {
