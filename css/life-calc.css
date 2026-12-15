@@ -134,14 +134,6 @@
 /* gate: first + last name stay side by side on mobile (checked at 390) */
 @media (max-width:900px){.lc-row-names{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}}
 
-/* SEO text below the calculator (EN): calm, secondary — scoped to .lc-seo */
-.lc-seo{max-width:720px;margin:0 auto;padding:88px 24px 48px}
-.lc-seo h2{font-family:Poppins,system-ui,sans-serif;font-weight:600;font-size:17px;line-height:1.35;color:#6b6178;margin:0 0 10px}
-.lc-seo p{font-size:15px;color:#6f667a;line-height:1.7;margin:0 0 10px}
-.lc-seo strong{font-weight:600}
-.lc-seo a{color:#5a4a70;font-weight:500}
-.lc-seo p:last-child{margin-bottom:0}
-@media (max-width:900px){.lc-seo{padding:64px 18px 36px}.lc-seo h2{font-size:16px}}
 /* multi-select "who" cards + exact-amount income/debt inputs */
 .lc-multi-hint{font-size:13px;color:var(--lc-muted);margin:-6px 0 10px}
 .lc-opts-multi .lc-check{border-radius:6px}
