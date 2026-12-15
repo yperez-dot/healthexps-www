@@ -403,6 +403,14 @@
     ph.parentNode.replaceChild(shareDiv, ph);
   }
 
+  /* Lead gate (js/calc-lead-gate.js) replaces the plain call/WhatsApp box when present. */
+  function hasGate() { return !!g('calcLeadGate'); }
+
+  /* Free result -> lead gate summary. No network here. */
+  function announce(d) {
+    try { document.dispatchEvent(new CustomEvent('thei:calc-result', { detail: d })); } catch (e) { /* ignore */ }
+  }
+
   function showWrap(id, html) {
     var wrap = g(id);
     if (!wrap) return;
@@ -462,11 +470,12 @@
     h += '</div>';
     h += '<div class="warning-box penalty-box"><strong>' + copy.penalty_title + '</strong><br>' + copy.penalty_desc + '</div>';
     h += '<div id="iep-share-ph"></div>';
-    h += ctaBox(copy.cta_title, copy.cta_desc);
+    if (!hasGate()) h += ctaBox(copy.cta_title, copy.cta_desc);
     h += moreLinks();
 
     showWrap('iep-result', h);
     attachShare('iep-share-ph');
+    announce({ window_type: 'iep', window_label: 'Turning 65 (IEP)', window_start: monthName(w1.m, w1.y), window_end: monthName(w7.m, w7.y), birth_month: bm, birth_year: by });
   }
 
   function calcSEP() {
@@ -481,10 +490,11 @@
       h2 += '<div class="result-sub" style="color:#92400e;">' + copy.gep_cov + '</div></div>';
       h2 += '<div class="warning-box penalty-box">' + copy.sep_warning_newmedicare + '</div>';
       h2 += '<div id="sep-share-ph"></div>';
-      h2 += ctaBox(copy.cta_sep_title, copy.cta_sep_desc);
+      if (!hasGate()) h2 += ctaBox(copy.cta_sep_title, copy.cta_sep_desc);
       h2 += moreLinks();
       showWrap('sep-result', h2);
       attachShare('sep-share-ph');
+      announce({ window_type: 'gep', window_label: 'Missed enrollment (GEP)' });
       return;
     }
 
@@ -540,11 +550,12 @@
     h += '<div class="tl-row"><div class="tl-dot warn">!</div><div class="tl-content"><div class="tl-month">' + copy.sep_deadline + ': ' + endLabel + '</div><div class="tl-desc">' + copy.sep_close + '</div><span class="tl-badge warn">' + copy.deadline + '</span></div></div>';
     h += '</div>';
     h += '<div id="sep-share-ph"></div>';
-    h += ctaBox(copy.cta_sep_title, copy.cta_sep_desc);
+    if (!hasGate()) h += ctaBox(copy.cta_sep_title, copy.cta_sep_desc);
     h += moreLinks();
 
     showWrap('sep-result', h);
     attachShare('sep-share-ph');
+    announce({ window_type: 'sep', sep_trigger: sepTrigger, window_label: sepTrigger === 'move' ? 'SEP: moving' : 'SEP: employer coverage ending', window_start: startLabel, window_end: endLabel, days_left: diffDays, coverage_end_month: sm, coverage_end_year: sy });
   }
 
   function populateYears() {

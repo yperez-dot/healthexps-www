@@ -1,0 +1,41 @@
+/* Calculator lead gate — compact, matches site purple (#452068). Never pink on purple. */
+.clg{margin:22px 0 14px;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.clg[hidden]{display:none}
+.clg-card{background:#fff;border:1px solid #e4d9ee;border-radius:14px;padding:20px 22px;box-shadow:0 2px 10px rgba(69,32,104,.06);color:#241a30;max-width:100%;box-sizing:border-box}
+.clg-card *{box-sizing:border-box}
+.clg-kicker{font-size:12.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#6b4a8c;margin:0 0 4px}
+.clg-title{font-family:Poppins,Inter,sans-serif;font-size:20px;line-height:1.3;font-weight:700;color:#2f1550;margin:0 0 6px}
+.clg-sub{font-size:15px;line-height:1.5;color:#4a4051;margin:0 0 14px}
+.clg-q{margin:0 0 12px}
+.clg-qlbl{font-size:14px;font-weight:600;color:#3a2f47;margin:0 0 6px}
+.clg-chips{display:flex;flex-wrap:wrap;gap:6px}
+.clg-chip{font:inherit;font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid #cbb8dc;background:#fff;color:#452068;cursor:pointer;min-height:36px}
+.clg-chip.on{background:#452068;border-color:#452068;color:#fff}
+.clg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.clg-grid3{grid-template-columns:1.2fr 1.2fr .8fr}
+.clg-lbl{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600;color:#3a2f47;min-width:0}
+.clg-lbl input{font:inherit;font-size:16px;font-weight:400;padding:9px 11px;border:1px solid #cbb8dc;border-radius:9px;background:#fff;color:#241a30;width:100%;min-width:0}
+.clg-lbl input:focus{outline:2px solid #452068;outline-offset:1px;border-color:#452068}
+.clg-email{margin-top:10px}
+.clg-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.clg-consent{margin:12px 0 0;font-size:14px;line-height:1.45;color:#3a2f47}
+.clg-consent label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.clg-consent input{margin-top:3px;flex-shrink:0;width:16px;height:16px;accent-color:#452068}
+.clg-link{background:none;border:0;padding:4px 0 0 24px;font:inherit;font-size:13.5px;color:#452068;text-decoration:underline;cursor:pointer}
+.clg-consent-full{margin:6px 0 0 24px;padding:10px 12px;background:#f7f2fb;border-radius:8px;font-size:13px;line-height:1.5;color:#3a2f47}
+.clg-consent-full p{margin:4px 0 0}
+.clg-err{margin:10px 0 0;font-size:14px;color:#b42318;font-weight:600}
+.clg-btn{display:block;width:100%;margin:14px 0 0;padding:12px 16px;border:0;border-radius:10px;background:#452068;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.clg-btn:hover{background:#2f1550}
+.clg-btn[disabled]{opacity:.7;cursor:wait}
+.clg-fine{margin:8px 0 0;font-size:13px;line-height:1.45;color:#5a5068}
+.clg-fine a,.clg-talk a{color:#452068;font-weight:600;text-decoration:underline}
+.clg-talk{margin:12px 0 0;font-size:14px;color:#4a4051}
+.clg-steps{margin:4px 0 0;padding-left:20px;font-size:15px;line-height:1.5;color:#241a30}
+.clg-steps li{margin:0 0 6px}
+.clg-done{border-color:#452068}
+@media (max-width:600px){
+  .clg-card{padding:16px 14px}
+  .clg-title{font-size:18px}
+  .clg-grid,.clg-grid3{grid-template-columns:1fr}
+}
