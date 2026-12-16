@@ -209,7 +209,7 @@ a{text-decoration:none;color:inherit}
     <div class="article-body">
       {{ content | safe }}
     </div>
-    <div class="tpmo-disclaimer">Medicare no ha revisado ni respaldado esta información. No ofrecemos todos los planes disponibles en su área. Actualmente representamos 14 organizaciones que ofrecen 82 productos en su área. Comuníquese con Medicare.gov, 1-800-MEDICARE o su programa SHIP local para obtener información sobre todas sus opciones.</div>
+    {% if not hideInlineMedicareDisclaimer %}<div class="tpmo-disclaimer">Medicare no ha revisado ni respaldado esta información. No ofrecemos todos los planes disponibles en su área. Actualmente representamos 14 organizaciones que ofrecen 82 productos en su área. Comuníquese con Medicare.gov, 1-800-MEDICARE o su programa SHIP local para obtener información sobre todas sus opciones.</div>{% endif %}
   </article>
 </div>
 
