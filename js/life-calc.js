@@ -527,6 +527,7 @@ function scheduleThink(id) {
   if (id !== 'think') return;
   thinkTimer = setTimeout(function () { thinkTimer = null; if (S.screen === 'think') go('result', { noScroll: false }); }, 2300);
 }
+function scrollQuizTop() { try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, 0); } }
 function go(id, opts) {
   opts = opts || {};
   if (!opts.back && S.screen && S.screen !== id) S.history.push(S.screen);
@@ -538,8 +539,10 @@ function go(id, opts) {
   scheduleThink(id);
   save();
   if (!opts.noScroll) {
-    var top = ROOT.getBoundingClientRect().top + window.pageYOffset - 12;
-    if (window.pageYOffset > top) window.scrollTo(0, Math.max(0, top));
+    // v13: every step change starts at the very top, so the progress bar / Back / headline sit fully below the sticky header
+    // (the old target scrolled ROOT - 12px to the viewport top, which tucked the progress bar and Back under the header on mobile)
+    scrollQuizTop();
+    setTimeout(scrollQuizTop, 320); // again after the slide/height transition settles (iOS can keep the old offset)
   }
 }
 function next() {
@@ -830,7 +833,7 @@ function waIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true" width="1
 var renderSeq = 0;
 function reducedMotion() { try { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) { return false; } }
 function focusScreen(card, id) {
-  if (id === 'gate') setTimeout(function () { var f = document.getElementById('lc-fname'); if (f && !f.value && window.innerWidth > 760) f.focus(); }, 30);
+  if (id === 'gate') setTimeout(function () { var f = document.getElementById('lc-fname'); if (f && !f.value && window.innerWidth > 760) f.focus({ preventScroll: true }); }, 30);
   else { var q = card.querySelector('.lc-q'); if (q) q.focus({ preventScroll: true }); else { var h = card.querySelector('.lc-screen'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } }
 }
 function paintScreen(card, id) {
@@ -867,7 +870,7 @@ function render(dir) {
     card.style.height = ''; card.style.transition = ''; card.classList.remove('lc-anim');
     paintScreen(card, id);
     if (dir) focusScreen(card, id);
-    else if (id === 'gate') setTimeout(function () { var f = document.getElementById('lc-fname'); if (f && !f.value && window.innerWidth > 760) f.focus(); }, 30);
+    else if (id === 'gate') setTimeout(function () { var f = document.getElementById('lc-fname'); if (f && !f.value && window.innerWidth > 760) f.focus({ preventScroll: true }); }, 30);
     else { var q = card.querySelector('.lc-q'); if (q && S.history.length) q.focus({ preventScroll: true }); }
     return;
   }

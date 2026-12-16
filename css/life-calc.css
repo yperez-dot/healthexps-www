@@ -501,3 +501,11 @@ body.lc-focus .lc .lc-timeline li:not(:last-child)::after{border-left:2px solid 
   body.lc-focus .lc-grid,body.lc-focus .lc.is-started .lc-grid{max-width:640px}
   body.lc-focus .lc-note-band,body.lc-focus .lc-legal{max-width:640px}
 }
+
+/* ===== v13: top breathing room on Great start!, Almost there! and the loader ===== */
+body.lc-focus .lc .lc-mid-card{padding-top:36px}
+body.lc-focus .lc .lc-think{padding-top:64px}
+@media (max-width:640px){
+  body.lc-focus .lc .lc-mid-card{padding-top:32px}
+  body.lc-focus .lc .lc-think{padding-top:48px}
+}
