@@ -286,9 +286,15 @@ function isFullContactLead(data) {
   return Boolean(first && last && phone);
 }
 
+// Netlify deploy previews / branch deploys of THIS site only (e.g. deploy-preview-185--super-blancmange-6bb737.netlify.app)
+const NETLIFY_SITE_HOST_RE = /^https:\/\/(?:[a-z0-9-]+--)?super-blancmange-6bb737\.netlify\.app(?:\/|$)/;
+
 function isAllowedOrigin(event) {
   const origin = event.headers.origin || '';
   const referer = event.headers.referer || event.headers.referrer || '';
+  if (NETLIFY_SITE_HOST_RE.test(origin) || (!origin && NETLIFY_SITE_HOST_RE.test(referer))) {
+    return true;
+  }
   if (ALLOWED_ORIGINS.some((o) => origin === o || origin.startsWith(o + '/'))) {
     return true;
   }
