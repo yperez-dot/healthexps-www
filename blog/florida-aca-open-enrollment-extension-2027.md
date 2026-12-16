@@ -11,6 +11,8 @@ hreflang_es: /es/blog/extension-inscripcion-abierta-aca-florida-2027/
 
 HealthCare.gov has extended the deadline for Florida residents to choose an ACA Marketplace plan that starts **January 1, 2027**. If you missed the original December 15 deadline, you now have **through December 22, 2026** to select a plan for a January start.
 
+<p><a href="#aca-enrollment-help" class="inline-cta-btn">Get help with 2027 coverage →</a></p>
+
 ## The new dates for Florida
 
 - **December 22, 2026:** Last day to select a Marketplace plan for January 1, 2027 coverage.
@@ -25,6 +27,30 @@ These dates apply to Florida, including Miami-Dade and Broward, and other states
 3. **Select your plan and check your first payment.** Completing an application alone doesn’t enroll you. Confirm the start date, and pay any first premium due directly to the insurance company by its deadline.
 
 Need help comparing options in South Florida? [Contact The Health Experts Insurance](/contact/) to review your [ACA Marketplace options](/aca-plans-miami/) in English or Spanish.
+
+<link rel="stylesheet" href="/css/aca-extension-contact.css">
+<section class="aca-contact lead-magnet" id="aca-enrollment-help" aria-labelledby="aca-enrollment-heading">
+<div class="lead-magnet-copy">
+<span class="aca-kicker">FREE ACA MARKETPLACE HELP</span>
+<h2 id="aca-enrollment-heading">Want help enrolling or renewing?</h2>
+<p>Tell us how to reach you and what you need help with. A licensed Florida broker can help you compare options or finish your Marketplace enrollment.</p>
+<ul><li>New plans and renewals</li><li>Help in English or Spanish</li></ul>
+</div>
+<div class="lead-form-wrap">
+<div class="form-message" id="aca-extension-success" role="status" tabindex="-1" hidden><strong>Request received.</strong><br>A licensed agent will follow up. For immediate help, call <a href="tel:18003806821">1-800-380-6821</a>.</div>
+<form id="aca-extension-form" novalidate>
+<input type="text" name="_hp_name" autocomplete="off" tabindex="-1" aria-hidden="true" class="hp-field">
+<div class="form-grid"><label>First name *<input name="first_name" autocomplete="given-name" required></label><label>Last name *<input name="last_name" autocomplete="family-name" required></label></div>
+<div class="form-grid"><label>Phone *<input name="phone" type="tel" autocomplete="tel" placeholder="(305) 555-0100" required></label><label>Email *<input name="email" type="email" autocomplete="email" required></label></div>
+<label>What do you need help with? *<select name="private_reason" required><option value="">Select one</option><option>Choose or compare a Marketplace plan</option><option>Review my renewal</option><option>Finish my application</option><option>Not sure yet</option></select></label>
+<label>ZIP code *<input name="zip_code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" required></label>
+<label class="consent-row"><input name="consent" type="checkbox" required><span>By checking this box, I consent to receive calls, texts and emails from The Health Experts Insurance about health insurance options. Consent is not required to purchase services. Message and data rates may apply. Reply STOP to opt out.</span></label>
+<p id="aca-extension-error" class="form-error" role="alert" hidden>We couldn’t send your request. Try again or call <a href="tel:18003806821">1-800-380-6821</a>.</p>
+<button type="submit">Request ACA help</button>
+</form>
+</div>
+</section>
+<script src="/js/aca-extension-contact.js" defer></script>
 
 ## Sources
 
