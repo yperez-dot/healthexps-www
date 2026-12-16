@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script src="/js/form-spam-guard.js"></script>
 <meta charset="UTF-8">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <link rel="stylesheet" href="/css/global.css">
@@ -499,6 +500,7 @@ img { max-width: 100%; height: auto; }
 #v4-mobile-menu a, .v4-nav-outer a, .v4-nav-desktop a { text-decoration: none !important; }
 #v4-mobile-menu nav a:hover { color: #ff1090 !important; }
 </style>
+<link rel="stylesheet" href="/css/calc-lead-gate.css">
 </head>
 
 <body>
@@ -780,9 +782,11 @@ img { max-width: 100%; height: auto; }
             <a href="/es/calculadora-medigap/">Abrir la calculadora Medigap &rarr;</a>
           </div>
 
+          <section class="clg" id="calcLeadGate" data-calc="avs" data-lang="es" hidden aria-label="Siguiente paso"></section>
+          <script src="/js/calc-lead-gate.js"></script>
+
           <!-- CTAs -->
           <div class="calc-result-ctas">
-            <a href="https://wa.me/13054646888" target="_blank" rel="noopener" class="calc-cta-primary" onclick="gtag('event','calc_cta_wa',{'page':window.location.pathname})">Hablar con un agente &rarr;</a>
             <button class="calc-cta-restart" onclick="restartCalc()">Start over</button>
           </div>
 
@@ -1057,6 +1061,15 @@ img { max-width: 100%; height: auto; }
         mg_20yr: Math.round(mg20)
       });
     }
+
+    // Free result -> lead gate summary (js/calc-lead-gate.js). No network here.
+    try {
+      document.dispatchEvent(new CustomEvent('thei:calc-result', { detail: {
+        age: parseInt(g('i-age').value, 10) || '', usage: usageLevel,
+        keep_doctors: keepDoctors, travel: doesTravel,
+        ma_20yr: Math.round(ma20), mg_20yr: Math.round(mg20)
+      }}));
+    } catch (e) {}
 
     var card = g('calc-card');
     if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });

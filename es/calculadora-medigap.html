@@ -135,6 +135,7 @@ a{color:var(--purple)}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SJSGF3E9MD"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SJSGF3E9MD');</script>
+<link rel="stylesheet" href="/css/calc-lead-gate.css">
 </head>
 
 <body>
@@ -367,13 +368,8 @@ a{color:var(--purple)}
     </div>
   </details>
 
-  <div class="qc-contact">
-    <p>¿Quiere que un corredor con licencia obtenga cotizaciones reales para su código postal? Llame o escriba por WhatsApp — esta comparación no envía nada.</p>
-    <div class="qc-btns">
-      <a class="qc-call" href="tel:18003806821">Llamar 1-800-380-6821</a>
-      <a class="qc-wa" href="https://wa.me/13054646888" onclick="gtag('event','whatsapp_click',{'page':window.location.pathname})">WhatsApp</a>
-    </div>
-  </div>
+  <section class="clg" id="calcLeadGate" data-calc="medigap" data-lang="es" aria-label="Siguiente paso"></section>
+<script src="/js/calc-lead-gate.js"></script>
 </div>
 </div>
 
@@ -452,8 +448,19 @@ a{color:var(--purple)}
     setAnnual(k, val);
   }
 
+  function announce(){
+    // Free result -> lead gate summary (js/calc-lead-gate.js). No network here.
+    try {
+      document.dispatchEvent(new CustomEvent('thei:calc-result', { detail: {
+        premium_g: parse(inputs.G), premium_n: parse(inputs.N), premium_hd: parse(inputs.HD),
+        edited: edited.G || edited.N || edited.HD
+      }}));
+    } catch (e) {}
+  }
+
   function render(){
     keys.forEach(renderCard);
+    announce();
     document.getElementById('diffN').textContent = diffText('N');
     document.getElementById('diffHD').textContent = diffText('HD');
     renderBars();
