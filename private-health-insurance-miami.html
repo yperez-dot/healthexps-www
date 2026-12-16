@@ -919,6 +919,11 @@ img { max-width: 100%; height: auto; }
             <form id="privForm" data-spam-guard="proxy" method="POST" action="/.netlify/functions/submit-lead" novalidate>
               <input type="hidden" name="source_key" value="en-private"/>
               <input type="hidden" name="source" value="Private Health Page Form"/>
+              <!-- Lead attribution: native (non-JS-handled) submits post these with the form, so submit-lead gets the load time and page -->
+              <input type="hidden" name="_form_loaded_at" value=""/>
+              <input type="hidden" name="page_path" value="/private-health-insurance-miami/"/>
+              <input type="hidden" name="form_page" value="/private-health-insurance-miami/"/>
+              <script>(function(){var s=document.currentScript;var f=(s&&s.form)||(s&&s.closest&&s.closest('form'))||document.getElementById('privForm');if(!f)return;var t=f.elements['_form_loaded_at'];if(t&&!t.value)t.value=String(Date.now());var p=window.location.pathname||'/private-health-insurance-miami/';['page_path','form_page'].forEach(function(n){var el=f.elements[n];if(el)el.value=p;});})();</script>
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
                 <input type="text" name="first_name" placeholder="First Name" required style="padding:13px 14px;border-radius:10px;border:2px solid #ddd2e6;font-size:16px;font-family:Inter,sans-serif;width:100%;box-sizing:border-box;"/>
                 <input type="text" name="last_name" placeholder="Last Name" required style="padding:13px 14px;border-radius:10px;border:2px solid #ddd2e6;font-size:16px;font-family:Inter,sans-serif;width:100%;box-sizing:border-box;"/>
