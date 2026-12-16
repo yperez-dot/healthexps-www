@@ -6,6 +6,7 @@ description: "Florida residents have until December 22 for January 1 Marketplace
 date: 2026-12-15T17:00:00.000Z
 lang: en
 permalink: /blog/florida-aca-open-enrollment-extension-2027/
+hideInlineMedicareDisclaimer: true
 hreflang_es: /es/blog/extension-inscripcion-abierta-aca-florida-2027/
 ---
 
