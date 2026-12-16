@@ -270,7 +270,7 @@ en: {
   ageOpts: [['u40','Under 40'],['40-54','40–54'],['55-64','55–64'],['65-74','65–74'],['75+','75+']],
   whoQ: 'Who depends on you?', whoWhy: 'Select all that apply.',
   whoOpts: [['spouse_kids','Spouse & kids','family'],['kids','My kids','child'],['spouse','Spouse or partner','couple'],['parents','My parents','parents'],['business','Business partner','briefcase'],['none','Just final expenses','leaf']],
-  whoMulti: 'Select all that apply.', tapToType: 'Tap the amount to type it', sliderLbl: 'Amount', midQ: 'Great start!', midSub: 'Just a few more questions to see your estimate.', midSteps: ['Your needs', 'Your estimate', 'Your exact rate from a licensed agent'], helpTitle: 'What this coverage can help with', helpLiving: 'Everyday living costs', helpHome: 'Your mortgage or home', helpKids: "Kids\' education", helpFinal: 'Final expenses', noneZero: 'None / $0', moneyErr: 'Please enter a dollar amount, or choose None / $0.', moneyMax: 'Please enter an amount under $50,000,000.',
+  whoMulti: 'Select all that apply.', tapToType: 'Tap the amount to type it', sliderLbl: 'Amount', brkTxt: 'Almost there!', brkSub: 'Just a couple of quick questions about your health.', thinkTxt: 'Crunching your numbers…', thinkSub: 'Putting together your personalized estimate.', midQ: 'Great start!', midSub: 'Just a few more questions to see your estimate.', midSteps: ['Your needs', 'Your estimate', 'Your exact rate from a licensed agent'], helpTitle: 'What this coverage can help with', helpLiving: 'Everyday living costs', helpHome: 'Your mortgage or home', helpKids: "Kids\' education", helpFinal: 'Final expenses', noneZero: 'None / $0', moneyErr: 'Please enter a dollar amount, or choose None / $0.', moneyMax: 'Please enter an amount under $50,000,000.',
   zipQ: 'What’s your ZIP code?', zipWhy: 'Carriers and prices vary by area. We serve all of Florida.', zipPh: 'e.g. 33126', zipErr: 'Enter a 5-digit ZIP code.',
   childQ: 'How old is your youngest child?', childWhy: 'Younger kids need your income for more years.',
   childOpts: [[3,'Under 5'],[8,'5–10'],[14,'11–16'],[19,'17–21']],
@@ -281,7 +281,7 @@ en: {
   debtOpts: [[0,'None'],[25000,'Under $50K'],[125000,'$50K – $200K'],[350000,'$200K – $500K'],[600000,'Over $500K']],
   covQ: 'Do you already have life insurance?', covWhy: 'Include any coverage through work.',
   covOpts: [[0,'None'],[-1,'About 1× my salary'],[-2,'About 2× my salary'],[250000,'$250K or more'],['unknown','Not sure']],
-  resultKicker: 'Your personalized coverage estimate', resultLbl: 'in coverage — 20-year term',
+  resultKicker: 'Your personalized coverage estimate', resultLbl: 'in coverage — 20-year term', resultHi: 'coverage · 20-year term',
   approvable: 'Likely approvable at your income', approvableNote: 'This is what the math says you’d ideally have. At your income, carriers typically approve up to about {amt}. Your agent will help you find the right amount you can actually qualify for.',
   howTitle: 'How we got that number',
   rowIncome: 'Replace your income for {n} years', rowDebt: 'Pay off mortgage and debts', rowFinal: 'Final expenses',
@@ -330,7 +330,7 @@ es: {
   ageOpts: [['u40','Menos de 40'],['40-54','40–54'],['55-64','55–64'],['65-74','65–74'],['75+','75+']],
   whoQ: '¿Quién depende de usted?', whoWhy: 'Elija todas las que apliquen.',
   whoOpts: [['spouse_kids','Pareja e hijos','family'],['kids','Mis hijos','child'],['spouse','Mi pareja','couple'],['parents','Mis padres','parents'],['business','Socio de negocio','briefcase'],['none','Solo gastos finales','leaf']],
-  whoMulti: 'Elija todas las que apliquen.', tapToType: 'Toque la cantidad para escribirla', sliderLbl: 'Cantidad', midQ: '¡Buen comienzo!', midSub: 'Solo unas preguntas más para ver su estimado.', midSteps: ['Sus necesidades', 'Su estimado', 'Su tarifa exacta con un agente licenciado'], helpTitle: 'En qué puede ayudar esta cobertura', helpLiving: 'Gastos diarios del hogar', helpHome: 'Su hipoteca o su casa', helpKids: 'Educación de los hijos', helpFinal: 'Gastos finales', noneZero: 'Ninguno / $0', moneyErr: 'Escriba una cantidad en dólares o elija Ninguno / $0.', moneyMax: 'Escriba una cantidad menor de $50,000,000.',
+  whoMulti: 'Elija todas las que apliquen.', tapToType: 'Toque la cantidad para escribirla', sliderLbl: 'Cantidad', brkTxt: '¡Ya casi!', brkSub: 'Solo un par de preguntas rápidas sobre su salud.', thinkTxt: 'Calculando sus números…', thinkSub: 'Estamos preparando su estimado personalizado.', midQ: '¡Buen comienzo!', midSub: 'Solo unas preguntas más para ver su estimado.', midSteps: ['Sus necesidades', 'Su estimado', 'Su tarifa exacta con un agente licenciado'], helpTitle: 'En qué puede ayudar esta cobertura', helpLiving: 'Gastos diarios del hogar', helpHome: 'Su hipoteca o su casa', helpKids: 'Educación de los hijos', helpFinal: 'Gastos finales', noneZero: 'Ninguno / $0', moneyErr: 'Escriba una cantidad en dólares o elija Ninguno / $0.', moneyMax: 'Escriba una cantidad menor de $50,000,000.',
   zipQ: '¿Cuál es su código postal?', zipWhy: 'Las aseguradoras y los precios varían según la zona. Atendemos todo Florida.', zipPh: 'ej. 33126', zipErr: 'Escriba un código postal de 5 dígitos.',
   childQ: '¿Qué edad tiene su hijo/a menor?', childWhy: 'Los hijos más pequeños necesitan su ingreso por más años.',
   childOpts: [[3,'Menos de 5'],[8,'5–10'],[14,'11–16'],[19,'17–21']],
@@ -341,7 +341,7 @@ es: {
   debtOpts: [[0,'Ninguna'],[25000,'Menos de $50K'],[125000,'$50K – $200K'],[350000,'$200K – $500K'],[600000,'Más de $500K']],
   covQ: '¿Ya tiene seguro de vida?', covWhy: 'Incluya la cobertura que tenga por el trabajo.',
   covOpts: [[0,'Ninguno'],[-1,'Aprox. 1× mi salario'],[-2,'Aprox. 2× mi salario'],[250000,'$250K o más'],['unknown','No estoy seguro/a']],
-  resultKicker: 'Su estimado de cobertura personalizado', resultLbl: 'en cobertura — término de 20 años',
+  resultKicker: 'Su estimado de cobertura personalizado', resultLbl: 'en cobertura — término de 20 años', resultHi: 'de cobertura · término de 20 años',
   approvable: 'Probablemente aprobable con su ingreso', approvableNote: 'Esto es lo que, según los números, idealmente debería tener. Con su ingreso, las aseguradoras normalmente aprueban hasta unos {amt}. Su agente le ayudará a encontrar la cantidad para la que realmente califica.',
   howTitle: 'Cómo llegamos a ese número',
   rowIncome: 'Reemplazar su ingreso por {n} años', rowDebt: 'Pagar hipoteca y deudas', rowFinal: 'Gastos finales',
@@ -466,8 +466,14 @@ function showDobErr(r) {
   else e.hidden = true;
 }
 var STEPS = ['age', 'who', 'income', 'debt', 'cov', 'tob', 'health', 'gate']; // 8 steps counted in the progress bar
-function path() { return ['intro', 'age', 'who', 'income', 'mid', 'debt', 'cov', 'tob', 'health', 'result', 'gate', 'rate']; } // 'mid' = gentle reassurance card, not a numbered step
-var SINGLE_AUTO = { cov: 1, tob: 1, health: 1 }; // one-tap steps: show the selection ~350ms, then advance. DOB, who, income and debt use Next.
+var SHOW_HEALTH_BREAK = true; // v12 preview: optional 'Almost there!' break screen before the health questions. Set to false to remove it from the flow (EN+ES).
+function path() { var p = ['intro', 'age', 'who', 'income', 'mid', 'debt', 'cov', 'tob', 'health', 'think', 'result', 'gate', 'rate']; if (SHOW_HEALTH_BREAK) p.splice(p.indexOf('tob'), 0, 'brk'); return p; } // 'think' = short 'crunching your numbers' loader before the estimate // 'mid' = gentle reassurance card, not a numbered step
+var SINGLE_AUTO = { cov: 1, tob: 1, health: 1 }; // one-tap steps: show the selection, pause ~550ms, then advance with the slide transition. DOB, who, income and debt use Next.
+var AUTO_DELAY = 550;
+var autoPending = null; // step id while an auto-advance is pending or transitioning (ignores extra taps so a double-click cannot skip a step)
+var autoTimer = null;
+function autoUnlockLater() { setTimeout(function () { autoPending = null; }, reducedMotion() ? 60 : 480); }
+function cancelAuto() { if (autoTimer) { clearTimeout(autoTimer); autoTimer = null; } autoPending = null; }
 
 var WHO_ORDER = ['spouse_kids', 'kids', 'spouse', 'parents', 'business', 'none'];
 function whoSel() {
@@ -515,6 +521,12 @@ function answered(id) {
     default: return true;
   }
 }
+var thinkTimer = null;
+function scheduleThink(id) {
+  if (thinkTimer) { clearTimeout(thinkTimer); thinkTimer = null; }
+  if (id !== 'think') return;
+  thinkTimer = setTimeout(function () { thinkTimer = null; if (S.screen === 'think') go('result', { noScroll: false }); }, 2300);
+}
 function go(id, opts) {
   opts = opts || {};
   if (!opts.back && S.screen && S.screen !== id) S.history.push(S.screen);
@@ -523,6 +535,7 @@ function go(id, opts) {
   if (id === 'gate') track('calc_rate_gate_viewed', {});
   track('calc_step', { step: id });
   render(opts.back ? -1 : 1);
+  scheduleThink(id);
   save();
   if (!opts.noScroll) {
     var top = ROOT.getBoundingClientRect().top + window.pageYOffset - 12;
@@ -549,7 +562,9 @@ function next() {
 }
 function back() {
   if (S.screen === 'rate') return; // rate is final
+  cancelAuto();
   var prev = S.history.pop();
+  while (prev === 'think') prev = S.history.pop(); // Back from the estimate skips the loader
   if (!prev && S.screen === 'age') prev = 'intro';
   if (!prev) return;
   go(prev, { back: true });
@@ -583,8 +598,8 @@ function freeRange() {
 
 /* ---------- rendering ---------- */
 function progressHtml() {
-  var n = STEPS.length, k = STEPS.indexOf(S.screen === 'mid' ? 'income' : S.screen), isResult = S.screen === 'result', isIntro = S.screen === 'intro';
-  var pos = isResult ? 7.5 : k + 1; // result sits between question 7 and the gate
+  var n = STEPS.length, k = STEPS.indexOf((S.screen === 'mid' ? 'income' : S.screen === 'think' ? 'health' : S.screen === 'brk' ? 'cov' : S.screen)), isResult = S.screen === 'result', isIntro = S.screen === 'intro';
+  var pos = isResult ? 7.5 : S.screen === 'brk' ? k + 1.5 : k + 1; // break screen sits between coverage and tobacco // result sits between question 7 and the gate
   var pct = isIntro ? 0 : Math.max(4, Math.round((pos / n) * 100));
   var label = isIntro ? '' : isResult ? t('estReady') : t('step') + ' ' + (k + 1) + ' ' + t('of') + ' ' + n;
   return '<div class="lc-progress" role="progressbar" aria-valuemin="0" aria-valuemax="' + n + '" aria-valuenow="' + Math.floor(pos) + '">' +
@@ -646,8 +661,10 @@ function screenHtml(id) {
     case 'who': return qHead('whoQ', 'whoWhy') + optList('who', t('whoOpts'), function (v) { return whoSel().indexOf(v) >= 0; }, 'lc-opts-tiles', true) + navHtml();
     case 'income': return qHead('incomeQ', 'incomeWhy') + moneyHtml('income', S.income_set && !S.income_none ? S.income : (S.income_none ? 0 : ''), t('exactPh'), !!S.income_none) + navHtml();
     case 'mid': return midHtml();
+    case 'brk': return brkHtml();
     case 'debt': return qHead('debtQ', 'debtWhy') + moneyHtml('debt', S.debt_set && !S.debt_none ? S.mortgage_balance : (S.debt_none ? 0 : ''), t('debtPh'), !!S.debt_none) + navHtml();
     case 'cov': return qHead('covQ', 'covWhy') + optList('cov', t('covOpts'), function (v) { return String(S.existing_choice) === String(v); }) + navHtml();
+    case 'think': return thinkHtml();
     case 'result': return resultHtml();
     case 'tob': return qHead('tobQ', 'tobWhy') + optList('tob', t('tobOpts'), function (v) { return S.tobacco !== null && (S.tobacco ? 'yes' : 'none') === v; }, 'lc-opts-2col') + navHtml();
     case 'health': return qHead('healthQ', 'healthWhy') + optList('health', t('healthOpts'), function (v) { return S.conditions.indexOf(v) >= 0; }) + navHtml();
@@ -675,6 +692,46 @@ function setMoneyUI(name, n, answeredAny) {
   var num = ROOT.querySelector('#lc-money-num-' + name); if (num) { num.textContent = answeredAny ? sliderLabel(n) : '$0'; num.parentNode.classList.toggle('is-empty', !answeredAny); }
   var sl = ROOT.querySelector('#lc-slider-' + name); if (sl) { sl.value = Math.min(n, SLIDER_MAX); sl.style.setProperty('--lc-fill', (Math.min(n, SLIDER_MAX) / SLIDER_MAX * 100) + '%'); sl.setAttribute('aria-valuetext', sliderLabel(n)); }
 }
+function thinkHtml() {
+  return '<div class="lc-think" role="status" aria-live="polite">' +
+    '<svg class="lc-think-art" viewBox="0 0 200 160" width="200" height="160" fill="none" aria-hidden="true" focusable="false">' +
+      '<ellipse cx="100" cy="146" rx="62" ry="6" fill="#f1ebf8"/>' +
+      '<rect x="62" y="18" width="76" height="116" rx="12" fill="#f7f3fc" stroke="#3f2566" stroke-width="2.2"/>' +
+      '<rect x="74" y="30" width="52" height="24" rx="5" fill="#fff" stroke="#b9a8d6" stroke-width="1.6"/>' +
+      '<path d="M112 42h8" stroke="#3f2566" stroke-width="2" stroke-linecap="round"/>' +
+      '<g fill="#e9e0f5">' +
+        '<circle cx="82" cy="68" r="5"/><circle cx="100" cy="68" r="5"/><circle cx="118" cy="68" r="5"/>' +
+        '<circle cx="82" cy="86" r="5"/><circle cx="100" cy="86" r="5"/>' +
+        '<circle cx="82" cy="104" r="5"/><circle cx="100" cy="104" r="5"/>' +
+        '<circle cx="82" cy="122" r="5"/><circle cx="100" cy="122" r="5"/>' +
+      '</g>' +
+      '<rect x="113" y="81" width="10" height="46" rx="5" fill="#3f2566"/>' +
+      '<circle cx="118" cy="68" r="5" fill="#cdbdea"/>' +
+      '<g class="lc-think-spark" stroke="#8f78b8" stroke-width="2" stroke-linecap="round"><path d="M150 30v10M145 35h10"/><path d="M44 52v8M40 56h8"/><path d="M156 70v6M153 73h6"/></g>' +
+      '<path d="M40 112c6-14 16-20 22-8" stroke="#cdbdea" stroke-width="2" stroke-linecap="round"/>' +
+    '</svg>' +
+    '<h2 class="lc-q lc-think-txt" tabindex="-1">' + esc(t('thinkTxt')) + '</h2>' +
+    '<p class="lc-why lc-think-sub">' + esc(t('thinkSub')) + '</p>' +
+    '<div class="lc-think-bar" aria-hidden="true"><span></span></div>' +
+    '<div class="lc-think-dots" aria-hidden="true"><i></i><i></i><i></i></div>' +
+  '</div>';
+}
+function brkHtml() {
+  return '<div class="lc-think lc-brk">' +
+    '<svg class="lc-think-art" viewBox="0 0 200 160" width="200" height="160" fill="none" aria-hidden="true" focusable="false">' +
+      '<ellipse cx="100" cy="146" rx="62" ry="6" fill="#f1ebf8"/>' +
+      '<path d="M70 30h60a8 8 0 0 1 8 8v90a8 8 0 0 1-8 8H70a8 8 0 0 1-8-8V38a8 8 0 0 1 8-8z" fill="#f7f3fc" stroke="#3f2566" stroke-width="2.2"/>' +
+      '<rect x="86" y="22" width="28" height="14" rx="4" fill="#fff" stroke="#3f2566" stroke-width="2"/>' +
+      '<path d="M76 62h34M76 76h26" stroke="#cdbdea" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M76 104c6-4 10 4 16 0s10-4 16 0" stroke="#cdbdea" stroke-width="3" stroke-linecap="round"/>' +
+      '<circle cx="126" cy="100" r="22" fill="#fff" stroke="#3f2566" stroke-width="2.2"/>' +
+      '<path d="M126 111s-11-6.6-11-13.2c0-3.4 2.6-5.6 5.4-5.6 2.3 0 4.3 1.2 5.6 3.1 1.3-1.9 3.3-3.1 5.6-3.1 2.8 0 5.4 2.2 5.4 5.6 0 6.6-11 13.2-11 13.2z" fill="#cdbdea" stroke="#3f2566" stroke-width="1.8" stroke-linejoin="round"/>' +
+      '<g stroke="#8f78b8" stroke-width="2" stroke-linecap="round"><path d="M156 40v10M151 45h10"/><path d="M42 60v8M38 64h8"/></g>' +
+    '</svg>' +
+    '<h2 class="lc-q lc-think-txt" tabindex="-1">' + esc(t('brkTxt')) + '</h2>' +
+    '<p class="lc-why lc-think-sub">' + esc(t('brkSub')) + '</p>' +
+  '</div>' + navHtml();
+}
 function midHtml() {
   var steps = t('midSteps');
   return '<div class="lc-mid-card"><h2 class="lc-q" tabindex="-1">' + esc(t('midQ')) + '</h2><p class="lc-why">' + esc(t('midSub')) + '</p>' +
@@ -695,7 +752,7 @@ function customHtml(name, open, val, ph) {
 }
 function resultHtml() {
   if (S.product_fit === 'final_expense' || !S.recommended) {
-    return '<div class="lc-result lc-result-fex"><p class="lc-kicker">' + esc(t('resultKicker')) + '</p><h2 class="lc-q" tabindex="-1">' + esc(t('fexTitle')) + '</h2><p class="lc-why">' + esc(t('fexMsg')) + '</p></div>' +
+    return '<div class="lc-result lc-result-fex lc-est-hero"><p class="lc-kicker">' + esc(t('resultKicker')) + '</p><h2 class="lc-q" tabindex="-1">' + esc(t('fexTitle')) + '</h2><p class="lc-why">' + esc(t('fexMsg')) + '</p></div>' +
       '<div class="lc-actions"><button type="button" class="lc-btn lc-btn-primary lc-btn-wide" data-act="next">' + esc(t('fexCta')) + '</button>' +
       '<a class="lc-btn lc-btn-wa lc-btn-wide" href="' + waHref('waFex') + '" target="_blank" rel="noopener" data-wa="result-fex">' + waIcon() + esc(t('waCta')) + '</a></div>' +
       '<p class="lc-restart"><button type="button" class="lc-link" data-act="restart">' + esc(t('change')) + '</button></p>' + navHtml({ noNext: true });
@@ -712,13 +769,14 @@ function resultHtml() {
   ];
   if (S.liquid_savings > 0) rows.push([LANG === 'es' ? 'Menos: la mitad de sus ahorros' : 'Less: half of your savings', '−' + money(S.liquid_savings * 0.5)]);
   rows.push([t('rowCalc'), money(S.net_need)]);
-  var h = '<div class="lc-result"><p class="lc-kicker">' + esc(t('resultKicker')) + '</p>' +
+  var h = '<div class="lc-result lc-est-result"><div class="lc-est-hero"><p class="lc-kicker">' + esc(t('resultKicker')) + '</p>' +
     '<div class="lc-figures' + (showApprox ? ' has-approx' : '') + '">' +
-      '<div class="lc-fig"><div class="lc-big" id="lc-headline">' + money(S.recommended) + '</div><div class="lc-big-lbl">' + esc(t('resultLbl')) + '</div></div>' +
+      '<div class="lc-fig"><div class="lc-big" id="lc-headline">' + money(S.recommended) + '</div><div class="lc-highlight">' + esc(t('resultHi')) + '</div></div>' +
       (showApprox ? '<div class="lc-fig lc-fig-approx"><div class="lc-mid">≈ ' + money(approx) + '</div><div class="lc-big-lbl">' + esc(t('approvable')) + '</div></div>' : '') +
     '</div>' +
     (function () { var fr = freeRange(); return fr ? '<div class="lc-est"><p class="lc-est-line" id="lc-est">' + esc(tf('estCost', { low: '$' + fr.low, high: '$' + fr.high })) + '</p><p class="lc-est-note">' + esc(tf('estNote', { ages: fr.ages, tob: fr.tob, health: fr.health })) + '</p></div>' : ''; })() +
     (showApprox ? '<p class="lc-approx-note">' + esc(tf('approvableNote', { amt: money(approx) })) + '</p>' : '') +
+    '</div>' +
     '<div class="lc-actions"><button type="button" class="lc-btn lc-btn-primary lc-btn-wide" data-act="next">' + esc(t('seeRate')) + '</button>' +
     '<a class="lc-btn lc-btn-wa lc-btn-wide" href="' + waHref('waResult', { amt: money(S.recommended) }) + '" target="_blank" rel="noopener" data-wa="result">' + waIcon() + esc(t('waCta')) + '</a></div>' +
     helpListHtml() +
@@ -862,8 +920,13 @@ function choose(q, v) {
   save();
   var single = !!SINGLE_AUTO[q];
   if (single) {
+    autoPending = q;
     render();
-    setTimeout(function () { if (S.screen === q) next(); }, 350);
+    if (autoTimer) clearTimeout(autoTimer);
+    autoTimer = setTimeout(function () {
+      autoTimer = null;
+      if (S.screen === q) { next(); autoUnlockLater(); } else autoPending = null;
+    }, AUTO_DELAY);
   } else render();
 }
 function syncNextState() {
@@ -1002,11 +1065,11 @@ ROOT.addEventListener('click', function (e) {
   var sx = e.target.closest('[data-sex]');
   if (sx && ROOT.contains(sx)) { S.sex = sx.getAttribute('data-sex'); save(); ROOT.querySelectorAll('[data-sex]').forEach(function (b) { var on = b === sx; b.classList.toggle('is-sel', on); b.setAttribute('aria-pressed', String(on)); }); return; }
   var opt = e.target.closest('.lc-opt');
-  if (opt && ROOT.contains(opt)) { choose(opt.getAttribute('data-q'), opt.getAttribute('data-v')); return; }
+  if (opt && ROOT.contains(opt)) { if (autoPending) return; choose(opt.getAttribute('data-q'), opt.getAttribute('data-v')); return; }
   var a = e.target.closest('[data-act]');
   if (a && ROOT.contains(a)) {
     var act = a.getAttribute('data-act');
-    if (act === 'next') { e.preventDefault(); next(); }
+    if (act === 'next') { e.preventDefault(); if (autoPending) return; next(); }
     else if (act === 'back') { e.preventDefault(); back(); }
     else if (act === 'restart') restart();
     else if (act === 'type-income' || act === 'type-debt') {
@@ -1085,10 +1148,11 @@ var FROM_H = {
   if (hl && h1) h1.textContent = hl;
   if (key === 'business') { var lead = document.getElementById('lc-lead'); if (lead) lead.textContent += LANG === 'es' ? ' Nota: si es para cobertura de persona clave o acuerdo de compra-venta, menciónelo a su agente.' : ' Note: if this is for key-person or buy-sell coverage, mention that to your agent — it may involve different amounts.'; }
 })();
-if (path().indexOf(S.screen) < 0) S.screen = 'intro';
+if (!SHOW_HEALTH_BREAK && S.screen === 'brk') S.screen = 'tob'; if (path().indexOf(S.screen) < 0) S.screen = 'intro';
 if (S.screen === 'rate' && !alreadySent()) S.screen = 'gate';
 if (S.screen === 'result' || S.screen === 'rate') computeCoverage();
 render();
+scheduleThink(S.screen);
 /* keep the sticky progress bar directly under the sticky site header */
 (function () {
   var hdr = document.querySelector('header.shared-header'); if (!hdr) return;
