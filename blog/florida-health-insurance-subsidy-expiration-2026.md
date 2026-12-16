@@ -1,4 +1,5 @@
 ---
+seoTitle: "Why Florida Health Insurance Costs Went Up & What to Do"
 layout: layouts/blog-post.njk
 category: "ACA & Marketplace"
 title: "Florida Health Insurance Costs Just Went Up — Here's What To Do"

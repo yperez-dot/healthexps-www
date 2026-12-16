@@ -12,7 +12,7 @@ permalink: /es/blog/cobra-vs-mercado-de-salud/
 <!-- META TITLE (59): COBRA vs. Obamacare 2026: Qué Hacer al Perder su Cobertura -->
 <!-- META DESCRIPTION (158): ¿Perdió el seguro del trabajo? Compare COBRA vs. Obamacare vs. planes privados en 2026 — costos, plazos y la regla de 60 días. Ayuda bilingüe gratis en Miami. -->
 
-# COBRA vs. el Mercado de Salud: qué hacer si pierde su cobertura del trabajo
+# COBRA vs. el Mercado de Salud: qué hacer si pierdes tu cobertura del trabajo
 
 **¿Perdiste tu trabajo, o te redujeron las horas, en Miami-Dade o Broward? Tienes tres caminos para seguir con seguro médico: el COBRA, un plan del Mercado o un plan privado. Cada uno tiene su propio plazo y sus propias reglas. Aquí te explicamos cómo compararlos antes de pagar nada.**
 
@@ -93,7 +93,7 @@ Para Medicare, el COBRA no cuenta como seguro del trabajo. Tu Período Especial 
 
 Tienes 60 días, desde que termina tu cobertura o desde que recibes el aviso de elección del COBRA, lo que pase después. Si lo eliges, la cobertura es retroactiva al día en que terminó tu plan del trabajo, y tienes 45 días para hacer el primer pago ([Departamento de Trabajo](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers), en inglés).
 
-### ¿El Mercado es más barato que el COBRA?
+### ¿El Mercado cuesta menos que el COBRA?
 
 Puede serlo, sobre todo si el ingreso de tu hogar te da derecho a un subsidio. Para 2027, el subsidio está disponible en general entre el 100% y el 400% del nivel federal de pobreza. Por encima de eso, compara los planes del Mercado a precio completo, el COBRA y una cotización de plan privado.
 
@@ -131,7 +131,7 @@ Prefer English? Read [COBRA vs. the Marketplace](/blog/cobra-vs-marketplace-losi
   "inLanguage": "es",
   "mainEntity": [
     {"@type": "Question", "name": "¿Cuánto tiempo tengo para decidir sobre el COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "Tienes 60 días, desde que termina tu cobertura o desde que recibes el aviso de elección del COBRA, lo que pase después. Si lo eliges, la cobertura es retroactiva al día en que terminó tu plan del trabajo, y tienes 45 días para hacer el primer pago (Departamento de Trabajo de EE. UU.)."}},
-    {"@type": "Question", "name": "¿El Mercado es más barato que el COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "Puede serlo, sobre todo si el ingreso de tu hogar te da derecho a un subsidio. Para 2027, el subsidio está disponible en general entre el 100% y el 400% del nivel federal de pobreza. Por encima de eso, compara los planes del Mercado a precio completo, el COBRA y una cotización de plan privado."}},
+    {"@type": "Question", "name": "¿El Mercado cuesta menos que el COBRA?", "acceptedAnswer": {"@type": "Answer", "text": "Puede serlo, sobre todo si el ingreso de tu hogar te da derecho a un subsidio. Para 2027, el subsidio está disponible en general entre el 100% y el 400% del nivel federal de pobreza. Por encima de eso, compara los planes del Mercado a precio completo, el COBRA y una cotización de plan privado."}},
     {"@type": "Question", "name": "¿Los planes privados cubren condiciones preexistentes?", "acceptedAnswer": {"@type": "Answer", "text": "Los planes privados que ofrecemos no las cubren. Son planes a corto plazo que hacen preguntas de salud. Si tienes una condición de salud, un plan del Mercado tiene que cubrirla, y el COBRA mantiene el plan que ya tienes."}},
     {"@type": "Question", "name": "¿Puedo dejar el COBRA después y pasarme a un plan del Mercado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, durante la Inscripción Abierta (del 1 de noviembre al 15 de enero). Fuera de la Inscripción Abierta, cancelar el COBRA por tu cuenta no te da un Período Especial de Inscripción. Que se acabe el COBRA sí (CuidadoDeSalud.gov)."}},
     {"@type": "Question", "name": "¿El COBRA me protege de la multa de la Parte B de Medicare?", "acceptedAnswer": {"@type": "Answer", "text": "No. Para Medicare, el COBRA no cuenta como seguro de grupo del trabajo. Tu plazo de 8 meses para la Parte B empieza cuando termina tu empleo o tu seguro del trabajo, aunque sigas con el COBRA (Medicare.gov)."}}

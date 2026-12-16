@@ -294,6 +294,21 @@
     return /^\/es(\/|$)/i.test(p) ? 'es' : 'en';
   }
 
+  // Dec 14, 2026: remember the first page of this visit (session landing page)
+  // so a lead sent from a later page still carries the page the visitor landed on.
+  var LANDING_KEY = 'thei_session_landing';
+  function sessionLanding() {
+    var here = (typeof location !== 'undefined' && location.pathname) || '/';
+    try {
+      var ss = getSessionStore();
+      if (!ss) return here;
+      var v = ss.getItem(LANDING_KEY);
+      if (!v) { ss.setItem(LANDING_KEY, here); v = here; }
+      return v;
+    } catch (e) { return here; }
+  }
+  var lastCoverageType = '';
+
   function withMeta(data) {
     var out = Object.assign({}, data);
     var attr = pageAttribution();
@@ -303,7 +318,7 @@
     if (!out.page_url) out.page_url = attr.page_url || out.page;
     out.page_path = out.page_path || attr.page_path;
     out.form_page = out.form_page || attr.form_page;
-    if (!out.landing_page) out.landing_page = out.page_path || attr.page_path;
+    if (!out.landing_page) out.landing_page = sessionLanding() || out.page_path || attr.page_path;
     if (!out.language || !/^(en|es)$/i.test(String(out.language).trim())) {
       var rawLang = String(out.language || out.lang || '').trim().toLowerCase();
       if (rawLang === 'spanish' || rawLang.indexOf('es') === 0) out.language = 'es';
@@ -348,6 +363,8 @@
           if (!params.language || !/^(en|es)$/i.test(String(params.language))) {
             params.language = pageLanguage(params.page);
           }
+          if (!params.landing_page) params.landing_page = sessionLanding();
+          if (!params.coverage_type && lastCoverageType) params.coverage_type = lastCoverageType;
           if (!params.campaign && !params.form) {
             params.campaign = inferCampaign({});
             params.form = params.campaign;
@@ -401,12 +418,15 @@
     }
     var campaign = inferCampaign(payload);
     markLeadEvent();
-    global.gtag('event', 'generate_lead', {
+    var leadParams = {
       page: path,
       language: lang,
       campaign: campaign,
       form: campaign,
-    });
+      landing_page: sessionLanding(),
+    };
+    if (lastCoverageType) leadParams.coverage_type = lastCoverageType;
+    global.gtag('event', 'generate_lead', leadParams);
   }
 
   function scheduleGenerateLead(res, payload) {
@@ -466,6 +486,7 @@
   }
 
   function postToProxy(payload) {
+    try { lastCoverageType = String((payload && (payload.coverage_type || payload.looking_for || payload.private_reason)) || '').slice(0, 100); } catch (e) {}
     return originalFetch(PROXY, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -544,6 +565,7 @@
       if (url.indexOf('/.netlify/functions/submit-lead') !== -1) {
         return bodyToObject(init.body).then(function (data) {
           var payload = withMeta(mergeFormFields(data));
+          try { lastCoverageType = String(payload.coverage_type || payload.looking_for || payload.private_reason || '').slice(0, 100); } catch (e) {}
           return originalFetch(PROXY, {
             method: (init.method || 'POST'),
             headers: init.headers || { 'Content-Type': 'application/json' },
@@ -681,8 +703,30 @@
     markProxyForms();
   }
 
+  // Dec 14, 2026: every tel: link click is its own GA4 event (tel_click).
+  function trackTelClicks() {
+    if (typeof document === 'undefined' || document.__theiTelTracked) return;
+    document.__theiTelTracked = true;
+    document.addEventListener('click', function (ev) {
+      try {
+        var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="tel:"]') : null;
+        if (!a) return;
+        hookGtag();
+        if (typeof global.gtag !== 'function') return;
+        global.gtag('event', 'tel_click', {
+          page: location.pathname,
+          landing_page: sessionLanding(),
+          link_url: a.getAttribute('href'),
+          language: pageLanguage(location.pathname),
+        });
+      } catch (e) { /* ignore */ }
+    }, true);
+  }
+
+  sessionLanding();
   captureFirstTouchUtms();
   hookGtag();
+  trackTelClicks();
 
   global.FormSpamGuard = {
     attach: attach,

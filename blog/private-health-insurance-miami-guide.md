@@ -98,6 +98,8 @@ Whether you're looking for off-exchange health insurance in Miami for the first 
 
 If you're self-employed, an early retiree, or just done with marketplace plans that don't fit your life, let's talk.
 
+Lost coverage through a job? See [COBRA vs. the Marketplace: what to do when you lose job coverage](/blog/cobra-vs-marketplace-losing-job-coverage/).
+
 📞 **Call or WhatsApp us:**
 - Toll-free: **1-800-380-6821**
 - Local Miami: **305-464-6888**

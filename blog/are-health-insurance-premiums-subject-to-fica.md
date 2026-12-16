@@ -1,4 +1,5 @@
 ---
+seoTitle: "Are Health Insurance Premiums Subject to FICA?"
 layout: layouts/blog-post.njk
 category: "Private Insurance"
 title: "Are Health Insurance Premiums Subject to FICA Taxes?"
@@ -98,7 +99,7 @@ The bigger issue with COBRA is usually the cost — you pay 100% of the premium 
 
 If you've lost job-based coverage, COBRA isn't your only choice — and it's often not the best one:
 
-- **ACA Marketplace plans:** Losing job coverage triggers a 60-day Special Enrollment Period. Depending on your income, you may qualify for significant subsidies that make a Marketplace plan far cheaper than COBRA.
+- **ACA Marketplace plans:** Losing job coverage triggers a 60-day Special Enrollment Period. Depending on your income, you may qualify for significant subsidies that make a Marketplace plan cost far less than COBRA.
 - **Private health insurance:** Individual and family plans outside the Marketplace, available year-round in some cases.
 - **Short-term health plans:** Limited coverage, not ACA-compliant, but a lower-cost bridge option in some situations.
 
