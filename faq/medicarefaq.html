@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/js/form-spam-guard.js"></script>
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8">
 <link rel="stylesheet" href="/css/global.css">
@@ -421,9 +422,10 @@ a{color:var(--purple);text-decoration:none;}a:hover{color:var(--pink);}
 
  <!-- STILL Q -->
  <div class="still-q">
- <h3>Still have a Medicare question?</h3>
+ <h3>Still have a Medicare question? We’ll call you back.</h3>
  <p>Our licensed bilingual brokers answer Medicare questions every day — free, in English or Spanish, no obligation.</p>
- <div class="still-q-btns">
+ <div class="qc" id="quick-callback" data-lang="en" data-source="Medicare FAQ Quick Callback" data-looking-for="Medicare question (Medicare FAQ)" data-title="" data-sub="Leave your name and number. A licensed bilingual agent will call you, free."></div>
+ <div class="still-q-btns" style="margin-top:18px">
  <a href="tel:18003806821" class="btn-purple">Call 1-800-380-6821</a>
  <a href="https://wa.me/13054646888" class="btn-wa-sm" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{'page':window.location.pathname})">WhatsApp Us</a>
  </div>
@@ -534,5 +536,6 @@ function toggleFaq(btn){const item=btn.parentElement;const isOpen=item.classList
 (function(){const btn=document.getElementById('scrollToTop');if(!btn)return;window.addEventListener('scroll',function(){btn.style.display=window.pageYOffset>300?'block':'none';});btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});btn.addEventListener('mouseenter',function(){btn.style.background='#ff1090';btn.style.transform='translateY(-3px)';});btn.addEventListener('mouseleave',function(){btn.style.background='#452068';btn.style.transform='translateY(0)';});})();
 </script>
 <script src="/js/mobile-nav-accordion.js?v=1" defer></script>
+<script src="/js/quick-callback.js" defer></script>
 </body>
 </html>
