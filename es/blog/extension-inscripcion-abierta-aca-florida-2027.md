@@ -6,6 +6,7 @@ description: "En Florida, inscríbete hasta el 22 de diciembre para cobertura de
 date: 2026-12-15T17:00:00.000Z
 lang: es
 permalink: /es/blog/extension-inscripcion-abierta-aca-florida-2027/
+hideInlineMedicareDisclaimer: true
 hreflang_en: florida-aca-open-enrollment-extension-2027
 ---
 
