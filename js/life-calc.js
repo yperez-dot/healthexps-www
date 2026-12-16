@@ -314,7 +314,7 @@ en: {
   sendErr: 'Something went wrong saving your info. Please try again or call ' + PHONE_TXT + '.',
   rateKicker: 'Your estimated monthly rate', rateTerm: '20-year term', perMo: '/ month', rateFor: 'for {amt} in 20-year term coverage',
   rateAge: 'Rates are based on your age today.',
-  rateNext: 'Thanks, {name}! A licensed agent will call you shortly to confirm your exact rate with 14+ carriers.',
+  rateNext: 'Thanks, {name}! Here is what happens next:', rateSteps: ['A licensed agent calls you to confirm your exact rate with multiple carriers', 'We compare your options side by side', 'Free, with no obligation'], rateHi: '{amt} coverage · {term}',
   rateFexTitle: 'Final expense coverage', rateFexAmt: 'Coverage from $5,000 to $50,000', rateFexSub: 'Your agent will price it with you — fixed premiums that never go up.',
   callNow: 'Call ' + PHONE_TXT,
   rateDisc: 'Estimated monthly premiums for illustrative purposes only. Actual rates vary by carrier, health history, and coverage amount. No rate is guaranteed until a policy is issued.',
@@ -374,7 +374,7 @@ es: {
   sendErr: 'Algo salió mal al guardar sus datos. Por favor intente de nuevo o llame al ' + PHONE_TXT + '.',
   rateKicker: 'Su tarifa mensual estimada', rateTerm: 'término de 20 años', perMo: '/ mes', rateFor: 'por {amt} en cobertura de término de 20 años',
   rateAge: 'Las tarifas se basan en su edad de hoy.',
-  rateNext: '¡Gracias, {name}! Un agente licenciado le llamará en breve para confirmar su tarifa exacta con más de 14 aseguradoras.',
+  rateNext: '¡Gracias, {name}! Esto es lo que sigue:', rateSteps: ['Un agente licenciado le llama para confirmar su tarifa exacta con varias aseguradoras', 'Comparamos sus opciones lado a lado', 'Gratis y sin compromiso'], rateHi: '{amt} de cobertura · {term}',
   rateFexTitle: 'Seguro de gastos finales', rateFexAmt: 'Cobertura de $5,000 a $50,000', rateFexSub: 'Su agente le dará el precio — primas fijas que nunca suben.',
   callNow: 'Llame al ' + PHONE_TXT,
   rateDisc: 'Primas mensuales estimadas solo para fines ilustrativos. Las tarifas reales varían según asegurador, historial de salud y monto de cobertura. Ninguna tarifa está garantizada hasta que se emita una póliza.',
@@ -507,8 +507,8 @@ function answered(id) {
   switch (id) {
     case 'age': return !!S.dob_ok && !!S.age_exact;
     case 'who': return whoSel().length > 0;
-    case 'income': return !!S.income_set && S.income >= 0 && S.income <= MONEY_MAX;
-    case 'debt': return !!S.debt_set;
+    case 'income': return (!S.income_set && !S.income) || (!!S.income_set && S.income >= 0 && S.income <= MONEY_MAX); // slider starts at $0, which is a valid answer
+    case 'debt': return !S.debt_set ? !S.mortgage_balance : true;
     case 'cov': return S.existing_choice !== null && S.existing_choice !== undefined;
     case 'tob': return S.tobacco !== null && S.tobacco !== undefined;
     case 'health': return S.conditions.length > 0;
@@ -669,7 +669,6 @@ function moneyHtml(name, val, ph, none) {
     '<input class="lc-slider" id="lc-slider-' + name + '" type="range" min="0" max="' + SLIDER_MAX + '" step="5000" value="' + Math.min(n, SLIDER_MAX) + '" style="--lc-fill:' + (Math.min(n, SLIDER_MAX) / SLIDER_MAX * 100) + '%" aria-label="' + esc(t('sliderLbl')) + '" aria-valuetext="' + esc(sliderLabel(n)) + '">' +
     '<div class="lc-slider-ends" aria-hidden="true"><span>$0</span><span>$1M+</span></div>' +
     '<div class="lc-field lc-field-money" id="lc-type-' + name + '" hidden><span class="lc-prefix">$</span><input id="lc-custom-' + name + '" type="text" inputmode="numeric" pattern="[0-9,]*" autocomplete="off" maxlength="10" aria-label="' + esc(ph) + '" placeholder="' + esc(ph) + '" value="' + esc(answeredAny && !none ? fmtMoneyInput(n) : (none ? '0' : '')) + '"></div>' +
-    '<div class="lc-none-row"><button type="button" class="lc-opt lc-opt-none' + (none ? ' is-sel' : '') + '" aria-pressed="' + none + '" data-q="' + name + '" data-v="0"><span class="lc-opt-l">' + esc(t('noneZero')) + '</span><span class="lc-check" aria-hidden="true">✓</span></button></div>' +
     '<p class="lc-err" id="lc-money-err" role="alert" hidden></p></div>';
 }
 function setMoneyUI(name, n, answeredAny) {
@@ -750,21 +749,23 @@ function gateHtml() {
     '</form></div>';
 }
 function rateHtml() {
+  var check = '<span class="lc-rate-ck" aria-hidden="true">' + icon('check', 'lc-svg-sm') + '</span>';
+  var steps = '<p class="lc-next lc-rate-next-title">' + esc(tf('rateNext', { name: S.fname })) + '</p><ul class="lc-rate-steps">' +
+    t('rateSteps').map(function (x) { return '<li>' + check + '<span>' + esc(x) + '</span></li>'; }).join('') + '</ul>';
   var callBtns = '<div class="lc-actions"><a class="lc-btn lc-btn-primary lc-btn-wide" href="tel:' + PHONE_TEL + '" data-call="rate">' + esc(t('callNow')) + '</a>';
   if (S.product_fit === 'final_expense') {
-    return '<div class="lc-result"><p class="lc-kicker">' + esc(t('rateKicker')) + '</p><div class="lc-big lc-big-sm">' + esc(t('rateFexTitle')) + '</div><div class="lc-big-lbl">' + esc(t('rateFexAmt')) + '</div>' +
-      '<p class="lc-why">' + esc(t('rateFexSub')) + '</p><p class="lc-next">' + esc(tf('rateNext', { name: S.fname })) + '</p>' +
+    return '<div class="lc-result lc-rate-card"><p class="lc-kicker">' + esc(t('rateKicker')) + '</p><div class="lc-big lc-big-sm">' + esc(t('rateFexTitle')) + '</div><div class="lc-highlight">' + esc(t('rateFexAmt')) + '</div>' +
+      '<p class="lc-why">' + esc(t('rateFexSub')) + '</p>' + steps +
       callBtns + '<a class="lc-btn lc-btn-wa lc-btn-wide" href="' + waHref('waFex') + '" target="_blank" rel="noopener" data-wa="rate-fex">' + waIcon() + esc(t('waCta')) + '</a></div>' +
-      '<p class="lc-disc">' + esc(t('rateDisc')) + '</p></div>';
+      '</div>';
   }
   var low = '$' + S.quoted_low, high = '$' + S.quoted_high;
-  return '<div class="lc-result"><p class="lc-kicker">' + esc(t('rateKicker')) + ' — ' + esc(t('rateTerm')) + '</p>' +
+  return '<div class="lc-result lc-rate-card"><p class="lc-kicker">' + esc(t('rateKicker')) + '</p>' +
     '<div class="lc-big" id="lc-rate">' + low + ' – ' + high + ' <span class="lc-permo">' + esc(t('perMo')) + '</span></div>' +
-    '<p class="lc-rate-age">' + esc(t('rateAge')) + '</p>' +
-    '<div class="lc-big-lbl">' + esc(tf('rateFor', { amt: money(S.recommended) })) + '</div>' +
-    '<p class="lc-next">' + esc(tf('rateNext', { name: S.fname })) + '</p>' +
+    '<div class="lc-highlight">' + esc(tf('rateHi', { amt: money(S.recommended), term: t('rateTerm') })) + '</div>' +
+    '<p class="lc-rate-age">' + esc(t('rateAge')) + '</p>' + steps +
     callBtns + '<a class="lc-btn lc-btn-wa lc-btn-wide" href="' + waHref('waRate', { age: S.age_exact ? String(S.age_exact) : (AGE_LABEL[S.age_range] || ''), amt: money(S.recommended), low: low, high: high }) + '" target="_blank" rel="noopener" data-wa="rate">' + waIcon() + esc(t('waCta')) + '</a></div>' +
-    '<p class="lc-disc">' + esc(t('rateDisc')) + '</p></div>';
+    '</div>';
 }
 function waIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M12.04 2C6.5 2 2 6.48 2 12c0 1.77.46 3.45 1.28 4.9L2 22l5.25-1.38A9.96 9.96 0 0 0 12.04 22C17.56 22 22 17.52 22 12S17.56 2 12.04 2zm5.8 14.13c-.24.68-1.43 1.32-1.97 1.37-.5.05-.98.24-3.3-.69-2.8-1.1-4.56-3.96-4.7-4.15-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.56.8 1.93.87 2.07.07.14.12.3.02.48-.09.18-.14.3-.27.45-.14.16-.29.36-.41.48-.14.13-.28.28-.12.55.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg>'; }
 
@@ -775,7 +776,7 @@ function focusScreen(card, id) {
   else { var q = card.querySelector('.lc-q'); if (q) q.focus({ preventScroll: true }); else { var h = card.querySelector('.lc-screen'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } }
 }
 function paintScreen(card, id) {
-  var prog = card.querySelector('.lc-progress');
+  var prog = document.querySelector('.lc-progress');
   var scr = card.querySelector('.lc-screen');
   if (id === 'rate') { if (prog) prog.parentNode.removeChild(prog); }
   else {
@@ -788,7 +789,7 @@ function paintScreen(card, id) {
       if (top && nt) top.innerHTML = nt.innerHTML;
       ['aria-valuenow'].forEach(function (a) { prog.setAttribute(a, np.getAttribute(a)); });
       if (fill && nf) fill.style.width = nf.style.width;
-    } else card.insertBefore(np, scr || null);
+    } else { var hdr = document.querySelector('header.shared-header'); if (hdr) hdr.parentNode.insertBefore(np, hdr.nextSibling); else card.insertBefore(np, scr || null); }
   }
   var ns = document.createElement('div'); ns.innerHTML = '<div class="lc-screen" data-id="' + id + '">' + screenHtml(id) + '</div>';
   ns = ns.firstChild;
@@ -1036,8 +1037,7 @@ ROOT.addEventListener('input', function (e) {
     else { S.mortgage_balance = sv; S.other_debt = 0; S.debt_custom = true; S.debt_set = true; S.debt_none = sv === 0; }
     setMoneyUI(sname, sv, true);
     var ti = ROOT.querySelector('#lc-custom-' + sname); if (ti) ti.value = fmtMoneyInput(sv);
-    var nb0 = ROOT.querySelector('.lc-opt-none'); if (nb0) { var on0 = sv === 0; nb0.classList.toggle('is-sel', on0); nb0.setAttribute('aria-pressed', String(on0)); }
-    var me0 = ROOT.querySelector('#lc-money-err'); if (me0) me0.hidden = true;
+      var me0 = ROOT.querySelector('#lc-money-err'); if (me0) me0.hidden = true;
     save(); syncNextState(); return;
   }
   else if (id === 'lc-custom-income' || id === 'lc-custom-debt') {
@@ -1046,7 +1046,6 @@ ROOT.addEventListener('input', function (e) {
     e.target.value = raw === '' ? '' : fmtMoneyInput(num);
     if (id === 'lc-custom-income') { S.income = num; S.income_custom = true; S.income_set = raw !== ''; S.income_none = false; }
     else { S.mortgage_balance = num; S.other_debt = 0; S.debt_custom = true; S.debt_set = raw !== ''; S.debt_none = false; }
-    var nb = ROOT.querySelector('.lc-opt-none'); if (nb) { nb.classList.remove('is-sel'); nb.setAttribute('aria-pressed', 'false'); }
     var me = ROOT.querySelector('#lc-money-err'); if (me) me.hidden = true;
     setMoneyUI(id === 'lc-custom-income' ? 'income' : 'debt', num, raw !== '');
     save(); syncNextState(); return;
@@ -1090,5 +1089,12 @@ if (path().indexOf(S.screen) < 0) S.screen = 'intro';
 if (S.screen === 'rate' && !alreadySent()) S.screen = 'gate';
 if (S.screen === 'result' || S.screen === 'rate') computeCoverage();
 render();
+/* keep the sticky progress bar directly under the sticky site header */
+(function () {
+  var hdr = document.querySelector('header.shared-header'); if (!hdr) return;
+  var set = function () { document.body.style.setProperty('--lc-hdrH', Math.round(hdr.getBoundingClientRect().height) + 'px'); };
+  set(); window.addEventListener('resize', set); window.addEventListener('load', set);
+  if (window.ResizeObserver) { try { new ResizeObserver(set).observe(hdr); } catch (e) {} }
+})();
 window.LifeCalc = { state: S, path: path, money: money, computeCoverage: computeCoverage };
 })();

@@ -227,7 +227,7 @@
 /* ===== Ethos-style focused quiz (EN+ES). Everything below is scoped to body.lc-focus. ===== */
 body.lc-focus{--lc-topH:72px;--lc-purple:#3f2566;background:#fff}
 body.lc-focus .lc{--lc-purple:#3f2566}
-body.lc-focus .shared-topbar,body.lc-focus .shared-header,body.lc-focus #v4-mobile-menu,body.lc-focus #calc-breadcrumb,body.lc-focus .shared-chrome-footer,body.lc-focus #site-footer,body.lc-focus #scrollToTop,body.lc-focus .top-bar-inner{display:none!important}
+body.lc-focus #calc-breadcrumb,body.lc-focus .shared-chrome-footer,body.lc-focus #site-footer,body.lc-focus #scrollToTop,body.lc-focus .top-bar-inner{display:none!important}
 /* minimal top bar */
 .lc-top{display:none}
 body.lc-focus .lc-top{display:flex;align-items:center;justify-content:space-between;height:var(--lc-topH);padding:0 32px;background:#fff;position:sticky;top:0;z-index:60}
@@ -368,4 +368,50 @@ body.lc-focus .lc .lc-intro-talk a{color:#3f2566;font-weight:600;text-decoration
   body.lc-focus .lc h1.lc-intro-h{font-size:24px}
   body.lc-focus .lc .lc-intro-sub{font-size:15px;margin-bottom:24px}
   body.lc-focus .lc .lc-intro-rows{margin-bottom:28px}
+}
+
+/* ===== v11: site header restored, centered column, more breathing room, rate card (EN+ES) ===== */
+/* bring back the normal site header (top bar + nav); breadcrumb, old hero and full footer stay hidden */
+body.lc-focus .shared-topbar,body.lc-focus .top-bar-inner{display:flex!important}
+body.lc-focus .shared-header{display:flex!important}
+body.lc-focus{--lc-hdrH:83px}
+/* progress bar sits right under the sticky header */
+body.lc-focus .lc-progress{position:sticky;top:var(--lc-hdrH);left:auto;right:auto;margin:0;z-index:490}
+/* truly centered column on every width */
+body.lc-focus .lc{display:flex;flex-direction:column;align-items:center;width:100%;margin-left:auto;margin-right:auto}
+body.lc-focus .lc-grid,body.lc-focus .lc.is-started .lc-grid{display:block;width:100%;max-width:600px;margin-left:auto!important;margin-right:auto!important;padding:44px 24px 40px;box-sizing:border-box}
+body.lc-focus .lc-note-band,body.lc-focus .lc-legal{width:100%;margin-left:auto;margin-right:auto;box-sizing:border-box}
+/* breathing room */
+body.lc-focus .lc .lc-nav .lc-btn-ghost{margin:0 0 30px}
+body.lc-focus .lc .lc-q{margin:0 0 12px}
+body.lc-focus .lc .lc-why{margin:0 0 34px}
+body.lc-focus .lc .lc-nav .lc-btn-primary{margin-top:36px}
+body.lc-focus .lc .lc-money-top{margin:10px 0 26px}
+body.lc-focus .lc .lc-slider{margin:14px 0 8px}
+body.lc-focus .lc .lc-slider-ends{margin-bottom:4px}
+body.lc-focus .lc .lc-money .lc-field-money{margin:22px 0 0}
+body.lc-focus .lc .lc-welcome{padding-top:12px}
+/* rate screen: centered soft-purple card */
+body.lc-focus .lc .lc-rate-card{text-align:center;background:#f7f3fc;border:1px solid #ece3f6;border-radius:20px;padding:36px 32px 32px;margin-top:4px}
+body.lc-focus .lc .lc-rate-card .lc-kicker{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6b5890;margin:0 0 10px}
+body.lc-focus .lc .lc-rate-card .lc-big{font-size:50px;line-height:1.1;font-weight:700;color:#3f2566;letter-spacing:-.015em}
+body.lc-focus .lc .lc-rate-card .lc-big-sm{font-size:30px}
+body.lc-focus .lc .lc-rate-card .lc-permo{font-size:19px;font-weight:600;color:#6f667a;letter-spacing:0}
+body.lc-focus .lc .lc-rate-card .lc-highlight{display:inline-block;margin:16px 0 0;padding:7px 16px;border-radius:999px;background:#fff;border:1px solid #e3d8f0;font-size:15px;font-weight:600;color:#3f2566}
+body.lc-focus .lc .lc-rate-card .lc-rate-age{font-size:13.5px;color:#6f667a;margin:12px 0 0}
+body.lc-focus .lc .lc-rate-card .lc-why{text-align:center;margin:14px 0 0}
+body.lc-focus .lc .lc-rate-card .lc-rate-next-title{margin:26px 0 12px;font-size:15px;font-weight:600;color:#241a30;text-align:left}
+body.lc-focus .lc .lc-rate-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;text-align:left}
+body.lc-focus .lc .lc-rate-steps li{display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.45;color:#3a2f47}
+body.lc-focus .lc .lc-rate-ck{flex:none;line-height:0;margin-top:2px;color:#3f2566}
+body.lc-focus .lc .lc-rate-ck .lc-svg{width:19px;height:19px}
+body.lc-focus .lc .lc-rate-card .lc-actions{margin:26px 0 0;gap:12px}
+@media (max-width:640px){
+  body.lc-focus{--lc-hdrH:77px}
+  body.lc-focus .lc-grid,body.lc-focus .lc.is-started .lc-grid{padding:30px 20px 30px}
+  body.lc-focus .lc .lc-why{margin-bottom:28px}
+  body.lc-focus .lc .lc-nav .lc-btn-primary{margin-top:30px}
+  body.lc-focus .lc .lc-rate-card{padding:28px 20px 24px;border-radius:16px}
+  body.lc-focus .lc .lc-rate-card .lc-big{font-size:40px}
+  body.lc-focus .lc .lc-rate-card .lc-big-sm{font-size:26px}
 }
